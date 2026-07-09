@@ -1,0 +1,80 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useAuth } from "@/lib/auth";
+
+const links = [
+  { href: "/", label: "Atlas", public: true },
+  { href: "/periods", label: "Periods", public: true },
+  { href: "/flashcards", label: "Flashcards", public: true },
+  { href: "/frq", label: "LEQ · DBQ · SAQ", public: true },
+  { href: "/quiz", label: "Quizzes", public: true },
+  { href: "/admin", label: "Admin", adminOnly: true },
+];
+
+export default function Navbar() {
+  const pathname = usePathname();
+  const { user, role, signOut } = useAuth();
+
+  return (
+    <header className="sticky top-0 z-[1100] border-b border-ink-200 bg-navy/95 text-parchment backdrop-blur">
+      <div className="mx-auto flex h-14 max-w-7xl items-center gap-1 px-4">
+        <Link href="/" className="mr-3 flex shrink-0 items-center gap-2">
+          <span className="grid h-8 w-8 place-items-center rounded-md bg-gold font-serif text-navy">
+            ★
+          </span>
+          <span className="hidden font-serif text-base font-semibold tracking-tight sm:block">
+            APUSH Atlas
+          </span>
+        </Link>
+
+        <nav className="no-scrollbar flex flex-1 items-center gap-1 overflow-x-auto">
+          {links.map((l) => {
+            if (l.adminOnly && role !== "admin") return null;
+            const active = pathname === l.href;
+            return (
+              <Link
+                key={l.href}
+                href={l.href}
+                className={`whitespace-nowrap rounded-md px-3 py-1.5 text-sm transition-colors ${
+                  active
+                    ? "bg-parchment/15 text-gold"
+                    : "text-parchment/80 hover:bg-parchment/10 hover:text-parchment"
+                }`}
+              >
+                {l.label}
+              </Link>
+            );
+          })}
+        </nav>
+
+        <div className="ml-2 flex shrink-0 items-center gap-2">
+          {user ? (
+            <>
+              <span className="hidden text-xs text-parchment/70 sm:block">
+                {user.email}
+                <span className="ml-1 rounded bg-parchment/15 px-1.5 py-0.5 uppercase tracking-wide">
+                  {role}
+                </span>
+              </span>
+              <button
+                onClick={signOut}
+                className="rounded-md border border-parchment/30 px-2.5 py-1 text-xs hover:bg-parchment/10"
+              >
+                Sign out
+              </button>
+            </>
+          ) : (
+            <Link
+              href="/login"
+              className="rounded-md bg-gold px-3 py-1.5 text-xs font-medium text-navy hover:bg-gold/90"
+            >
+              Sign in
+            </Link>
+          )}
+        </div>
+      </div>
+    </header>
+  );
+}

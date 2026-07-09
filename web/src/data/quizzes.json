@@ -1,0 +1,236 @@
+[
+  {
+    "period": 1,
+    "stem": "The introduction of new crops and livestock to the Americas and Europe after 1492 is best known as the",
+    "options": [
+      "Great Migration",
+      "Columbian Exchange",
+      "Middle Passage",
+      "Encomienda system"
+    ],
+    "answer": 1,
+    "explanation": "The Columbian Exchange was the transatlantic transfer of crops, animals, people, and diseases after contact.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 1,
+    "stem": "Which Native political structure is widely cited as an example of representative, intertribal governance?",
+    "options": [
+      "Cahokia chiefdom",
+      "Haudenosaunee (Iroquois) Confederacy",
+      "Pueblo mission system",
+      "Powhatan Paramount chiefdom"
+    ],
+    "answer": 1,
+    "explanation": "The Haudenosaunee Confederacy's Great Law of Peace is a model of stable representative federation.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 2,
+    "stem": "Bacon's Rebellion (1676) is most significant because it",
+    "options": [
+      "established religious toleration in Maryland",
+      "led directly to the American Revolution",
+      "exposed class tensions and helped harden racial slavery",
+      "secured the rights of indentured servants"
+    ],
+    "answer": 2,
+    "explanation": "The cross-racial uprising frightened elites and contributed to the legal hardening of racial slavery.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 2,
+    "stem": "The First Great Awakening is best described as a movement that",
+    "options": [
+      "challenged established churches by stressing personal, emotional conversion",
+      "unified Puritans and Quakers politically",
+      "rejected slavery on religious grounds",
+      "introduced the Enlightenment to the colonies"
+    ],
+    "answer": 0,
+    "explanation": "Revivalists like Whitefield and Edwards emphasized individual conversion and democratized religious experience.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 3,
+    "stem": "Marbury v. Madison (1803) is significant for establishing the principle of",
+    "options": [
+      "judicial review",
+      "federal supremacy",
+      "interstate commerce",
+      "popular sovereignty"
+    ],
+    "answer": 0,
+    "explanation": "The case established the Supreme Court's power to strike down unconstitutional laws.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 3,
+    "stem": "The Virginia and Kentucky Resolutions argued that states could",
+    "options": [
+      "tax interstate commerce",
+      "nullify federal laws they deemed unconstitutional",
+      "abolish slavery within their borders",
+      "elect senators directly"
+    ],
+    "answer": 1,
+    "explanation": "Jefferson and Madison advanced nullification in response to the Alien and Sedition Acts.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 4,
+    "stem": "The Louisiana Purchase (1803) most directly raised which constitutional question?",
+    "options": [
+      "Whether the Supreme Court could review federal laws",
+      "Whether the president could acquire new territory",
+      "Whether Congress could charter a national bank",
+      "Whether states could nullify federal laws"
+    ],
+    "answer": 1,
+    "explanation": "Jefferson, a strict constructionist, struggled with the Constitution's silence on acquiring territory.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 4,
+    "stem": "The Seneca Falls Convention (1848) is best known for",
+    "options": [
+      "demanding the abolition of slavery",
+      "issuing a Declaration of Sentiments for women's rights",
+      "proposing temperance legislation",
+      "launching the labor movement"
+    ],
+    "answer": 1,
+    "explanation": "Stanton and Mott's convention issued the Declaration of Sentiments demanding women's legal and political equality.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 5,
+    "stem": "The Dred Scott decision (1857) held that",
+    "options": [
+      "Congress could ban slavery in the territories",
+      "enslaved people were citizens with standing to sue",
+      "Black Americans were not citizens and Congress could not ban slavery in territories",
+      "state laws on slavery were unconstitutional"
+    ],
+    "answer": 2,
+    "explanation": "Taney's ruling denied Black citizenship and struck down the Missouri Compromise's territorial slavery ban.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 5,
+    "stem": "The Compromise of 1877 resulted in",
+    "options": [
+      "the impeachment of Andrew Johnson",
+      "the withdrawal of federal troops from the South, ending Reconstruction",
+      "the passage of the 15th Amendment",
+      "the founding of the Freedmen's Bureau"
+    ],
+    "answer": 1,
+    "explanation": "The compromise gave Hayes the presidency in exchange for ending federal Reconstruction in the South.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 6,
+    "stem": "The Supreme Court's ruling in Plessy v. Ferguson (1896) established the doctrine of",
+    "options": [
+      "separate but equal",
+      "judicial review",
+      "separate but equal is unconstitutional",
+      "segregation is unconstitutional"
+    ],
+    "answer": 0,
+    "explanation": "Plessy upheld 'separate but equal,' legitimizing Jim Crow segregation until Brown in 1954.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 6,
+    "stem": "The Populist (People's) Party's Omaha Platform (1892) called for all of the following EXCEPT",
+    "options": [
+      "free coinage of silver",
+      "a graduated income tax",
+      "direct election of senators",
+      "laissez-faire deregulation of railroads"
+    ],
+    "answer": 3,
+    "explanation": "Populists wanted to REGULATE railroads, not deregulate them; the other three were core Populist demands.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 7,
+    "stem": "The Espionage Act (1917) and Schenck v. United States (1919) are most associated with",
+    "options": [
+      "expanding civil liberties during wartime",
+      "restricting dissent during World War I",
+      "ending child labor",
+      "granting women the vote"
+    ],
+    "answer": 1,
+    "explanation": "Wartime laws curtailed free speech; Schenck upheld limits via the 'clear and present danger' test.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 7,
+    "stem": "The New Deal program that created old-age pensions and unemployment insurance was the",
+    "options": [
+      "Tennessee Valley Authority",
+      "Civilian Conservation Corps",
+      "Social Security Act",
+      "National Industrial Recovery Act"
+    ],
+    "answer": 2,
+    "explanation": "The Social Security Act (1935) established pensions, unemployment insurance, and welfare aid.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 8,
+    "stem": "The policy of 'containment' is best defined as",
+    "options": [
+      "using military force to overthrow communist governments",
+      "preventing the spread of communism abroad",
+      "negotiating arms-limitation treaties only",
+      "isolating the United States from foreign conflicts"
+    ],
+    "answer": 1,
+    "explanation": "Containment, formalized in the Truman Doctrine, aimed to stop communism's expansion without direct war where possible.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 8,
+    "stem": "Brown v. Board of Education (1954) is significant because it",
+    "options": [
+      "upheld segregation in public schools",
+      "overturned 'separate but equal' in public schools",
+      "legalized interracial marriage",
+      "ended the poll tax"
+    ],
+    "answer": 1,
+    "explanation": "Brown unanimously struck down school segregation, energizing the Civil Rights Movement.",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 9,
+    "stem": "Supply-side economics, as practiced under Reagan, relied primarily on",
+    "options": [
+      "increased government spending on social programs",
+      "tax cuts and deregulation to stimulate investment",
+      "wage and price controls",
+      "expanding the federal welfare state"
+    ],
+    "answer": 1,
+    "explanation": "Reagan's supply-side approach cut taxes and regulation, expecting growth to 'trickle down.'",
+    "reviewStatus": "seed"
+  },
+  {
+    "period": 9,
+    "stem": "The immediate U.S. response to the September 11, 2001 attacks included",
+    "options": [
+      "entry into World War II",
+      "the wars in Afghanistan and the Patriot Act",
+      "ratification of NAFTA",
+      "the Affordable Care Act"
+    ],
+    "answer": 1,
+    "explanation": "9/11 prompted the invasion of Afghanistan, the Patriot Act, and the broader War on Terror.",
+    "reviewStatus": "seed"
+  }
+]

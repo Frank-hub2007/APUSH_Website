@@ -1,0 +1,26 @@
+{
+  "name": "apush-interactive-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An interactive, APUSH-aligned U.S. history study atlas with a timeline-driven map, period overviews, flashcards, FRQ practice, and quizzes.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "validate:data": "node scripts/validate-data.mjs",
+    "test:filters": "node --test __tests__/filterEvents.test.mjs"
+  },
+  "dependencies": {
+    "leaflet": "1.9.4",
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-leaflet": "4.2.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.19",
+    "postcss": "8.4.40",
+    "tailwindcss": "3.4.7"
+  }
+}

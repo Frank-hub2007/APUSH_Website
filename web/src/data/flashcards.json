@@ -1,0 +1,458 @@
+[
+  {
+    "id": "p1-t1",
+    "period": 1,
+    "front": "Cahokia",
+    "back": "The largest pre-Columbian settlement north of Mexico (near modern St. Louis); center of the Mississippian mound-building culture at its peak around 1050-1200 CE."
+  },
+  {
+    "id": "p1-t2",
+    "period": 1,
+    "front": "Haudenosaunee (Iroquois) Confederacy",
+    "back": "A powerful league of five (later six) Native nations united by the Great Law of Peace; noted for its representative, matrilineal political structure."
+  },
+  {
+    "id": "p1-t3",
+    "period": 1,
+    "front": "Columbian Exchange",
+    "back": "The massive transatlantic exchange of crops, animals, people, and diseases after 1492 that transformed both hemispheres and devastated Native populations."
+  },
+  {
+    "id": "p1-t4",
+    "period": 1,
+    "front": "encomienda",
+    "back": "A Spanish labor system granting colonists the right to extract tribute and labor from Native peoples in exchange for 'Christianizing' them."
+  },
+  {
+    "id": "p1-t5",
+    "period": 1,
+    "front": "conquistador",
+    "back": "Spanish conqueror/explorer (e.g., Cortes, Pizarro, de Soto) who, aided by disease and Native allies, overthrew Indigenous empires for gold and land."
+  },
+  {
+    "id": "p1-t6",
+    "period": 1,
+    "front": "mission system",
+    "back": "Spanish chain of missions (e.g., in the Southwest and Florida) aimed at converting and settling Native peoples under church and crown control."
+  },
+  {
+    "id": "p1-t7",
+    "period": 1,
+    "front": "Treaty of Tordesillas (1494)",
+    "back": "Spain and Portugal's agreement, mediated by the Pope, dividing the non-Christian world between them-allocating Brazil to Portugal."
+  },
+  {
+    "id": "p1-t8",
+    "period": 1,
+    "front": "St. Augustine (1565)",
+    "back": "Oldest continuously occupied European settlement in what is now the United States, founded by Spain in Florida."
+  },
+  {
+    "id": "p2-t1",
+    "period": 2,
+    "front": "Jamestown (1607)",
+    "back": "First permanent English settlement in North America, founded by the Virginia Company; survived only after tobacco became a profitable cash crop."
+  },
+  {
+    "id": "p2-t2",
+    "period": 2,
+    "front": "headright system",
+    "back": "Virginia's system granting land (about 50 acres) to anyone who paid for an immigrant's passage, encouraging settlement and plantations."
+  },
+  {
+    "id": "p2-t3",
+    "period": 2,
+    "front": "Bacon's Rebellion (1676)",
+    "back": "Armed uprising of poor whites and enslaved Blacks against Virginia's elite; its suppression helped harden racial slavery to divide the lower classes."
+  },
+  {
+    "id": "p2-t4",
+    "period": 2,
+    "front": "chattel slavery",
+    "back": "A system treating enslaved people as permanent, hereditary property-an institution codified in colonial law, especially after Bacon's Rebellion."
+  },
+  {
+    "id": "p2-t5",
+    "period": 2,
+    "front": "Puritans / 'city upon a hill'",
+    "back": "Massachusetts Bay colonists seeking to purify the Church of England; Winthrop's phrase expressed their vision of a model Christian commonwealth."
+  },
+  {
+    "id": "p2-t6",
+    "period": 2,
+    "front": "Mayflower Compact (1620)",
+    "back": "Agreement by Plymouth Pilgrims to govern themselves by consent-an early covenant of self-government in English America."
+  },
+  {
+    "id": "p2-t7",
+    "period": 2,
+    "front": "Quakers / William Penn",
+    "back": "Religious dissenters who founded Pennsylvania (1682) on religious toleration, fair dealings with Native peoples, and representative government."
+  },
+  {
+    "id": "p2-t8",
+    "period": 2,
+    "front": "First Great Awakening",
+    "back": "1730s-40s evangelical revival (Edwards, Whitefield) stressing personal conversion; democratized religion and split churches into 'New' and 'Old Lights.'"
+  },
+  {
+    "id": "p3-t1",
+    "period": 3,
+    "front": "French and Indian War (1754-63)",
+    "back": "The North American theater of the Seven Years' War; Britain's victory expelled France from the continent but left huge debts and new taxes."
+  },
+  {
+    "id": "p3-t2",
+    "period": 3,
+    "front": "Proclamation of 1763",
+    "back": "British order forbidding settlement west of the Appalachians, issued after Pontiac's Rebellion-angering colonists hungry for western land."
+  },
+  {
+    "id": "p3-t3",
+    "period": 3,
+    "front": "'No taxation without representation'",
+    "back": "Colonial argument that Parliament could not tax Americans who elected no representatives, central to resistance to the Stamp Act."
+  },
+  {
+    "id": "p3-t4",
+    "period": 3,
+    "front": "Common Sense (1776)",
+    "back": "Thomas Paine's best-selling pamphlet attacking monarchy and arguing plainly for independence, shifting public opinion toward revolution."
+  },
+  {
+    "id": "p3-t5",
+    "period": 3,
+    "front": "Declaration of Independence (1776)",
+    "back": "Jefferson's statement proclaiming independence and the self-evident truths of equality and unalienable rights-invoked by every later reform movement."
+  },
+  {
+    "id": "p3-t6",
+    "period": 3,
+    "front": "Articles of Confederation",
+    "back": "The first U.S. constitution (1781); created a weak central government that proved unable to tax or enforce laws, prompting the 1787 Convention."
+  },
+  {
+    "id": "p3-t7",
+    "period": 3,
+    "front": "Federalism / checks and balances",
+    "back": "Constitutional system dividing power between nation and states and among legislative, executive, and judicial branches to prevent tyranny."
+  },
+  {
+    "id": "p3-t8",
+    "period": 3,
+    "front": "The Federalist Papers",
+    "back": "85 essays by Hamilton, Madison, and Jay urging Constitution ratification; key interpretations of faction (No. 10) and separated powers (No. 51)."
+  },
+  {
+    "id": "p3-t9",
+    "period": 3,
+    "front": "Alien and Sedition Acts (1798)",
+    "back": "Federalist laws tightening residency rules and criminalizing criticism of the government; countered by the Virginia and Kentucky Resolutions."
+  },
+  {
+    "id": "p4-t1",
+    "period": 4,
+    "front": "Marbury v. Madison (1803)",
+    "back": "Chief Justice Marshall's ruling that established judicial review-the Supreme Court's power to strike down unconstitutional laws."
+  },
+  {
+    "id": "p4-t2",
+    "period": 4,
+    "front": "Louisiana Purchase (1803)",
+    "back": "Jefferson's purchase of the vast French territory doubling U.S. size; raised constitutional and slavery-expansion questions."
+  },
+  {
+    "id": "p4-t3",
+    "period": 4,
+    "front": "Market Revolution",
+    "back": "Early-1800s transformation of the economy through transportation (canals, railroads), factories, cash crops, and a national market."
+  },
+  {
+    "id": "p4-t4",
+    "period": 4,
+    "front": "Erie Canal (1825)",
+    "back": "Canal linking the Great Lakes to the Hudson River/New York City; slashed shipping costs and spurred western settlement."
+  },
+  {
+    "id": "p4-t5",
+    "period": 4,
+    "front": "Indian Removal Act (1830) / Trail of Tears",
+    "back": "Jackson's policy of forced removal of eastern Native nations westward; the Cherokee's deadly march (1838) symbolized its human cost."
+  },
+  {
+    "id": "p4-t6",
+    "period": 4,
+    "front": "Manifest Destiny",
+    "back": "The belief that the U.S. was destined-by God and nature-to expand across the continent, used to justify war and annexation."
+  },
+  {
+    "id": "p4-t7",
+    "period": 4,
+    "front": "Seneca Falls Convention (1848)",
+    "back": "First women's rights convention; its Declaration of Sentiments demanded legal and political equality, including the vote."
+  },
+  {
+    "id": "p4-t8",
+    "period": 4,
+    "front": "Mexican-American War (1846-48)",
+    "back": "War of conquest yielding California and the Southwest; reignited the debate over slavery's expansion into new territories."
+  },
+  {
+    "id": "p4-t9",
+    "period": 4,
+    "front": "transcendentalism",
+    "back": "Emerson and Thoreau's philosophy of self-reliance and individual conscience; Thoreau's 'Civil Disobedience' inspired later reformers."
+  },
+  {
+    "id": "p5-t1",
+    "period": 5,
+    "front": "Wilmot Proviso (1846)",
+    "back": "Failed proposal to ban slavery from territory taken from Mexico; it made slavery's expansion the central political issue."
+  },
+  {
+    "id": "p5-t2",
+    "period": 5,
+    "front": "Compromise of 1850",
+    "back": "Package admitting California as free, setting popular sovereignty elsewhere, and stiffening the Fugitive Slave Act-which inflamed the North."
+  },
+  {
+    "id": "p5-t3",
+    "period": 5,
+    "front": "Kansas-Nebraska Act (1854)",
+    "back": "Applied popular sovereignty to the plains, repealing the Missouri Compromise line and sparking 'Bleeding Kansas' and the Republican Party."
+  },
+  {
+    "id": "p5-t4",
+    "period": 5,
+    "front": "Dred Scott v. Sandford (1857)",
+    "back": "Supreme Court ruling that Black Americans were not citizens and Congress could not ban slavery in territories-enraging the North."
+  },
+  {
+    "id": "p5-t5",
+    "period": 5,
+    "front": "Emancipation Proclamation (1863)",
+    "back": "Lincoln's wartime order freeing enslaved people in rebellious states and opening the army to Black soldiers."
+  },
+  {
+    "id": "p5-t6",
+    "period": 5,
+    "front": "13th, 14th, 15th Amendments",
+    "back": "Abolished slavery, guaranteed birthright citizenship and equal protection, and granted Black male suffrage-the 'Reconstruction Amendments.'"
+  },
+  {
+    "id": "p5-t7",
+    "period": 5,
+    "front": "Freedmen's Bureau (1865)",
+    "back": "First federal social-welfare agency, aiding formerly enslaved people with food, schools, labor contracts, and legal help."
+  },
+  {
+    "id": "p5-t8",
+    "period": 5,
+    "front": "Compromise of 1877",
+    "back": "Deal ending Reconstruction: Hayes gained the presidency, federal troops withdrew from the South, and Jim Crow followed."
+  },
+  {
+    "id": "p6-t1",
+    "period": 6,
+    "front": "Second Industrial Revolution",
+    "back": "Post-Civil War economic boom driven by railroads, steel, oil, electricity, and mass production, creating national markets and giant firms."
+  },
+  {
+    "id": "p6-t2",
+    "period": 6,
+    "front": "Laissez-faire / Social Darwinism",
+    "back": "Doctrine of minimal government regulation of business, justified by applying 'survival of the fittest' to the economy."
+  },
+  {
+    "id": "p6-t3",
+    "period": 6,
+    "front": "Gilded Age",
+    "back": "Coined by Mark Twain, describing the late-1800s era of surface prosperity over deep corruption, inequality, and political stalemate."
+  },
+  {
+    "id": "p6-t4",
+    "period": 6,
+    "front": "Knights of Labor / AFL",
+    "back": "Labor organizations of the era: the inclusive Knights (declined after Haymarket) and the craft-based American Federation of Labor."
+  },
+  {
+    "id": "p6-t5",
+    "period": 6,
+    "front": "Homestead / Pullman strikes",
+    "back": "Major defeated industrial strikes (1892, 1894) showing employers' and government's power to crush organized labor."
+  },
+  {
+    "id": "p6-t6",
+    "period": 6,
+    "front": "Dawes Act (1887)",
+    "back": "Law breaking up reservations into individual allotments to 'assimilate' Native peoples, transferring millions of acres to whites."
+  },
+  {
+    "id": "p6-t7",
+    "period": 6,
+    "front": "Plessy v. Ferguson (1896)",
+    "back": "Supreme Court decision upholding 'separate but equal' and legitimizing Jim Crow segregation until Brown (1954)."
+  },
+  {
+    "id": "p6-t8",
+    "period": 6,
+    "front": "Populist (People's) Party",
+    "back": "Party of farmers and laborers (Omaha Platform, 1892) demanding free silver, income tax, and railroad regulation-many later enacted."
+  },
+  {
+    "id": "p6-t9",
+    "period": 6,
+    "front": "Spanish-American War (1898)",
+    "back": "'Splendid little war' yielding Cuba, Puerto Rico, Guam, and the Philippines and making the U.S. an overseas empire."
+  },
+  {
+    "id": "p7-t1",
+    "period": 7,
+    "front": "Progressivism",
+    "back": "Early-1900s reform movement targeting political corruption, monopoly, and social ills through government regulation and democracy."
+  },
+  {
+    "id": "p7-t2",
+    "period": 7,
+    "front": "Muckrakers",
+    "back": "Investigative journalists (Riis, Tarbell, Sinclair, Steffens) exposing urban poverty, monopolies, and unsafe food."
+  },
+  {
+    "id": "p7-t3",
+    "period": 7,
+    "front": "16th-19th Amendments",
+    "back": "Progressive-era reforms: income tax, direct election of senators, Prohibition, and women's suffrage."
+  },
+  {
+    "id": "p7-t4",
+    "period": 7,
+    "front": "World War I (1917-18)",
+    "back": "U.S. entry 'to make the world safe for democracy'; brought mobilization, repression, and, after, isolationism."
+  },
+  {
+    "id": "p7-t5",
+    "period": 7,
+    "front": "Espionage & Sedition Acts (1917-18)",
+    "back": "Wartime laws criminalizing dissent, upheld in Schenck v. United States ('clear and present danger')."
+  },
+  {
+    "id": "p7-t6",
+    "period": 7,
+    "front": "Harlem Renaissance",
+    "back": "1920s flowering of Black art, literature, and politics in Harlem (Hughes, Locke, etc.) expressing the 'New Negro.'"
+  },
+  {
+    "id": "p7-t7",
+    "period": 7,
+    "front": "New Deal (1933-39)",
+    "back": "FDR's response to the Great Depression: relief, recovery, and reform (Social Security, TVA, Wagner Act, SEC)."
+  },
+  {
+    "id": "p7-t8",
+    "period": 7,
+    "front": "Executive Order 9066 (1942)",
+    "back": "Ordered Japanese-American internment in camps (e.g., Manzanar), upheld in Korematsu v. United States."
+  },
+  {
+    "id": "p7-t9",
+    "period": 7,
+    "front": "Manhattan Project",
+    "back": "Secret WWII program (Los Alamos) that built the atomic bomb, tested at Trinity and used on Hiroshima and Nagasaki."
+  },
+  {
+    "id": "p8-t1",
+    "period": 8,
+    "front": "Containment",
+    "back": "Cold War strategy (Truman Doctrine, Marshall Plan, NATO) of blocking Soviet/communist expansion around the world."
+  },
+  {
+    "id": "p8-t2",
+    "period": 8,
+    "front": "McCarthyism / Second Red Scare",
+    "back": "Early-1950s hunt for communists in government and culture, led by Senator Joseph McCarthy amid Cold War fears."
+  },
+  {
+    "id": "p8-t3",
+    "period": 8,
+    "front": "Brown v. Board (1954)",
+    "back": "Supreme Court ruling that struck down 'separate but equal' school segregation, launching the modern Civil Rights Movement."
+  },
+  {
+    "id": "p8-t4",
+    "period": 8,
+    "front": "Civil Rights Act (1964)",
+    "back": "Banned segregation in public accommodations and employment discrimination-the movement's central legislative victory."
+  },
+  {
+    "id": "p8-t5",
+    "period": 8,
+    "front": "Voting Rights Act (1965)",
+    "back": "Outlawed literacy tests and sent federal examiners South, finally enforcing the 15th Amendment for Black voters."
+  },
+  {
+    "id": "p8-t6",
+    "period": 8,
+    "front": "Great Society",
+    "back": "LBJ's 1960s agenda of domestic reform: Medicare, Medicaid, civil rights, education, and War on Poverty programs."
+  },
+  {
+    "id": "p8-t7",
+    "period": 8,
+    "front": "Vietnam War",
+    "back": "Cold War conflict (U.S. escalated 1964-73) that deeply divided Americans and ended with the fall of Saigon (1975)."
+  },
+  {
+    "id": "p8-t8",
+    "period": 8,
+    "front": "Watergate (1972-74)",
+    "back": "Scandal over Nixon's cover-up of a political break-in, leading to his resignation and a crisis of public trust."
+  },
+  {
+    "id": "p9-t1",
+    "period": 9,
+    "front": "Reagan Revolution (1980)",
+    "back": "Conservative realignment built on tax cuts, deregulation, military buildup, and appeals to the 'New Right' and Religious Right."
+  },
+  {
+    "id": "p9-t2",
+    "period": 9,
+    "front": "Supply-side economics",
+    "back": "Reagan's theory that cutting taxes and regulation would spur investment and growth-'trickle-down' economics."
+  },
+  {
+    "id": "p9-t3",
+    "period": 9,
+    "front": "End of the Cold War (1989-91)",
+    "back": "Fall of the Berlin Wall and collapse of the Soviet Union, ending four decades of Cold War confrontation."
+  },
+  {
+    "id": "p9-t4",
+    "period": 9,
+    "front": "NAFTA (1994)",
+    "back": "North American Free Trade Agreement linking the U.S., Canada, and Mexico-a milestone of 1990s globalization."
+  },
+  {
+    "id": "p9-t5",
+    "period": 9,
+    "front": "9/11 and the War on Terror",
+    "back": "2001 attacks launching wars in Afghanistan and Iraq, the Patriot Act, and a new security state."
+  },
+  {
+    "id": "p9-t6",
+    "period": 9,
+    "front": "Great Recession (2008)",
+    "back": "Worst economic crisis since the Depression, triggered by a housing and banking collapse; reshaped politics and elected Obama."
+  },
+  {
+    "id": "p9-t7",
+    "period": 9,
+    "front": "Affordable Care Act (2010)",
+    "back": "Largest health-care overhaul since Medicare, extending insurance to millions and becoming a partisan flashpoint."
+  },
+  {
+    "id": "p9-t8",
+    "period": 9,
+    "front": "Partisan polarization",
+    "back": "Deepening divide between the parties in the 21st century, intensified by media, culture wars, and disputed elections."
+  }
+]

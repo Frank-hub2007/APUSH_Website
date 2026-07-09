@@ -1,0 +1,22 @@
+[
+  {
+    "email": "teacher@apush.edu",
+    "role": "admin",
+    "active": true
+  },
+  {
+    "email": "contributor@apush.edu",
+    "role": "contributor",
+    "active": true
+  },
+  {
+    "email": "student@apush.edu",
+    "role": "reader",
+    "active": true
+  },
+  {
+    "email": "demo@apush.edu",
+    "role": "reader",
+    "active": true
+  }
+]

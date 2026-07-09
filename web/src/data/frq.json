@@ -1,0 +1,258 @@
+[
+  {
+    "id": "LEQ-001",
+    "period": 1,
+    "type": "LEQ",
+    "prompt": "Evaluate the extent to which the Columbian Exchange transformed the Americas in the period 1491-1607.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "SAQ-002",
+    "period": 1,
+    "type": "SAQ",
+    "prompt": "Briefly explain ONE way Native societies of North America were diverse before European contact.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "LEQ-003",
+    "period": 2,
+    "type": "LEQ",
+    "prompt": "Evaluate the extent to which the institution of slavery developed differently in the Chesapeake and in New England from 1607 to 1754.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "DBQ-004",
+    "period": 2,
+    "type": "DBQ",
+    "prompt": "Using the documents and your knowledge, evaluate how ideas about religion and freedom shaped colonial societies from 1607 to 1754.",
+    "reviewStatus": "seed",
+    "notes": "Documents: Winthrop, Penn, Maryland Toleration Act, a slave code excerpt, Great Awakening sermon."
+  },
+  {
+    "id": "SAQ-005",
+    "period": 2,
+    "type": "SAQ",
+    "prompt": "Briefly explain ONE cause of Bacon's Rebellion and ONE consequence of it.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "LEQ-006",
+    "period": 3,
+    "type": "LEQ",
+    "prompt": "Evaluate the extent to which the American Revolution transformed American society in the period 1775-1800.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "DBQ-007",
+    "period": 3,
+    "type": "DBQ",
+    "prompt": "Evaluate the relative importance of imperial policies, colonial unity, and Enlightenment ideas in causing the American Revolution.",
+    "reviewStatus": "seed",
+    "notes": "Documents: Stamp Act, Common Sense, Declaration, Boston Massacre image, Tea Party account."
+  },
+  {
+    "id": "SAQ-008",
+    "period": 3,
+    "type": "SAQ",
+    "prompt": "Briefly explain how the Articles of Confederation reflected Americans' fear of centralized power.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "SAQ-009",
+    "period": 3,
+    "type": "SAQ",
+    "prompt": "Briefly explain ONE argument of the Anti-Federalists against ratification of the Constitution.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "LEQ-010",
+    "period": 4,
+    "type": "LEQ",
+    "prompt": "Evaluate the extent to which Jacksonian democracy expanded political democracy between 1820 and 1848.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "LEQ-011",
+    "period": 4,
+    "type": "LEQ",
+    "prompt": "Evaluate the effects of the Market Revolution on the lives of women and workers from 1800 to 1850.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "DBQ-012",
+    "period": 4,
+    "type": "DBQ",
+    "prompt": "Evaluate how the idea of Manifest Destiny shaped national politics in the 1840s.",
+    "reviewStatus": "seed",
+    "notes": "Documents: O'Sullivan, Treaty of Guadalupe Hidalgo, Wilmot Proviso, Cherokee removal, Mexican War message."
+  },
+  {
+    "id": "SAQ-013",
+    "period": 4,
+    "type": "SAQ",
+    "prompt": "Briefly explain ONE goal of the women's rights movement as expressed at Seneca Falls.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "LEQ-014",
+    "period": 5,
+    "type": "LEQ",
+    "prompt": "Evaluate the extent to which the Civil War and Reconstruction transformed the status of African Americans.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "DBQ-015",
+    "period": 5,
+    "type": "DBQ",
+    "prompt": "Evaluate the extent to which the debate over slavery's expansion caused the Civil War.",
+    "reviewStatus": "seed",
+    "notes": "Documents: Compromise of 1850, Dred Scott, Lincoln-Douglas, John Brown, Fugitive Slave Act, secession declaration."
+  },
+  {
+    "id": "SAQ-016",
+    "period": 5,
+    "type": "SAQ",
+    "prompt": "Briefly explain ONE provision of the 14th Amendment and its significance.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "SAQ-017",
+    "period": 5,
+    "type": "SAQ",
+    "prompt": "Briefly explain ONE reason Reconstruction came to an end in 1877.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "LEQ-018",
+    "period": 6,
+    "type": "LEQ",
+    "prompt": "Evaluate the effects of industrialization on the American economy and society from 1865 to 1898.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "LEQ-019",
+    "period": 6,
+    "type": "LEQ",
+    "prompt": "Evaluate the extent to which the federal government attempted to assimilate Native Americans in the period 1865-1898.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "DBQ-020",
+    "period": 6,
+    "type": "DBQ",
+    "prompt": "Evaluate how farmers and workers responded to industrial capitalism in the Gilded Age.",
+    "reviewStatus": "seed",
+    "notes": "Documents: Populist/Omaha Platform, Homestead/Pullman accounts, Carnegie Gospel of Wealth, Jacob Riis, Plessy."
+  },
+  {
+    "id": "SAQ-021",
+    "period": 6,
+    "type": "SAQ",
+    "prompt": "Briefly explain ONE way the Chinese Exclusion Act reflected debates over immigration and labor.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "LEQ-022",
+    "period": 7,
+    "type": "LEQ",
+    "prompt": "Evaluate the extent to which Progressive reformers changed American society and politics from 1890 to 1920.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "LEQ-023",
+    "period": 7,
+    "type": "LEQ",
+    "prompt": "Evaluate the extent to which the New Deal changed the role of the federal government in the economy.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "DBQ-024",
+    "period": 7,
+    "type": "DBQ",
+    "prompt": "Evaluate the effects of World War II on American society at home.",
+    "reviewStatus": "seed",
+    "notes": "Documents: Executive Order 9066, wartime propaganda, Rosie the Riveter, Bracero, Zoot Suit riots, Double V."
+  },
+  {
+    "id": "SAQ-025",
+    "period": 7,
+    "type": "SAQ",
+    "prompt": "Briefly explain ONE effect of World War I on civil liberties in the United States.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "LEQ-026",
+    "period": 8,
+    "type": "LEQ",
+    "prompt": "Evaluate the extent to which the Civil Rights Movement achieved its goals from 1954 to 1968.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "DBQ-027",
+    "period": 8,
+    "type": "DBQ",
+    "prompt": "Evaluate the causes and effects of the United States' involvement in the Vietnam War.",
+    "reviewStatus": "seed",
+    "notes": "Documents: Gulf of Tonkin, Tet, Pentagon Papers, Kent State, MLK Beyond Vietnam, antiwar protest image."
+  },
+  {
+    "id": "SAQ-028",
+    "period": 8,
+    "type": "SAQ",
+    "prompt": "Briefly explain ONE example of containment in action during the early Cold War.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "SAQ-029",
+    "period": 8,
+    "type": "SAQ",
+    "prompt": "Briefly explain ONE cause of the rise of conservatism in the 1970s.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "LEQ-030",
+    "period": 9,
+    "type": "LEQ",
+    "prompt": "Evaluate the extent to which the Reagan presidency changed American politics and the economy after 1980.",
+    "reviewStatus": "seed",
+    "notes": ""
+  },
+  {
+    "id": "DBQ-031",
+    "period": 9,
+    "type": "DBQ",
+    "prompt": "Evaluate how the United States responded to challenges at home and abroad after the Cold War.",
+    "reviewStatus": "seed",
+    "notes": "Documents: NAFTA, 9/11/Patriot Act, Bush doctrine, Obama ACA, 2008 crisis, globalization data."
+  },
+  {
+    "id": "SAQ-032",
+    "period": 9,
+    "type": "SAQ",
+    "prompt": "Briefly explain ONE effect of 9/11 on American foreign policy.",
+    "reviewStatus": "seed",
+    "notes": ""
+  }
+]

@@ -1,0 +1,371 @@
+{
+  "themes": [
+    {
+      "code": "NAT",
+      "name": "American and National Identity",
+      "blurb": "How ideas of what it means to be 'American'-citizenship, national character, shared values-have formed and been contested."
+    },
+    {
+      "code": "WXT",
+      "name": "Work, Exchange, and Technology",
+      "blurb": "The economy: labor systems, trade, markets, technology, and the role of government in shaping economic life."
+    },
+    {
+      "code": "GEO",
+      "name": "Geography and the Environment",
+      "blurb": "How geography, the environment, and migration shaped where and how Americans lived and competed for land and resources."
+    },
+    {
+      "code": "MIG",
+      "name": "Migration and Settlement",
+      "blurb": "Peopling the continent: immigration, internal migration, forced movement, and their effects on society."
+    },
+    {
+      "code": "POL",
+      "name": "Politics and Power",
+      "blurb": "Government structures, political participation, parties, and struggles over power and rights."
+    },
+    {
+      "code": "WOR",
+      "name": "America in the World",
+      "blurb": "Foreign policy, war, diplomacy, imperialism, and the United States' role beyond its borders."
+    },
+    {
+      "code": "CUL",
+      "name": "Culture and Society",
+      "blurb": "Ideas, beliefs, religion, the arts, and the everyday culture that shaped American life and reform movements."
+    }
+  ],
+  "periods": [
+    {
+      "num": 1,
+      "name": "Native Societies and European Exploration",
+      "years": "1491-1607",
+      "lens": "Before and just after sustained European contact: diverse Native societies, West African and European Old Worlds, and the Columbian Exchange.",
+      "overview": [
+        "Period 1 spans the century before English settlement. Native North America was not empty or uniform: it held diverse, complex societies-from the mound-building Mississippians at Cahokia to the Haudenosaunee (Iroquois) Confederacy, Pueblo peoples of the Southwest, and coastal Algonquian nations.",
+        "Three Old Worlds-Native America, West Africa, and Western Europe-converged after 1492. Spain led the conquest, extracting silver and building missions in the Southwest and Florida; the French and Dutch built fur-trade networks. The Columbian Exchange moved crops, animals, and (devastatingly) disease across the Atlantic, reshaping the entire globe.",
+        "Key concepts: diverse Native societies, the Columbian Exchange, European claims and conquest models, and the beginnings of African slavery in the Americas."
+      ],
+      "focusThemes": [
+        "GEO",
+        "MIG",
+        "WOR",
+        "CUL"
+      ],
+      "keyTerms": [
+        "Cahokia",
+        "Haudenosaunee (Iroquois) Confederacy",
+        "Columbian Exchange",
+        "encomienda",
+        "conquistador",
+        "mission system",
+        "Pueblo peoples",
+        "matrilineal society",
+        "Treaty of Tordesillas",
+        "St. Augustine",
+        "Roanoke (Lost Colony)"
+      ],
+      "color": "#9b6d3a"
+    },
+    {
+      "num": 2,
+      "name": "Colonization",
+      "years": "1607-1754",
+      "lens": "The English (and continuing Spanish/French) colonization of North America: plantation slavery, colonial societies, imperial rivalries, and the roots of American ideas of freedom.",
+      "overview": [
+        "Period 2 covers English colonization from Jamestown to the eve of the imperial crisis. The Chesapeake built a tobacco economy on indentured servants and, after 1619, African slavery that hardened into hereditary racial bondage (codified after Bacon's Rebellion).",
+        "New England's Puritans built 'city upon a hill' communities of self-governance and religious intensity, while the Middle Colonies (especially Pennsylvania) became diverse and commercial. Spain's Southwest missions and France's fur-trade empire continued.",
+        "Toward 1750, colonial societies grew more stratified; the First Great Awakening democratized religion and the Enlightenment spread ideas of reason and liberty-setting the intellectual stage for revolution."
+      ],
+      "focusThemes": [
+        "MIG",
+        "WXT",
+        "CUL",
+        "POL"
+      ],
+      "keyTerms": [
+        "Jamestown",
+        "headright system",
+        "Bacon's Rebellion",
+        "chattel slavery",
+        "Mayflower Compact",
+        "Puritans / 'city upon a hill'",
+        "Anne Hutchinson",
+        "Half-Way Covenant",
+        "Quakers / William Penn",
+        "mercantilism",
+        "First Great Awakening",
+        "Jonathan Edwards / George Whitefield",
+        "Stono Rebellion",
+        "Enlightenment / Benjamin Franklin"
+      ],
+      "color": "#7b1e2b"
+    },
+    {
+      "num": 3,
+      "name": "Revolution and Early Republic",
+      "years": "1754-1800",
+      "lens": "The imperial crisis, the Revolution, independence, the Constitution, and the first party system of the 1790s.",
+      "overview": [
+        "Period 3 runs from the French and Indian War through the election of 1800. Victory in the Seven Years' War doubled Britain's debt and prompted new taxes, igniting a crisis over 'no taxation without representation.'",
+        "The Declaration of Independence (1776) proclaimed equality and consent of the governed; the war, won with crucial French aid at Saratoga and Yorktown, secured independence. The weak Articles of Confederation gave way to the 1787 Constitution, defended in The Federalist and balanced by the Bill of Rights.",
+        "The 1790s saw the first party system (Hamilton's Federalists vs. Jefferson's Republicans), debates over federal power (Whiskey Rebellion, national bank), and the Alien and Sedition Acts countered by the Virginia and Kentucky Resolutions."
+      ],
+      "focusThemes": [
+        "POL",
+        "NAT",
+        "WOR"
+      ],
+      "keyTerms": [
+        "French and Indian War / Seven Years' War",
+        "Pontiac's Rebellion / Proclamation of 1763",
+        "Stamp Act / 'no taxation without representation'",
+        "Boston Massacre / Boston Tea Party",
+        "Intolerable (Coercive) Acts",
+        "Common Sense (Paine)",
+        "Declaration of Independence",
+        "Republican motherhood",
+        "Articles of Confederation",
+        "Constitution / federalism / checks and balances",
+        "The Federalist Papers",
+        "Bill of Rights",
+        "Hamilton's financial plan",
+        "Whiskey Rebellion",
+        "Alien and Sedition Acts / Virginia and Kentucky Resolutions"
+      ],
+      "color": "#10233a"
+    },
+    {
+      "num": 4,
+      "name": "Democracy and Expansion",
+      "years": "1800-1848",
+      "lens": "Jeffersonian and Jacksonian democracy, the Market Revolution, westward expansion, Manifest Destiny, and antebellum reform.",
+      "overview": [
+        "Period 4 covers the young republic's growth. Jefferson's Louisiana Purchase doubled the nation; the War of 1812 sealed American independence and sparked nationalism. The Market Revolution-transportation (Erie Canal, railroads), factories, and cash-crop agriculture-remade the economy and everyday life.",
+        "Jacksonian democracy expanded white male suffrage but also meant Indian Removal (Trail of Tears), the Bank War, and the Nullification Crisis over states' rights.",
+        "Manifest Destiny drove Texans to independence, pioneers to Oregon, and the U.S. into war with Mexico (1846-48), reopening the explosive question of slavery's expansion. Meanwhile, the Second Great Awakening fueled reform: abolition, women's rights (Seneca Falls), temperance, and transcendentalism."
+      ],
+      "focusThemes": [
+        "POL",
+        "WXT",
+        "MIG",
+        "GEO",
+        "CUL"
+      ],
+      "keyTerms": [
+        "Marbury v. Madison (judicial review)",
+        "Louisiana Purchase",
+        "Embargo Act",
+        "War of 1812",
+        "Era of Good Feelings",
+        "Monroe Doctrine",
+        "Market Revolution",
+        "Erie Canal",
+        "Indian Removal Act / Trail of Tears",
+        "Jacksonian democracy / spoils system",
+        "Nullification Crisis",
+        "Manifest Destiny",
+        "Texas annexation / Mexican-American War",
+        "Seneca Falls / Declaration of Sentiments",
+        "transcendentalism / Emerson / Thoreau",
+        "Second Great Awakening / Charles Finney"
+      ],
+      "color": "#2f6b4f"
+    },
+    {
+      "num": 5,
+      "name": "Civil War and Reconstruction",
+      "years": "1844-1877",
+      "lens": "The sectional crisis, the Civil War, emancipation, and Reconstruction's promise and overthrow.",
+      "overview": [
+        "Period 5 centers on the conflict over slavery's expansion and its outcome. The Wilmot Proviso, Compromise of 1850, Kansas-Nebraska Act, Dred Scott decision, and John Brown's raid hardened sectional lines until Lincoln's 1860 election prompted secession.",
+        "The Civil War (1861-65) became, through the Emancipation Proclamation and Black enlistment, a war for freedom. Union victories at Gettysburg, Vicksburg, and Atlanta doomed the Confederacy; Lee surrendered at Appomattox in April 1865, days before Lincoln's assassination.",
+        "Reconstruction (1865-77) briefly enfranchised Black men and passed the 13th, 14th, and 15th Amendments, but white 'Redeemers,' Northern weariness, and the Compromise of 1877 ended federal protection, opening the door to Jim Crow."
+      ],
+      "focusThemes": [
+        "POL",
+        "NAT",
+        "GEO",
+        "CUL"
+      ],
+      "keyTerms": [
+        "Wilmot Proviso",
+        "Compromise of 1850 / Fugitive Slave Act",
+        "Uncle Tom's Cabin",
+        "Kansas-Nebraska Act / Bleeding Kansas",
+        "Dred Scott v. Sandford",
+        "Lincoln-Douglas debates",
+        "John Brown's raid / Harpers Ferry",
+        "Free-Soil Party",
+        "Crittenden Compromise",
+        "Fort Sumter",
+        "Emancipation Proclamation / USCT",
+        "Gettysburg / Vicksburg",
+        "Total war (Sherman)",
+        "Appomattox",
+        "13th, 14th, 15th Amendments",
+        "Freedmen's Bureau",
+        "Radical Reconstruction / Military Reconstruction Act",
+        "Compromise of 1877",
+        "Battle of the Little Bighorn"
+      ],
+      "color": "#5b3a87"
+    },
+    {
+      "num": 6,
+      "name": "Industrialization and Gilded Age",
+      "years": "1865-1898",
+      "lens": "The Second Industrial Revolution, urbanization, labor conflict, the New South, conquest of the West, Populism, and the rise of segregation.",
+      "overview": [
+        "Period 6 is the era of explosive industrial growth. Railroads (the transcontinental line, 1869), steel, oil, and electrification created national markets and giant fortunes, while workers organized against long hours and low pay (Haymarket, Homestead, Pullman strikes).",
+        "The West was conquered: the Dawes Act allotted Native lands, the reservation system confined Plains peoples, and the massacre at Wounded Knee (1890) ended armed resistance. Immigration surged from southern and eastern Europe, remaking cities.",
+        "The New South enforced Jim Crow segregation (Plessy v. Ferguson, 1896) and sharecropping; farmers and laborers formed the Populist (People's) Party demanding free silver and reform. By 1898 the U.S. was an overseas empire after the Spanish-American War."
+      ],
+      "focusThemes": [
+        "WXT",
+        "MIG",
+        "POL",
+        "GEO",
+        "CUL"
+      ],
+      "keyTerms": [
+        "Transcontinental Railroad",
+        "Second Industrial Revolution",
+        "Robber barons / captains of industry (Carnegie, Rockefeller)",
+        "Laissez-faire / Social Darwinism",
+        "Gilded Age",
+        "Labor unions (Knights of Labor, AFL)",
+        "Haymarket, Homestead, Pullman strikes",
+        "New South / sharecropping",
+        "Chinese Exclusion Act",
+        "Dawes Act / assimilation",
+        "Wounded Knee",
+        "Jim Crow / Plessy v. Ferguson",
+        "Booker T. Washington / Tuskegee",
+        "Populist (People's) Party / free silver",
+        "Spanish-American War / imperialism"
+      ],
+      "color": "#b7892f"
+    },
+    {
+      "num": 7,
+      "name": "Imperialism through World War II",
+      "years": "1890-1945",
+      "lens": "Progressive reform, overseas empire, World War I, the 1920s, the Great Depression and New Deal, and World War II.",
+      "overview": [
+        "Period 7 is a dense half-century. The U.S. claimed an overseas empire (Hawaii, Philippines, Panama Canal) and, under the Progressives, regulated trusts, protected consumers, and democratized politics (16th-19th Amendments).",
+        "World War I brought mobilization, repression (Espionage/Sedition Acts), and a Red Scare, followed by Senate rejection of the Versailles treaty and a retreat toward 1920s 'normalcy,' consumerism, and culture wars (Scopes trial).",
+        "The 1929 crash brought the Great Depression; FDR's New Deal built the modern welfare state (Social Security, TVA, labor rights). Pearl Harbor (1941) drew the U.S. into World War II, ending the Depression; the war featured Japanese-American internment, total mobilization, D-Day, and the atomic bomb."
+      ],
+      "focusThemes": [
+        "WOR",
+        "POL",
+        "WXT",
+        "CUL"
+      ],
+      "keyTerms": [
+        "Imperialism / 'White Man's Burden'",
+        "Spanish-American War / Philippines",
+        "Open Door Policy / Roosevelt Corollary",
+        "Progressivism",
+        "Muckrakers (Riis, Tarbell, Sinclair)",
+        "Triangle Shirtwaist Fire",
+        "16th-17th Amendments",
+        "World War I / Zimmermann Telegram",
+        "Espionage & Sedition Acts / Schenck",
+        "14 Points / League of Nations",
+        "Red Scare / Palmer Raids",
+        "Great Migration",
+        "19th Amendment",
+        "Scopes Trial",
+        "Harlem Renaissance",
+        "Stock Market Crash / Great Depression",
+        "New Deal (3 R's)",
+        "Social Security Act",
+        "Dust Bowl",
+        "Pearl Harbor",
+        "Executive Order 9066 / internment",
+        "D-Day",
+        "Manhattan Project / atomic bomb"
+      ],
+      "color": "#a8492a"
+    },
+    {
+      "num": 8,
+      "name": "Cold War and Civil Rights",
+      "years": "1945-1980",
+      "lens": "The Cold War abroad, the Civil Rights Revolution and rights movements at home, Vietnam, and the turn toward conservatism.",
+      "overview": [
+        "Period 8 opens with the Cold War: containment (Truman Doctrine, Marshall Plan, NATO), the nuclear arms race, and proxy wars (Korea), plus McCarthyism at home.",
+        "The affluent 1950s gave way to the Civil Rights Revolution-Brown v. Board, Montgomery, Little Rock, the Freedom Rides, March on Washington, Civil Rights Act (1964) and Voting Rights Act (1965)-alongside the New Left, feminism (NOW), and the Chicano, Native, and gay-rights movements.",
+        "Vietnam divided the nation (Tet Offensive, Kent State), and the era closed with Watergate, détente, the energy crisis, and a rising conservative movement that would carry Reagan to power in 1980."
+      ],
+      "focusThemes": [
+        "WOR",
+        "POL",
+        "CUL",
+        "NAT"
+      ],
+      "keyTerms": [
+        "Containment / Truman Doctrine",
+        "Marshall Plan / NATO",
+        "Korean War",
+        "McCarthyism / Second Red Scare",
+        "Brown v. Board",
+        "Montgomery Bus Boycott / MLK",
+        "Little Rock Nine",
+        "Freedom Rides / Sit-ins",
+        "Civil Rights Act of 1964",
+        "Voting Rights Act of 1965",
+        "Black Power",
+        "Great Society",
+        "Vietnam War / Gulf of Tonkin",
+        "Tet Offensive",
+        "Counterculture / New Left",
+        "Stonewall",
+        "Feminism / Title IX / Roe v. Wade",
+        "Détente / Watergate",
+        "OPEC oil crisis",
+        "Sun Belt / rise of the New Right"
+      ],
+      "color": "#1f6f78"
+    },
+    {
+      "num": 9,
+      "name": "Modern America",
+      "years": "1980-Present",
+      "lens": "The Reagan Revolution, end of the Cold War, globalization, 9/11 and the War on Terror, and 21st-century polarization.",
+      "overview": [
+        "Period 9 begins with the Reagan Revolution: tax cuts, deregulation, a military buildup, and a conservative realignment that reshaped both parties. The Cold War ended with the fall of the Berlin Wall (1989) and Soviet collapse (1991).",
+        "The 1990s brought globalization (NAFTA, WTO), the internet, and a brief 'unipolar moment,' then 9/11 (2001) launched the wars in Afghanistan and Iraq and the War on Terror (Patriot Act).",
+        "The 21st century has seen the Great Recession (2008), the Obama presidency and Affordable Care Act, accelerating polarization, movements for immigrant and LGBTQ rights (Obergefell, 2015), the COVID-19 pandemic and racial reckoning of 2020, and intensifying political division."
+      ],
+      "focusThemes": [
+        "POL",
+        "WOR",
+        "WXT",
+        "CUL"
+      ],
+      "keyTerms": [
+        "Reagan Revolution / supply-side economics",
+        "New Right / Religious Right",
+        "Iran-Contra affair",
+        "End of the Cold War / fall of the Berlin Wall",
+        "Gulf War",
+        "Globalization / NAFTA",
+        "War on Terror / 9/11",
+        "Patriot Act",
+        "Wars in Afghanistan and Iraq",
+        "Great Recession (2008)",
+        "Affordable Care Act (Obamacare)",
+        "Immigration debate / DREAMers",
+        "Tea Party / partisan polarization",
+        "Obergefell v. Hodges",
+        "Black Lives Matter",
+        "COVID-19 pandemic"
+      ],
+      "color": "#3d5a80"
+    }
+  ]
+}

@@ -1,0 +1,3908 @@
+[
+  {
+    "id": "cahokia",
+    "period": 1,
+    "year": 1050,
+    "title": "Cahokia at Its Peak",
+    "lat": 38.6551,
+    "lng": -90.0622,
+    "city": "Collinsville, IL (Mississippian)",
+    "description": "The largest pre-Columbian settlement north of Mexico, Cahokia held perhaps 20,000-30,000 people around massive earthen mounds like Monks Mound. It anchored a Mississippian chiefdom whose trade networks spanned eastern North America.",
+    "apTheme": [
+      "GEO",
+      "MIG",
+      "CUL"
+    ],
+    "significance": "Proves Native North America contained large, complex, stratified societies long before European contact, undercutting the idea of an empty 'wilderness.'",
+    "keywords": [
+      "mississippian",
+      "mound builders",
+      "native",
+      "pre-contact",
+      "monks mound"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 1 (textbook pp. 63-72).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "haudenosaunee-confederacy",
+    "period": 1,
+    "year": 1450,
+    "title": "Haudenosaunee (Iroquois) Confederacy",
+    "lat": 43.0481,
+    "lng": -76.1474,
+    "city": "Onondaga, NY",
+    "description": "The Great Law of Peace united the Mohawk, Oneida, Onondaga, Cayuga, and Seneca into a league governed by a Great Council. It was matrilineal and gave clan mothers real political power.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "A durable model of representative, federal-style inter-tribal governance; its sophistication is often cited as an influence on later American federalism.",
+    "keywords": [
+      "iroquois",
+      "haudenosaunee",
+      "five nations",
+      "great law of peace",
+      "league"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 1 (textbook pp. 65-68).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "columbus-1492",
+    "period": 1,
+    "year": 1492,
+    "title": "Columbus Reaches the Americas",
+    "lat": 18.4728,
+    "lng": -69.8857,
+    "city": "Hispaniola (Caribbean)",
+    "description": "Sailing for Spain, Christopher Columbus made landfall in the Caribbean and initiated sustained European contact with the Americas. Subsequent voyages began the Columbian Exchange of people, crops, animals, and pathogens.",
+    "apTheme": [
+      "WOR",
+      "GEO",
+      "MIG"
+    ],
+    "significance": "Began the Columbian Exchange and European colonization-a demographic catastrophe for Native peoples and the starting point of a globalized Atlantic world.",
+    "keywords": [
+      "columbus",
+      "caribbean",
+      "columbian exchange",
+      "spain",
+      "contact"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 1 (textbook pp. 80-87).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "cabot-1497",
+    "period": 1,
+    "year": 1497,
+    "title": "John Cabot Reaches Newfoundland",
+    "lat": 48.67,
+    "lng": -53.95,
+    "city": "Newfoundland (Atlantic coast)",
+    "description": "Sailing under an English commission, the Venetian navigator John Cabot reached the North Atlantic coast of North America, giving England an early claim to the continent.",
+    "apTheme": [
+      "WOR",
+      "GEO"
+    ],
+    "significance": "Established the English claim to North America that colonists would later invoke, centuries before Jamestown.",
+    "keywords": [
+      "cabot",
+      "newfoundland",
+      "england",
+      "exploration",
+      "cod"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 1-2 (textbook pp. 76, 129-130).",
+    "reviewStatus": "seed"
+  },
+  {
+    "id": "ponce-de-leon-1513",
+    "period": 1,
+    "year": 1513,
+    "title": "Ponce de Leon Claims Florida",
+    "lat": 30.4383,
+    "lng": -84.2807,
+    "city": "Florida",
+    "description": "Spanish explorer Juan Ponce de Leon led the first documented European expedition to Florida, which Spain claimed as part of its growing empire.",
+    "apTheme": [
+      "WOR",
+      "GEO",
+      "MIG"
+    ],
+    "significance": "Spain's Florida claim gave it an early foothold in what is now the United States, including the future site of St. Augustine.",
+    "keywords": [
+      "ponce de leon",
+      "florida",
+      "spain",
+      "exploration"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 1 (textbook p. 95).",
+    "reviewStatus": "seed"
+  },
+  {
+    "id": "cortes-tenochtitlan",
+    "period": 1,
+    "year": 1519,
+    "title": "Cortes Begins the Conquest of Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332,
+    "city": "Tenochtitlan (Mexico City)",
+    "description": "Hernan Cortes arrived in central Mexico and, aided by Indigenous allies and epidemic disease, overthrew the Aztec Empire by 1521. Vast silver wealth flowed to Spain from the conquered territory.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "MIG"
+    ],
+    "significance": "Modeled the conquest-and-colonization pattern (alliances, disease, resource extraction) that Spain would project northward into the present-day U.S. Southwest.",
+    "keywords": [
+      "cortes",
+      "aztec",
+      "tenochtitlan",
+      "spain",
+      "conquest",
+      "silver"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 1 (textbook pp. 88-94).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "desoto-mississippi",
+    "period": 1,
+    "year": 1541,
+    "title": "de Soto Crosses the Mississippi",
+    "lat": 35.1495,
+    "lng": -90.049,
+    "city": "Near Memphis, TN",
+    "description": "Hernando de Soto's expedition became the first Europeans documented to cross the Mississippi River, spreading disease and violence through the Southeast in search of gold.",
+    "apTheme": [
+      "GEO",
+      "WOR",
+      "MIG"
+    ],
+    "significance": "Spanish entradas devastated Southeastern chiefdoms with disease and violence, reshaping the region's Native geography decades before English settlement.",
+    "keywords": [
+      "de soto",
+      "mississippi river",
+      "southeast",
+      "spain",
+      "expedition"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 1 (textbook pp. 96-97).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "st-augustine-1565",
+    "period": 1,
+    "year": 1565,
+    "title": "Spain Founds St. Augustine",
+    "lat": 29.8947,
+    "lng": -81.3145,
+    "city": "St. Augustine, FL",
+    "description": "Pedro Menendez de Aviles established St. Augustine, the oldest continuously occupied European settlement in what is now the United States, to guard Spain's Atlantic shipping lane.",
+    "apTheme": [
+      "MIG",
+      "WOR",
+      "GEO"
+    ],
+    "significance": "Marks the oldest enduring European settlement in the present-day U.S. and Spain's strategic grip on Florida and the Caribbean approach.",
+    "keywords": [
+      "st augustine",
+      "florida",
+      "spain",
+      "oldest settlement",
+      "menendez"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 1 (textbook pp. 102-103).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "roanoke-1587",
+    "period": 1,
+    "year": 1587,
+    "title": "The 'Lost Colony' of Roanoke",
+    "lat": 35.93,
+    "lng": -75.663,
+    "city": "Roanoke Island, NC",
+    "description": "Walter Raleigh's second Roanoke colony vanished by 1590, leaving only the word 'CROATOAN.' England's first attempt to plant a North American colony had failed.",
+    "apTheme": [
+      "MIG",
+      "WOR",
+      "NAT"
+    ],
+    "significance": "England's failed first colony revealed how dependent colonial survival was on reliable supply, local alliances, and sustained commitment.",
+    "keywords": [
+      "roanoke",
+      "lost colony",
+      "raleigh",
+      "england",
+      "virginia dare"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 2 (textbook pp. 132-136).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "pueblo-acoma-1599",
+    "period": 1,
+    "year": 1599,
+    "title": "Acoma Pueblo and the Spanish Southwest",
+    "lat": 34.9165,
+    "lng": -107.0,
+    "city": "Acoma Pueblo, NM",
+    "description": "After the Acoma War, Spanish forces under Juan de Onate violently punished Acoma Pueblo, signaling the harsh onset of colonial rule in the Southwest and the mission system.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "CUL"
+    ],
+    "significance": "Illustrates Spanish colonial authority, the mission/pueblo system, and Native resistance that would later erupt in the 1680 Pueblo Revolt.",
+    "keywords": [
+      "acoma",
+      "pueblo",
+      "onate",
+      "new mexico",
+      "spain",
+      "missions"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 1 (textbook pp. 99-101).",
+    "reviewStatus": "seed"
+  },
+  {
+    "id": "jamestown-1607",
+    "period": 2,
+    "year": 1607,
+    "title": "Jamestown Founded",
+    "lat": 37.209,
+    "lng": -76.7735,
+    "city": "Jamestown, VA",
+    "description": "The Virginia Company established Jamestown, the first enduring English settlement in North America. Starvation, disease, and conflict with Powhatan gave way to survival once tobacco took hold.",
+    "apTheme": [
+      "MIG",
+      "WXT",
+      "GEO"
+    ],
+    "significance": "Launches permanent English settlement of North America and the cash-crop plantation economy that would drive Virginia-and American slavery.",
+    "keywords": [
+      "jamestown",
+      "virginia company",
+      "tobacco",
+      "powhatan",
+      "john smith",
+      "starving time"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 2 (textbook pp. 142-149).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "santa-fe-1610",
+    "period": 2,
+    "year": 1610,
+    "title": "Spain Establishes Santa Fe",
+    "lat": 35.687,
+    "lng": -105.9379,
+    "city": "Santa Fe, NM",
+    "description": "Spain made Santa Fe the capital of New Mexico, consolidating its northern frontier of missions and presidios among the Pueblo peoples.",
+    "apTheme": [
+      "MIG",
+      "WOR",
+      "GEO"
+    ],
+    "significance": "Anchored Spain's Southwest frontier and set the stage for the 1680 Pueblo Revolt-the most successful Native uprising in North America.",
+    "keywords": [
+      "santa fe",
+      "new mexico",
+      "spain",
+      "missions",
+      "pueblo"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 1 (textbook p. 100); Ch. 2 (textbook p. 184).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "first-africans-1619",
+    "period": 2,
+    "year": 1619,
+    "title": "First Africans Arrive at Point Comfort",
+    "lat": 36.9788,
+    "lng": -76.306,
+    "city": "Point Comfort (Fort Monroe), VA",
+    "description": "A Dutch warship traded about twenty enslaved Africans to Virginia colonists at Point Comfort. Their status was initially fluid, but this is the recorded beginning of African slavery in English North America.",
+    "apTheme": [
+      "MIG",
+      "WXT",
+      "CUL",
+      "NAT"
+    ],
+    "significance": "The seed of hereditary racial slavery-an institution that would shape the entire American economy, politics, and social order.",
+    "keywords": [
+      "1619",
+      "slavery",
+      "africans",
+      "virginia",
+      "point comfort",
+      "chattel"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 2 (textbook pp. 150-156).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "plymouth-1620",
+    "period": 2,
+    "year": 1620,
+    "title": "Plymouth Colony and the Mayflower Compact",
+    "lat": 41.9584,
+    "lng": -70.6673,
+    "city": "Plymouth, MA",
+    "description": "Pilgrim Separatists founded Plymouth and, before landing, signed the Mayflower Compact-a covenant of self-government. Survival depended on aid from the Wampanoag.",
+    "apTheme": [
+      "MIG",
+      "POL",
+      "CUL"
+    ],
+    "significance": "An early act of consensual self-government in English America and the founding of New England's town-and-church social order.",
+    "keywords": [
+      "plymouth",
+      "pilgrims",
+      "mayflower compact",
+      "wampanoag",
+      "new england",
+      "squanto"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 2 (textbook pp. 157-168).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "mass-bay-1630",
+    "period": 2,
+    "year": 1630,
+    "title": "Massachusetts Bay Colony Founded",
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "city": "Boston, MA",
+    "description": "John Winthrop's Puritan 'Great Migration' founded Massachusetts Bay, intending a 'city upon a hill.' Boston became the hub of New England's commerce and religious life.",
+    "apTheme": [
+      "MIG",
+      "CUL",
+      "POL",
+      "NAT"
+    ],
+    "significance": "Established New England's Puritan social order, town meetings, and the idea-exceptionalism-of America as a model for the world.",
+    "keywords": [
+      "massachusetts bay",
+      "puritans",
+      "wintrop",
+      "city upon a hill",
+      "great migration",
+      "boston"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 2 (textbook pp. 161-168).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "maryland-toleration-1649",
+    "period": 2,
+    "year": 1649,
+    "title": "Maryland Act Concerning Religion",
+    "lat": 38.498,
+    "lng": -76.3317,
+    "city": "St. Mary's City, MD",
+    "description": "Maryland's assembly passed the Act Concerning Religion, granting Christians-including Catholics-protection, a direct response to tensions in the Calvert family's Catholic-founded colony.",
+    "apTheme": [
+      "POL",
+      "CUL",
+      "NAT"
+    ],
+    "significance": "An early colonial statute of religious toleration, foreshadowing later American commitments to religious liberty (though limited to Christians).",
+    "keywords": [
+      "maryland",
+      "lord baltimore",
+      "toleration",
+      "catholic",
+      "religion"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 2 (textbook p. 183).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "pequot-war-1637",
+    "period": 2,
+    "year": 1637,
+    "title": "Pequot War",
+    "lat": 41.33,
+    "lng": -72.08,
+    "city": "Mystic, CT",
+    "description": "Connecticut and Massachusetts forces, allied with Narragansett and Mohegan warriors, nearly destroyed the Pequot in a massacre at Mystic. It was New England's first major Indian war.",
+    "apTheme": [
+      "MIG",
+      "POL",
+      "GEO"
+    ],
+    "significance": "Established the brutal pattern by which colonists and rival Native nations would displace Indigenous peoples to expand settlement.",
+    "keywords": [
+      "pequot war",
+      "mystic massacre",
+      "new england",
+      "narragansett",
+      "native"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 2 (textbook pp. 169-172).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "bacons-rebellion-1676",
+    "period": 2,
+    "year": 1676,
+    "title": "Bacon's Rebellion",
+    "lat": 37.209,
+    "lng": -76.7735,
+    "city": "Jamestown, VA",
+    "description": "Nathaniel Bacon led poor whites and enslaved Africans in an armed uprising against Governor Berkeley's Indian policy and elite rule. Rebels burned Jamestown before the revolt collapsed.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "WXT"
+    ],
+    "significance": "A cross-racial alliance of lower sorts terrified the planter elite and helped harden racial slavery to divide poor whites from enslaved Blacks.",
+    "keywords": [
+      "bacons rebellion",
+      "berkeley",
+      "indentured servants",
+      "virginia",
+      "class",
+      "native land"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 3 (textbook pp. 206-215).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "king-philips-war-1675",
+    "period": 2,
+    "year": 1675,
+    "title": "King Philip's War",
+    "lat": 41.7,
+    "lng": -71.1,
+    "city": "New England (Rhode Island / SE Massachusetts)",
+    "description": "Wampanoag leader Metacom ('King Philip') rallied tribes against expanding New England settlements in the deadliest war (per capita) in American history. Native power in southern New England was broken.",
+    "apTheme": [
+      "MIG",
+      "POL",
+      "GEO"
+    ],
+    "significance": "The bloodiest colonial war shattered Native autonomy in New England and expanded colonial land hunger, while spurring tighter imperial control.",
+    "keywords": [
+      "king philips war",
+      "metacom",
+      "wampanoag",
+      "new england",
+      "native"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 3 (textbook pp. 217-221).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "new-amsterdam-1664",
+    "period": 2,
+    "year": 1664,
+    "title": "English Seize New Netherland",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "city": "New Amsterdam / New York, NY",
+    "description": "England seized the Dutch colony of New Netherland and renamed it New York. The ethnically diverse, trade-oriented Dutch city was folded into the English empire.",
+    "apTheme": [
+      "WOR",
+      "MIG",
+      "WXT"
+    ],
+    "significance": "Brought a diverse, commercial, pluralistic colony into English America-New York's cosmopolitan character and slave trade trace directly to this moment.",
+    "keywords": [
+      "new netherland",
+      "new amsterdam",
+      "new york",
+      "dutch",
+      "stuyvesant",
+      "diversity"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 3 (textbook pp. 197-205).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "pennsylvania-1682",
+    "period": 2,
+    "year": 1682,
+    "title": "Pennsylvania Founded",
+    "lat": 39.9526,
+    "lng": -75.1652,
+    "city": "Philadelphia, PA",
+    "description": "William Penn's Quaker 'holy experiment' offered religious toleration, representative government, and relatively fair dealings with Native peoples. Philadelphia quickly became a major port.",
+    "apTheme": [
+      "MIG",
+      "CUL",
+      "POL",
+      "GEO"
+    ],
+    "significance": "A haven for religious dissenters and immigrants, Pennsylvania's pluralism and prosperity made it the most 'American' of the colonies and shaped ideals of religious liberty.",
+    "keywords": [
+      "pennsylvania",
+      "william penn",
+      "quakers",
+      "philadelphia",
+      "holy experiment",
+      "toleration"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 3 (textbook pp. 231-235).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "salem-trials-1692",
+    "period": 2,
+    "year": 1692,
+    "title": "Salem Witch Trials",
+    "lat": 42.5195,
+    "lng": -70.8967,
+    "city": "Salem, MA",
+    "description": "Hysteria in Puritan Salem led to the execution of twenty people (mostly women) for witchcraft, fueled by religious zeal, factional conflict, and anxieties about gender and social change.",
+    "apTheme": [
+      "CUL",
+      "POL",
+      "NAT"
+    ],
+    "significance": "A window into Puritan society's fears-of women, religious deviation, and disorder-and a cautionary case about scapegoating and panic.",
+    "keywords": [
+      "salem",
+      "witch trials",
+      "puritan",
+      "mass hysteria",
+      "religion"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 3 (textbook pp. 222-223).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "georgia-1733",
+    "period": 2,
+    "year": 1733,
+    "title": "Georgia Founded",
+    "lat": 32.0809,
+    "lng": -81.0912,
+    "city": "Savannah, GA",
+    "description": "James Oglethorpe founded Georgia as a debtor refuge and military buffer against Spanish Florida, initially banning slavery and limiting landholding.",
+    "apTheme": [
+      "MIG",
+      "GEO",
+      "POL"
+    ],
+    "significance": "The last of the thirteen colonies, designed as a reformist buffer empire, before slavery and plantation economics overwhelmed its founders' ideals.",
+    "keywords": [
+      "georgia",
+      "oglethorpe",
+      "debtor colony",
+      "savannah",
+      "buffer"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 3 (textbook pp. 236-237).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "stono-rebellion-1739",
+    "period": 2,
+    "year": 1739,
+    "title": "Stono Rebellion",
+    "lat": 32.7765,
+    "lng": -79.9311,
+    "city": "Near Charleston, SC",
+    "description": "Dozens of enslaved Africans seized weapons and marched toward Spanish Florida, killing colonists before being suppressed. It was the largest slave uprising in the mainland colonies.",
+    "apTheme": [
+      "NAT",
+      "POL",
+      "CUL"
+    ],
+    "significance": "Exposed the constant threat slave resistance posed to plantation society, prompting harsher slave codes across the South.",
+    "keywords": [
+      "stono rebellion",
+      "slave revolt",
+      "south carolina",
+      "resistance"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 4 (textbook pp. 278-279).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "great-awakening-1740s",
+    "period": 2,
+    "year": 1741,
+    "title": "The First Great Awakening",
+    "lat": 42.3251,
+    "lng": -72.6312,
+    "city": "Northampton, MA",
+    "description": "Itinerant preachers like George Whitefield and Jonathan Edwards led an evangelical revival stressing personal, emotional conversion. Revivalists split congregations between 'New Lights' and 'Old Lights.'",
+    "apTheme": [
+      "CUL",
+      "NAT"
+    ],
+    "significance": "America's first mass popular movement democratized religious experience, challenged authority, and trained colonists in mass communication and choice.",
+    "keywords": [
+      "great awakening",
+      "whitefield",
+      "jonathan edwards",
+      "revival",
+      "new light",
+      "religion"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 4 (textbook pp. 294-297).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "french-indian-war-1754",
+    "period": 3,
+    "year": 1754,
+    "title": "French and Indian War Begins",
+    "lat": 39.7626,
+    "lng": -79.587,
+    "city": "Fort Necessity, PA",
+    "description": "A young George Washington's clash with French forces at Fort Necessity ignited the Seven Years' War in North America. Britain's 1763 victory expelled France from the continent.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "GEO"
+    ],
+    "significance": "A global war redrew North America, doubled Britain's debt, and set off the imperial crisis that would become the American Revolution.",
+    "keywords": [
+      "french and indian war",
+      "seven years war",
+      "fort necessity",
+      "washington",
+      "pitt",
+      "albany"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 4 (textbook pp. 306-319).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "albany-plan-1754",
+    "period": 3,
+    "year": 1754,
+    "title": "Albany Congress and Plan of Union",
+    "lat": 42.6526,
+    "lng": -73.7562,
+    "city": "Albany, NY",
+    "description": "Delegates from seven colonies met with the Iroquois and endorsed Benjamin Franklin's Albany Plan of Union-a proposal for colonial unity that no colony ratified.",
+    "apTheme": [
+      "POL",
+      "WOR",
+      "NAT"
+    ],
+    "significance": "An early, failed call for intercolonial federation that foreshadowed later arguments for American union.",
+    "keywords": [
+      "albany plan",
+      "benjamin franklin",
+      "join or die",
+      "union",
+      "iroquois"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 4 (textbook pp. 304-305).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "pontiacs-rebellion-1763",
+    "period": 3,
+    "year": 1763,
+    "title": "Pontiac's Rebellion",
+    "lat": 42.3314,
+    "lng": -83.0458,
+    "city": "Detroit, MI",
+    "description": "A confederacy of Native peoples attacked British forts across the Great Lakes and Ohio Country, capturing several and besieging Detroit, in protest of British rule after France's exit.",
+    "apTheme": [
+      "MIG",
+      "POL",
+      "GEO"
+    ],
+    "significance": "Directly prompted the Proclamation of 1763, closing lands west of the Appalachians and angering colonists hungry for western land.",
+    "keywords": [
+      "pontiacs rebellion",
+      "proclamation of 1763",
+      "native",
+      "great lakes",
+      "ohio"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 5 (textbook pp. 329-332).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "stamp-act-congress-1765",
+    "period": 3,
+    "year": 1765,
+    "title": "Stamp Act Congress",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "city": "New York, NY",
+    "description": "In response to the Stamp Act, delegates from nine colonies met and asserted the principle of 'no taxation without representation,' coordinating colonial resistance.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "WXT"
+    ],
+    "significance": "The first intercolonial political assembly set the precedent for continental cooperation and articulated the constitutional argument against Parliament's taxes.",
+    "keywords": [
+      "stamp act",
+      "stamp act congress",
+      "no taxation without representation",
+      "resistance"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 5 (textbook pp. 333-338).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "boston-massacre-1770",
+    "period": 3,
+    "year": 1770,
+    "title": "Boston Massacre",
+    "lat": 42.3588,
+    "lng": -71.0579,
+    "city": "Boston, MA",
+    "description": "British soldiers fired on a taunting crowd, killing five colonists-including Crispus Attucks. Patriots used the event as propaganda to tar British rule as tyrannical.",
+    "apTheme": [
+      "POL",
+      "NAT"
+    ],
+    "significance": "A propaganda turning point that radicalized colonial opinion and is often cited as the first bloodshed of the Revolution.",
+    "keywords": [
+      "boston massacre",
+      "crispus attucks",
+      "redcoats",
+      "propaganda",
+      "revere"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 5 (textbook pp. 335-336).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "boston-tea-party-1773",
+    "period": 3,
+    "year": 1773,
+    "title": "Boston Tea Party",
+    "lat": 42.3537,
+    "lng": -71.0525,
+    "city": "Boston, MA",
+    "description": "The Sons of Liberty dumped East India Company tea into Boston Harbor to protest the Tea Act, prompting Britain's punitive 'Intolerable Acts.'",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "WXT"
+    ],
+    "significance": "A dramatic act of resistance that triggered Britain's Coercive Acts, uniting the colonies and accelerating the march to war.",
+    "keywords": [
+      "boston tea party",
+      "sons of liberty",
+      "tea act",
+      "intolerable acts",
+      "resistance"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 5 (textbook pp. 337-338).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "lexington-concord-1775",
+    "period": 3,
+    "year": 1775,
+    "title": "Battles of Lexington and Concord",
+    "lat": 42.4402,
+    "lng": -71.23,
+    "city": "Lexington, MA",
+    "description": "British troops marching to seize colonial arms met armed resistance at Lexington and Concord-'the shot heard 'round the world.' The War of Independence had begun.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "WOR"
+    ],
+    "significance": "The opening battles of the American Revolution; Emerson's 'shot heard 'round the world' marked the transition from protest to war.",
+    "keywords": [
+      "lexington",
+      "concord",
+      "shot heard round the world",
+      "minutemen",
+      "revolution"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 5 (textbook pp. 343-345).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "bunker-hill-1775",
+    "period": 3,
+    "year": 1775,
+    "title": "Battle of Bunker Hill",
+    "lat": 42.3747,
+    "lng": -71.0604,
+    "city": "Charlestown (Boston), MA",
+    "description": "A costly British victory over colonial militia on Breed's Hill showed the rebels could stand up to regular troops, though they ran low on ammunition.",
+    "apTheme": [
+      "POL",
+      "NAT"
+    ],
+    "significance": "Despite a British win, colonial militia inflicted heavy losses, proving Americans could fight regulars and stiffening revolutionary resolve.",
+    "keywords": [
+      "bunker hill",
+      "breeds hill",
+      "boston",
+      "militia",
+      "revolution"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 5 (textbook pp. 359-361).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "common-sense-1776",
+    "period": 3,
+    "year": 1776,
+    "title": "'Common Sense' Published",
+    "lat": 39.9498,
+    "lng": -75.15,
+    "city": "Philadelphia, PA",
+    "description": "Thomas Paine's fiery pamphlet attacked monarchy and made the case for independence in plain language, selling hundreds of thousands of copies and shifting public opinion.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "Converted popular opinion toward independence and articulated egalitarian, anti-monarchical ideas central to American political identity.",
+    "keywords": [
+      "common sense",
+      "thomas paine",
+      "independence",
+      "monarchy",
+      "pamphlet"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 5 (textbook pp. 346-348).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "declaration-independence-1776",
+    "period": 3,
+    "year": 1776,
+    "title": "Declaration of Independence",
+    "lat": 39.9498,
+    "lng": -75.15,
+    "city": "Philadelphia, PA",
+    "description": "The Second Continental Congress adopted Jefferson's Declaration, formally breaking with Britain and proclaiming that 'all men are created equal' with unalienable rights.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "The founding statement of American political principles-equality and consent of the governed-that every later reform movement would invoke.",
+    "keywords": [
+      "declaration of independence",
+      "jefferson",
+      "all men are created equal",
+      "natural rights",
+      "second continental congress"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 5 (textbook pp. 348-352); Appendix (textbook pp. 1909-1916).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "saratoga-1777",
+    "period": 3,
+    "year": 1777,
+    "title": "Battle of Saratoga",
+    "lat": 43.0353,
+    "lng": -73.6028,
+    "city": "Saratoga, NY",
+    "description": "American forces defeated a British army invading from Canada, convincing France to formally ally with the United States with money, troops, and naval power.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "The turning point of the Revolution: the French alliance globalized the war and made American independence militarily achievable.",
+    "keywords": [
+      "saratoga",
+      "french alliance",
+      "turning point",
+      "gates",
+      "burgoyne"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 5 (textbook pp. 363-367).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "valley-forge-1777",
+    "period": 3,
+    "year": 1777,
+    "title": "Winter at Valley Forge",
+    "lat": 40.094,
+    "lng": -75.4434,
+    "city": "Valley Forge, PA",
+    "description": "Washington's army endured a brutal winter of cold, disease, and hunger, emerging better trained and disciplined thanks to Baron von Steuben's drilling.",
+    "apTheme": [
+      "POL",
+      "NAT"
+    ],
+    "significance": "Forged a professional, resilient Continental Army capable of sustained campaigning-a test of revolutionary endurance.",
+    "keywords": [
+      "valley forge",
+      "washington",
+      "von steuben",
+      "continental army",
+      "winter"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 5 (textbook pp. 367-369).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "yorktown-1781",
+    "period": 3,
+    "year": 1781,
+    "title": "Siege of Yorktown",
+    "lat": 37.2346,
+    "lng": -76.5097,
+    "city": "Yorktown, VA",
+    "description": "A joint American-French army, supported by the French fleet, trapped Cornwallis's army at Yorktown. His surrender effectively ended major combat in the Revolution.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "The decisive Franco-American victory that forced Britain to negotiate independence; it could not have happened without the French alliance.",
+    "keywords": [
+      "yorktown",
+      "cornwallis",
+      "french fleet",
+      "washington",
+      "surrender"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 5 (textbook pp. 370-373).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "constitution-1787",
+    "period": 3,
+    "year": 1787,
+    "title": "Constitutional Convention",
+    "lat": 39.9498,
+    "lng": -75.15,
+    "city": "Philadelphia, PA",
+    "description": "Delegates replaced the weak Articles of Confederation with a new Constitution featuring a stronger federal government, separation of powers, and checks and balances.",
+    "apTheme": [
+      "POL",
+      "NAT"
+    ],
+    "significance": "Created the framework of American government that endures today, shifting sovereignty to 'We the People' under a federal republic.",
+    "keywords": [
+      "constitutional convention",
+      "philadelphia",
+      "madison",
+      "virginia plan",
+      "federalism",
+      "checks and balances"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 7 (textbook pp. 450-460); Appendix (textbook pp. 1917-1942).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "federalist-papers-1787",
+    "period": 3,
+    "year": 1787,
+    "title": "The Federalist Papers",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "city": "New York, NY",
+    "description": "Hamilton, Madison, and Jay wrote 85 essays urging ratification of the Constitution, arguing Federalist No. 10 and No. 51 that a large republic could guard against faction and tyranny.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "The most influential interpretation of the Constitution, articulating enduring theories of federalism, faction, and separated powers.",
+    "keywords": [
+      "federalist papers",
+      "hamilton",
+      "madison",
+      "jay",
+      "faction",
+      "ratification"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 7 (textbook pp. 460-471).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "bill-of-rights-1791",
+    "period": 3,
+    "year": 1791,
+    "title": "Bill of Rights Ratified",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C. (federal government)",
+    "description": "To secure ratification, Federalists agreed to amendments protecting individual liberties (speech, religion, press, assembly) and reserving powers to the states and the people.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "The constitutional safeguard of civil liberties that became the touchstone for later struggles over rights and freedom.",
+    "keywords": [
+      "bill of rights",
+      "amendments",
+      "civil liberties",
+      "anti-federalist",
+      "madison"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 7 (textbook pp. 466-471); Appendix (textbook pp. 1940-1942).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "whiskey-rebellion-1794",
+    "period": 3,
+    "year": 1794,
+    "title": "Whiskey Rebellion",
+    "lat": 40.4015,
+    "lng": -80.0128,
+    "city": "Washington, PA",
+    "description": "Western Pennsylvania farmers resisting a federal excise tax on whiskey rose in armed protest. Washington led an army of militiamen to crush it, demonstrating federal authority.",
+    "apTheme": [
+      "POL",
+      "WXT",
+      "NAT"
+    ],
+    "significance": "The first test of federal power under the new Constitution, showing the government could enforce its laws-unlike under the Articles.",
+    "keywords": [
+      "whiskey rebellion",
+      "excise tax",
+      "hamilton",
+      "washington",
+      "federal authority"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 8 (textbook pp. 500-502).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "va-ky-resolutions-1798",
+    "period": 3,
+    "year": 1798,
+    "title": "Virginia and Kentucky Resolutions",
+    "lat": 37.5407,
+    "lng": -77.436,
+    "city": "Richmond, VA",
+    "description": "Jefferson and Madison secretly authored resolutions arguing states could 'nullify' the Alien and Sedition Acts as unconstitutional, advancing 'states' rights' doctrine.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "Articulated states'-rights and nullification doctrines that would echo for decades, ultimately into the secession crisis.",
+    "keywords": [
+      "virginia and kentucky resolutions",
+      "nullification",
+      "alien and sedition acts",
+      "states rights",
+      "jefferson"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 8 (textbook pp. 514-517).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "cotton-gin-1793",
+    "period": 3,
+    "year": 1793,
+    "title": "Cotton Gin Invented",
+    "lat": 32.0809,
+    "lng": -81.0912,
+    "city": "Near Savannah, GA (Mulberry Grove)",
+    "description": "Eli Whitney's cotton gin made short-staple cotton profitable by rapidly separating seeds from fiber, reviving slavery's profitability just as it seemed to be declining.",
+    "apTheme": [
+      "WXT",
+      "GEO",
+      "NAT"
+    ],
+    "significance": "Made cotton king and slavery explosively profitable, entrenching the plantation slave economy and setting up the sectional conflict.",
+    "keywords": [
+      "cotton gin",
+      "eli whitney",
+      "short staple cotton",
+      "slavery",
+      "plantation",
+      "cotton kingdom"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 8 (textbook p. 504); Ch. 11 (textbook pp. 676-677).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "washington-dc-1790",
+    "period": 3,
+    "year": 1790,
+    "title": "Capital Established on the Potomac",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "city": "Washington, D.C.",
+    "description": "The Residence Act located the new national capital on the Potomac, the product of Hamilton's and Jefferson's bargain over assumption of state debts and the location of federal power.",
+    "apTheme": [
+      "POL",
+      "GEO",
+      "NAT"
+    ],
+    "significance": "Planted the federal capital in the South and symbolized the new nation's permanent institutions, designed (by L'Enfant) to express republican grandeur.",
+    "keywords": [
+      "residence act",
+      "washington dc",
+      "potomac",
+      "l enfant",
+      "hamilton jefferson bargain"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 8 (textbook pp. 503-504).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "marbury-v-madison-1803",
+    "period": 4,
+    "year": 1803,
+    "title": "Marbury v. Madison",
+    "lat": 38.89,
+    "lng": -77.0365,
+    "city": "Washington, D.C. (Supreme Court)",
+    "description": "Chief Justice John Marshall ruled a congressional act unconstitutional, establishing the principle of judicial review-the Supreme Court's power to strike down laws.",
+    "apTheme": [
+      "POL",
+      "NAT"
+    ],
+    "significance": "Created judicial review, making the Supreme Court a co-equal branch and a lasting arbiter of constitutional meaning.",
+    "keywords": [
+      "marbury v madison",
+      "judicial review",
+      "marshall",
+      "supreme court",
+      "midnight judges"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 8 (textbook pp. 496-497); Ch. 10 (textbook p. 638).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "louisiana-purchase-1803",
+    "period": 4,
+    "year": 1803,
+    "title": "Louisiana Purchase",
+    "lat": 38.627,
+    "lng": -90.1994,
+    "city": "St. Louis, MO",
+    "description": "Jefferson bought the vast Louisiana Territory from France, doubling the nation's size; the Louisiana Territory's entry point was St. Louis.",
+    "apTheme": [
+      "GEO",
+      "WOR",
+      "MIG",
+      "POL"
+    ],
+    "significance": "Doubled the nation's size, secured the Mississippi, and opened the West to settlement-while intensifying conflicts over slavery's expansion.",
+    "keywords": [
+      "louisiana purchase",
+      "jefferson",
+      "napoleon",
+      "lewis and clark",
+      "manifest destiny"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 8 (textbook pp. 525-528).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "lewis-clark-1805",
+    "period": 4,
+    "year": 1805,
+    "title": "Lewis and Clark Reach the Pacific",
+    "lat": 46.135,
+    "lng": -123.884,
+    "city": "Fort Clatsop, OR",
+    "description": "Meriwether Lewis and William Clark's Corps of Discovery, aided by Sacagawea, crossed the continent to the Pacific and mapped the new Louisiana Territory.",
+    "apTheme": [
+      "GEO",
+      "MIG",
+      "WOR"
+    ],
+    "significance": "Produced maps, scientific knowledge, and U.S. claims to the Pacific Northwest, advancing the continent-spanning ambitions of the young republic.",
+    "keywords": [
+      "lewis and clark",
+      "sacagawea",
+      "corps of discovery",
+      "oregon",
+      "louisiana territory"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 8 (textbook pp. 527-528); Ch. 9 (textbook pp. 558-564).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "embargo-act-1807",
+    "period": 4,
+    "year": 1807,
+    "title": "Embargo Act",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "Jefferson's embargo barred American ships from foreign ports to pressure Britain and France during the Napoleonic Wars, but devastated American commerce and was deeply unpopular.",
+    "apTheme": [
+      "WXT",
+      "WOR",
+      "POL"
+    ],
+    "significance": "An experiment in 'peaceable coercion' that crippled the U.S. economy and discredited Jefferson's trade policy, helping provoke the War of 1812.",
+    "keywords": [
+      "embargo act",
+      "jefferson",
+      "napoleonic wars",
+      "impressment",
+      "trade"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 8 (textbook pp. 529-531).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "tippecanoe-1811",
+    "period": 4,
+    "year": 1811,
+    "title": "Battle of Tippecanoe",
+    "lat": 40.5064,
+    "lng": -86.8911,
+    "city": "Battle Ground, IN",
+    "description": "William Henry Harrison defeated Tecumseh's Confederacy at Tippecanoe, shattering a pan-Indian alliance resisting western expansion.",
+    "apTheme": [
+      "MIG",
+      "POL",
+      "GEO"
+    ],
+    "significance": "Broke the most serious pan-Indian resistance to western expansion and fueled war hawk sentiment against Britain, which had supported Native allies.",
+    "keywords": [
+      "tippecanoe",
+      "william henry harrison",
+      "tecumseh",
+      "prophets town",
+      "indian confederacy"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 8 (textbook pp. 531-534).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "war-1812-new-orleans-1815",
+    "period": 4,
+    "year": 1815,
+    "title": "Battle of New Orleans",
+    "lat": 29.9511,
+    "lng": -90.0725,
+    "city": "Chalmette (New Orleans), LA",
+    "description": "Andrew Jackson's decisive victory over the British occurred after the peace treaty was signed but made him a national hero and seemed to vindicate American arms.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "Capped the 'Second War of Independence,' made Jackson a political star, and burnished a surge of American nationalism.",
+    "keywords": [
+      "battle of new orleans",
+      "andrew jackson",
+      "war of 1812",
+      "nationalism"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 8 (textbook pp. 537-539).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hartford-convention-1814",
+    "period": 4,
+    "year": 1814,
+    "title": "Hartford Convention",
+    "lat": 41.7659,
+    "lng": -72.6734,
+    "city": "Hartford, CT",
+    "description": "New England Federalists opposed to the War of 1812 met to discuss grievances and state defiance; the war's end made them look treasonous, hastening the party's collapse.",
+    "apTheme": [
+      "POL",
+      "NAT"
+    ],
+    "significance": "Discredited the Federalist Party and effectively ended the first party system, ushering in the one-party 'Era of Good Feelings.'",
+    "keywords": [
+      "hartford convention",
+      "federalists",
+      "new england",
+      "war of 1812",
+      "sectionalism"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 8 (textbook pp. 537-538); Ch. 10 (textbook p. 610).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "erie-canal-1825",
+    "period": 4,
+    "year": 1825,
+    "title": "Erie Canal Opens",
+    "lat": 42.8864,
+    "lng": -78.8784,
+    "city": "Buffalo, NY",
+    "description": "The Erie Canal linked the Great Lakes at Buffalo to the Hudson River and New York City, slashing shipping costs and opening the Old Northwest to settlement.",
+    "apTheme": [
+      "WXT",
+      "GEO",
+      "MIG"
+    ],
+    "significance": "The transportation marvel that made New York the empire city and accelerated the market revolution and westward migration.",
+    "keywords": [
+      "erie canal",
+      "market revolution",
+      "transportation",
+      "new york city",
+      "de witt clinton"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 9 (textbook pp. 555-557).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "missouri-compromise-1820",
+    "period": 4,
+    "year": 1820,
+    "title": "Missouri Compromise",
+    "lat": 38.5767,
+    "lng": -92.1735,
+    "city": "Missouri (admitted as a slave state)",
+    "description": "Congress admitted Missouri as a slave state and Maine as free, and banned slavery north of 36 degrees 30 minutes in the Louisiana Territory, temporarily defusing the sectional crisis.",
+    "apTheme": [
+      "POL",
+      "GEO",
+      "NAT"
+    ],
+    "significance": "Set the sectional pattern of compromise over slavery's expansion that would hold-until it violently collapsed by 1860.",
+    "keywords": [
+      "missouri compromise",
+      "36 30",
+      "clay",
+      "slavery expansion",
+      "sectionalism",
+      "tallmadge"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 10 (textbook pp. 633-635).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "monroe-doctrine-1823",
+    "period": 4,
+    "year": 1823,
+    "title": "Monroe Doctrine",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "President Monroe warned European powers against recolonizing the Americas, asserting a U.S. sphere of influence in the Western Hemisphere.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "Declared the Western Hemisphere a U.S. sphere of influence-a doctrine cited to justify American interventions for two centuries.",
+    "keywords": [
+      "monroe doctrine",
+      "western hemisphere",
+      "sphere of influence",
+      "non colonization"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 10 (textbook pp. 636-638).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "indian-removal-1830",
+    "period": 4,
+    "year": 1830,
+    "title": "Indian Removal Act",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "Andrew Jackson signed the act authorating treaties (and coercion) to move eastern Native nations west of the Mississippi, opening their lands to cotton and white settlement.",
+    "apTheme": [
+      "MIG",
+      "POL",
+      "GEO",
+      "NAT"
+    ],
+    "significance": "Made forced Indian removal national policy, leading to the Trail of Tears and the dispossession that enabled cotton's expansion.",
+    "keywords": [
+      "indian removal act",
+      "andrew jackson",
+      "removal",
+      "dispossession",
+      "five civilized tribes"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 10 (textbook pp. 647-656).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "trail-of-tears-1838",
+    "period": 4,
+    "year": 1838,
+    "title": "Trail of Tears",
+    "lat": 35.9106,
+    "lng": -94.967,
+    "city": "Tahlequah, OK (end of removal)",
+    "description": "The Cherokee were forced from their Georgia homeland to Indian Territory (present Oklahoma); thousands died along the way. Other southeastern nations endured similar removals.",
+    "apTheme": [
+      "MIG",
+      "NAT",
+      "GEO",
+      "CUL"
+    ],
+    "significance": "The human cost of Jacksonian Indian policy-a forced migration that killed thousands and completed eastern Native dispossession.",
+    "keywords": [
+      "trail of tears",
+      "cherokee",
+      "indian removal",
+      "worcester v georgia",
+      "oklahoma"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 10 (textbook pp. 650-656).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "nat-turner-1831",
+    "period": 4,
+    "year": 1831,
+    "title": "Nat Turner's Rebellion",
+    "lat": 36.78,
+    "lng": -77.06,
+    "city": "Southampton County, VA",
+    "description": "Enslaved preacher Nat Turner led a Virginia uprising that killed roughly 60 whites; harsh retaliation followed, along with stricter slave codes across the South.",
+    "apTheme": [
+      "NAT",
+      "POL",
+      "CUL"
+    ],
+    "significance": "The most famous southern slave revolt intensified southern fears, hardened repression, and sharpened the national slavery debate.",
+    "keywords": [
+      "nat turner",
+      "slave rebellion",
+      "southampton",
+      "resistance",
+      "virginia"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 11 (textbook pp. 715-716); Ch. 12 (textbook p. 742).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "nullification-crisis-1832",
+    "period": 4,
+    "year": 1832,
+    "title": "Nullification Crisis",
+    "lat": 32.7765,
+    "lng": -79.9311,
+    "city": "Charleston, SC",
+    "description": "South Carolina, led by John C. Calhoun, voided federal tariff laws and threatened secession; Jackson threatened force and a compromise tariff defused the standoff.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "WXT"
+    ],
+    "significance": "A defining states'-rights showdown over federal authority and tariffs that previewed the secession crisis of 1860-61.",
+    "keywords": [
+      "nullification crisis",
+      "calhoun",
+      "tariff of abominations",
+      "jackson",
+      "states rights",
+      "secession"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 10 (textbook pp. 643-646).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "alamo-1836",
+    "period": 4,
+    "year": 1836,
+    "title": "Battle of the Alamo",
+    "lat": 29.4252,
+    "lng": -98.4861,
+    "city": "San Antonio, TX",
+    "description": "Texan defenders died holding the Alamo mission against Mexican forces under Santa Anna; 'Remember the Alamo' rallied the Texas independence cause.",
+    "apTheme": [
+      "MIG",
+      "WOR",
+      "POL",
+      "GEO"
+    ],
+    "significance": "A rallying myth of the Texas Revolution, whose annexation by the U.S. would trigger war with Mexico and reignite the slavery-extension debate.",
+    "keywords": [
+      "alamo",
+      "texas revolution",
+      "santa anna",
+      "remember the alamo",
+      "sam houston"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 13 (textbook pp. 788-790).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "mexican-war-1846",
+    "period": 4,
+    "year": 1846,
+    "title": "Mexican-American War Begins",
+    "lat": 26.025,
+    "lng": -97.3141,
+    "city": "Palo Alto, TX (Rio Grande border)",
+    "description": "After annexing Texas, the U.S. provoked war with Mexico over the southern border; the first battles were fought along the Rio Grande at Palo Alto and Resaca de la Palma.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "GEO",
+      "MIG"
+    ],
+    "significance": "A war of conquest that yielded California and the Southwest-and ignited the fierce debate over whether slavery would spread to the new lands.",
+    "keywords": [
+      "mexican american war",
+      "polk",
+      "rio grande",
+      "manifest destiny",
+      "wilmot proviso"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 13 (textbook pp. 798-802).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "seneca-falls-1848",
+    "period": 4,
+    "year": 1848,
+    "title": "Seneca Falls Convention",
+    "lat": 42.9106,
+    "lng": -76.7965,
+    "city": "Seneca Falls, NY",
+    "description": "Stanton and Mott organized the first women's rights convention, issuing a Declaration of Sentiments demanding the vote and legal equality for women.",
+    "apTheme": [
+      "CUL",
+      "POL",
+      "NAT"
+    ],
+    "significance": "Launched the organized American women's rights movement, linking the suffrage cause to the Declaration of Independence's promises.",
+    "keywords": [
+      "seneca falls",
+      "elizabeth cady stanton",
+      "lucretia mott",
+      "declaration of sentiments",
+      "suffrage",
+      "women"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 12 (textbook pp. 761-767).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "transcendentalism-1836",
+    "period": 4,
+    "year": 1836,
+    "title": "American Transcendentalism (Concord)",
+    "lat": 42.4604,
+    "lng": -71.3489,
+    "city": "Concord, MA",
+    "description": "Emerson, Thoreau, and the Concord circle espoused self-reliance, individual conscience, and resistance to unjust laws (e.g., Thoreau's 'Civil Disobedience' over the Mexican War).",
+    "apTheme": [
+      "CUL",
+      "NAT",
+      "POL"
+    ],
+    "significance": "A distinctly American intellectual movement that inspired individualism, reform, and nonviolent resistance worldwide.",
+    "keywords": [
+      "transcendentalism",
+      "emerson",
+      "thoreau",
+      "concord",
+      "civil disobedience",
+      "self reliance"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 12 (textbook pp. 728-732).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "second-great-awakening-1830s",
+    "period": 4,
+    "year": 1831,
+    "title": "Second Great Awakening (Burned-Over District)",
+    "lat": 43.1566,
+    "lng": -77.6088,
+    "city": "Rochester / western NY (burned-over district)",
+    "description": "Revivalism in western New York stressed individual choice and perfectibility, fueling reform crusades-abolition, temperance, women's rights, and utopian communities.",
+    "apTheme": [
+      "CUL",
+      "NAT",
+      "POL"
+    ],
+    "significance": "The engine of antebellum reform, linking evangelical religion to movements for moral and social change.",
+    "keywords": [
+      "second great awakening",
+      "burned over district",
+      "finney",
+      "revival",
+      "reform",
+      "charles grandison finney"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 12 (textbook pp. 728-739).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "telegraph-1844",
+    "period": 4,
+    "year": 1844,
+    "title": "Morse Demonstrates the Telegraph",
+    "lat": 39.2865,
+    "lng": -76.6154,
+    "city": "Baltimore, MD",
+    "description": "Samuel Morse sent 'What hath God wrought' from Washington to Baltimore, inaugurating instant long-distance communication over wire.",
+    "apTheme": [
+      "WXT",
+      "CUL",
+      "GEO"
+    ],
+    "significance": "Annihilated distance in communication-a pillar of the market revolution and national economic integration.",
+    "keywords": [
+      "telegraph",
+      "samuel morse",
+      "communication",
+      "market revolution",
+      "technology"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 9 (textbook pp. 554-555).",
+    "reviewStatus": "seed"
+  },
+  {
+    "id": "wilmot-proviso-1846",
+    "period": 5,
+    "year": 1846,
+    "title": "Wilmot Proviso",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C. (Congress)",
+    "description": "David Wilmot's proposal to ban slavery from any territory taken from Mexico passed the House repeatedly but died in the Senate, hardening sectional lines.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "GEO"
+    ],
+    "significance": "Though it never passed, the proviso made slavery's western expansion the central political question and helped create the Republican Party.",
+    "keywords": [
+      "wilmot proviso",
+      "free soil",
+      "slavery extension",
+      "sectionalism"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 13 (textbook pp. 803-808).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "compromise-1850",
+    "period": 5,
+    "year": 1850,
+    "title": "Compromise of 1850",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C. (Congress)",
+    "description": "Clay's package admitted California as free, set popular sovereignty in New Mexico/Utah, ended the D.C. slave trade, and stiffened the Fugitive Slave Act.",
+    "apTheme": [
+      "POL",
+      "GEO",
+      "NAT"
+    ],
+    "significance": "Bought time but the harsh Fugitive Slave Act enraged the North and intensified, rather than resolved, the slavery conflict.",
+    "keywords": [
+      "compromise of 1850",
+      "clay",
+      "fugitive slave act",
+      "popular sovereignty",
+      "california"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 13 (textbook pp. 805-812).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "uncle-toms-cabin-1852",
+    "period": 5,
+    "year": 1852,
+    "title": "'Uncle Tom's Cabin' Published",
+    "lat": 43.914,
+    "lng": -69.9653,
+    "city": "Brunswick, ME (Stowe's home)",
+    "description": "Harriet Beecher Stowe's antislavery novel became a sensation, humanizing slavery for millions of readers and galvanizing northern abolitionist sentiment.",
+    "apTheme": [
+      "CUL",
+      "NAT",
+      "POL"
+    ],
+    "significance": "The most influential antislavery book of the century, shaping public opinion so powerfully that Lincoln reportedly called Stowe 'the little woman who made this great war.'",
+    "keywords": [
+      "uncle toms cabin",
+      "harriet beecher stowe",
+      "abolition",
+      "literature",
+      "sentiment"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 13 (textbook p. 810); Ch. 18 (textbook p. 1124).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "kansas-nebraska-1854",
+    "period": 5,
+    "year": 1854,
+    "title": "Kansas-Nebraska Act and Bleeding Kansas",
+    "lat": 38.9717,
+    "lng": -95.2353,
+    "city": "Lawrence, KS",
+    "description": "Douglas's act applied popular sovereignty to Kansas and Nebraska, effectively repealing the Missouri Compromise line and touching off violent conflict ('Bleeding Kansas').",
+    "apTheme": [
+      "POL",
+      "GEO",
+      "NAT"
+    ],
+    "significance": "Shattered the Missouri Compromise, spawned the Republican Party, and made the slavery conflict literally bloody on the plains.",
+    "keywords": [
+      "kansas nebraska act",
+      "bleeding kansas",
+      "popular sovereignty",
+      "stephen douglas",
+      "lawrence",
+      "pottawatomie"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 13 (textbook pp. 815-818).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "dred-scott-1857",
+    "period": 5,
+    "year": 1857,
+    "title": "Dred Scott Decision",
+    "lat": 38.627,
+    "lng": -90.1994,
+    "city": "St. Louis, MO (Scott sued here)",
+    "description": "The Supreme Court ruled that Black Americans were not citizens and that Congress could not ban slavery in the territories, striking down the Missouri Compromise.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "A sweeping pro-slavery ruling that enraged the North, discredited compromise, and propelled Lincoln and the Republicans toward 1860.",
+    "keywords": [
+      "dred scott",
+      "taney",
+      "supreme court",
+      "citizenship",
+      "missouri compromise"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 13 (textbook pp. 820-821).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "lincoln-douglas-1858",
+    "period": 5,
+    "year": 1858,
+    "title": "Lincoln-Douglas Debates",
+    "lat": 41.5848,
+    "lng": -89.0421,
+    "city": "Ottawa, IL (first of seven debates)",
+    "description": "In seven debates across Illinois, Lincoln pressed Douglas on slavery's expansion; Douglas's 'Freeport Doctrine' on popular sovereignty helped him keep his Senate seat but hurt him in the South.",
+    "apTheme": [
+      "POL",
+      "NAT"
+    ],
+    "significance": "Made Lincoln a national Republican figure and clarified the party's stance limiting slavery's spread without immediate abolition.",
+    "keywords": [
+      "lincoln douglas debates",
+      "freeport doctrine",
+      "house divided",
+      "slavery extension"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 13 (textbook pp. 822-825).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "harpers-ferry-1859",
+    "period": 5,
+    "year": 1859,
+    "title": "John Brown's Raid on Harpers Ferry",
+    "lat": 39.3256,
+    "lng": -77.7388,
+    "city": "Harpers Ferry, VA (now WV)",
+    "description": "Abolitionist John Brown seized the federal arsenal at Harpers Ferry hoping to spark a slave revolt; he was captured, tried, and hanged, becoming a martyr to many northerners.",
+    "apTheme": [
+      "NAT",
+      "POL",
+      "CUL"
+    ],
+    "significance": "Deepened sectional paranoia: the South saw a northern conspiracy, the North a martyr, making compromise nearly impossible.",
+    "keywords": [
+      "john brown",
+      "harpers ferry",
+      "arsenal",
+      "abolition",
+      "martyr",
+      "slave revolt"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 13 (textbook pp. 830-833).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "fort-sumter-1861",
+    "period": 5,
+    "year": 1861,
+    "title": "Attack on Fort Sumter",
+    "lat": 32.7814,
+    "lng": -79.8725,
+    "city": "Charleston, SC",
+    "description": "Confederate forces fired on the federal fort in Charleston Harbor, opening the Civil War after secession.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "WOR"
+    ],
+    "significance": "The first shots of the Civil War; Lincoln's call for troops afterward prompted four more states to secede.",
+    "keywords": [
+      "fort sumter",
+      "charleston",
+      "secession",
+      "civil war begins",
+      "anderson"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 14 (textbook pp. 851-852).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "antietam-1862",
+    "period": 5,
+    "year": 1862,
+    "title": "Battle of Antietam",
+    "lat": 39.47,
+    "lng": -77.74,
+    "city": "Sharpsburg, MD",
+    "description": "The bloodiest single day in American military history ended Lee's first invasion of the North; the Union 'victory' gave Lincoln the opening to issue the Emancipation Proclamation.",
+    "apTheme": [
+      "NAT",
+      "POL",
+      "GEO"
+    ],
+    "significance": "A strategic Union success that forestalled European recognition of the Confederacy and enabled the shift to a war for emancipation.",
+    "keywords": [
+      "antietam",
+      "sharpsburg",
+      "lee",
+      "mcclellan",
+      "emancipation",
+      "bloodiest day"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 14 (textbook pp. 866-869).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "emancipation-proclamation-1863",
+    "period": 5,
+    "year": 1863,
+    "title": "Emancipation Proclamation",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "Lincoln's wartime order declared enslaved people in rebellious states free as of January 1, 1863, reframing the war as a fight against slavery and opening the army to Black soldiers.",
+    "apTheme": [
+      "NAT",
+      "POL",
+      "CUL"
+    ],
+    "significance": "Transformed the war into a struggle for freedom, authorized Black military service, and pointed toward the abolition of slavery.",
+    "keywords": [
+      "emancipation proclamation",
+      "lincoln",
+      "abolition",
+      "united states colored troops",
+      "freedom"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 14 (textbook pp. 869-876).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "gettysburg-1863",
+    "period": 5,
+    "year": 1863,
+    "title": "Battle of Gettysburg",
+    "lat": 39.8309,
+    "lng": -77.2311,
+    "city": "Gettysburg, PA",
+    "description": "The war's turning point: Union forces repelled Lee's second invasion of the North in three days of fighting that devastated both armies.",
+    "apTheme": [
+      "NAT",
+      "POL",
+      "GEO"
+    ],
+    "significance": "The high-water mark of the Confederacy; coupled with Vicksburg, it doomed southern hopes of independence.",
+    "keywords": [
+      "gettysburg",
+      "lee",
+      "meade",
+      "picketts charge",
+      "turning point",
+      "civil war"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 14 (textbook pp. 901-903).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "vicksburg-1863",
+    "period": 5,
+    "year": 1863,
+    "title": "Siege of Vicksburg",
+    "lat": 32.3525,
+    "lng": -90.8776,
+    "city": "Vicksburg, MS",
+    "description": "Grant's capture of Vicksburg on the Mississippi split the Confederacy in two and gave the Union control of the river, a day after Gettysburg.",
+    "apTheme": [
+      "NAT",
+      "GEO",
+      "POL"
+    ],
+    "significance": "Together with Gettysburg, sealed the Confederacy's fate by severing its western from its eastern half along the Mississippi.",
+    "keywords": [
+      "vicksburg",
+      "grant",
+      "mississippi river",
+      "siege",
+      "civil war"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 14 (textbook pp. 900-901).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "shermans-march-1864",
+    "period": 5,
+    "year": 1864,
+    "title": "Sherman's March to the Sea",
+    "lat": 32.0809,
+    "lng": -81.0912,
+    "city": "Savannah, GA (march endpoint)",
+    "description": "Sherman's army burned and foraged its way from Atlanta to Savannah, waging 'total war' on the Confederacy's economy and morale.",
+    "apTheme": [
+      "NAT",
+      "GEO",
+      "POL"
+    ],
+    "significance": "A devastating campaign of 'total war' that broke the Confederacy's economic backbone and will to fight.",
+    "keywords": [
+      "shermans march",
+      "atlanta",
+      "savannah",
+      "total war",
+      "grant"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 14 (textbook pp. 906-907).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "appomattox-1865",
+    "period": 5,
+    "year": 1865,
+    "title": "Lee Surrenders at Appomattox",
+    "lat": 37.3733,
+    "lng": -78.7976,
+    "city": "Appomattox Court House, VA",
+    "description": "Robert E. Lee surrendered to Ulysses S. Grant at Appomattox Court House, effectively ending the Civil War; Lincoln would be assassinated days later.",
+    "apTheme": [
+      "NAT",
+      "POL"
+    ],
+    "significance": "Effectively ended the Civil War, opening the way for emancipation's final guarantee and the contested work of Reconstruction.",
+    "keywords": [
+      "appomattox",
+      "lee surrenders",
+      "grant",
+      "civil war ends"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 14 (textbook pp. 910-912).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "lincoln-assassination-1865",
+    "period": 5,
+    "year": 1865,
+    "title": "Lincoln Assassinated",
+    "lat": 38.8966,
+    "lng": -77.0253,
+    "city": "Washington, D.C. (Ford's Theatre)",
+    "description": "John Wilkes Booth shot Abraham Lincoln at Ford's Theatre just days after Appomattox, killing the leader best positioned to guide a moderate Reconstruction.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "Removed Lincoln's political skill from Reconstruction and elevated the less capable Andrew Johnson, altering the path of reunion.",
+    "keywords": [
+      "lincoln assassination",
+      "john wilkes booth",
+      "fords theatre",
+      "andrew johnson"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 14 (textbook p. 912).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "freedmens-bureau-1865",
+    "period": 5,
+    "year": 1865,
+    "title": "Freedmen's Bureau Established",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C. (federal government)",
+    "description": "The Bureau provided food, schooling, labor contracts, and legal help to formerly enslaved people and poor whites in the South-the first major federal social-welfare agency.",
+    "apTheme": [
+      "NAT",
+      "POL",
+      "CUL"
+    ],
+    "significance": "The first federal social-welfare agency; its schools and relief efforts shaped the transition from slavery to freedom before its defunding.",
+    "keywords": [
+      "freedmens bureau",
+      "oliver o howard",
+      "schools",
+      "reconstruction",
+      "freedpeople"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 15 (textbook pp. 925-930).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "fourteenth-amendment-1868",
+    "period": 5,
+    "year": 1868,
+    "title": "Fourteenth Amendment Ratified",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "The amendment guaranteed birthright citizenship, 'equal protection,' and 'due process,' writing the principles of the Civil Rights Act of 1866 into the Constitution.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "The constitutional foundation for civil rights and incorporation of the Bill of Rights against the states-invoked in nearly every later rights struggle.",
+    "keywords": [
+      "fourteenth amendment",
+      "equal protection",
+      "due process",
+      "birthright citizenship",
+      "reconstruction"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 15 (textbook pp. 945-952).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "fifteenth-amendment-1870",
+    "period": 5,
+    "year": 1870,
+    "title": "Fifteenth Amendment Ratified",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "The amendment prohibited denying the vote on the basis of race, securing Black male suffrage-though it would be gutted by Jim Crow and only revived by the Voting Rights Act.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "Promised Black political participation that briefly flourished in Reconstruction before white supremacy suppressed it for a century.",
+    "keywords": [
+      "fifteenth amendment",
+      "black suffrage",
+      "voting rights",
+      "reconstruction"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 15 (textbook pp. 953-956).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "compromise-1877",
+    "period": 5,
+    "year": 1877,
+    "title": "Compromise of 1877 Ends Reconstruction",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "The disputed 1876 election was resolved by giving Hayes the presidency in exchange for withdrawing federal troops from the South, ending Reconstruction.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "Marked the collapse of Reconstruction and opened the door to Jim Crow, sharecropping, and the disenfranchisement of Black voters.",
+    "keywords": [
+      "compromise of 1877",
+      "hayes",
+      "tilton",
+      "end of reconstruction",
+      "redemption",
+      "federal troops"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 15 (textbook pp. 968-972).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "little-bighorn-1876",
+    "period": 5,
+    "year": 1876,
+    "title": "Battle of the Little Bighorn",
+    "lat": 45.565,
+    "lng": -107.428,
+    "city": "Crow Agency, MT",
+    "description": "Lakota and Cheyenne warriors wiped out Custer's 7th Cavalry at Little Bighorn in the Great Sioux War-the last major Native victory before reservation confinement.",
+    "apTheme": [
+      "MIG",
+      "POL",
+      "GEO",
+      "NAT"
+    ],
+    "significance": "A famous Native victory that triggered relentless U.S. retaliation, hastening the confinement of the Plains peoples on reservations.",
+    "keywords": [
+      "little bighorn",
+      "custer",
+      "sitting bull",
+      "crazy horse",
+      "sioux",
+      "plains wars"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 16 (textbook pp. 1017-1018).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "transcontinental-railroad-1869",
+    "period": 6,
+    "year": 1869,
+    "title": "Transcontinental Railroad Completed",
+    "lat": 41.176,
+    "lng": -112.59,
+    "city": "Promontory Summit, UT",
+    "description": "The Union Pacific and Central Pacific railroads met at Promontory Summit, Utah, uniting the continent by rail and slashing cross-country travel from months to days.",
+    "apTheme": [
+      "WXT",
+      "GEO",
+      "MIG",
+      "WOR"
+    ],
+    "significance": "Created a truly national market, accelerated western settlement, and relied heavily on exploited immigrant labor (Chinese and Irish).",
+    "keywords": [
+      "transcontinental railroad",
+      "promontory summit",
+      "golden spike",
+      "union pacific",
+      "central pacific"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 16 (textbook pp. 982-990).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "haymarket-1886",
+    "period": 6,
+    "year": 1886,
+    "title": "Haymarket Affair",
+    "lat": 41.8826,
+    "lng": -87.6226,
+    "city": "Chicago, IL",
+    "description": "A bomb thrown during a labor rally in Chicago's Haymarket Square killed policemen and civilians; the ensuing trial and executions of anarchists set back the labor movement.",
+    "apTheme": [
+      "WXT",
+      "POL",
+      "CUL"
+    ],
+    "significance": "A defining event that associated labor radicalism with violence in the public mind and slowed the eight-hour-day movement.",
+    "keywords": [
+      "haymarket affair",
+      "eight hour day",
+      "anarchists",
+      "labor",
+      "chicago",
+      "knights of labor"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 16 (textbook pp. 1003-1005).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "homestead-strike-1892",
+    "period": 6,
+    "year": 1892,
+    "title": "Homestead Strike",
+    "lat": 40.4084,
+    "lng": -79.91,
+    "city": "Homestead, PA",
+    "description": "Steelworkers battled Pinkerton agents and state militia at Carnegie's Homestead mill; the union's defeat crippled organized steel labor for decades.",
+    "apTheme": [
+      "WXT",
+      "POL",
+      "NAT"
+    ],
+    "significance": "A landmark defeat for craft unionism against industrial capital, showing how employers and the state could crush industrial unions.",
+    "keywords": [
+      "homestead strike",
+      "carnegie",
+      "frick",
+      "amalgamated association",
+      "pinkertons",
+      "labor"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 16 (textbook pp. 1006-1008).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "pullman-strike-1894",
+    "period": 6,
+    "year": 1894,
+    "title": "Pullman Strike",
+    "lat": 41.69,
+    "lng": -87.64,
+    "city": "Pullman (Chicago), IL",
+    "description": "A nationwide rail strike against the Pullman Company was crushed when federal troops intervened on the grounds of obstructing the mails, jailing Eugene V. Debs.",
+    "apTheme": [
+      "WXT",
+      "POL",
+      "NAT"
+    ],
+    "significance": "Showed federal willingness to use troops against labor and (via Debs's case) the courts' injunction power, fueling a new era of labor radicalism.",
+    "keywords": [
+      "pullman strike",
+      "eugene debs",
+      "american railway union",
+      "injunction",
+      "cleveland"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 17 (textbook pp. 1051-1053).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "dawes-act-1887",
+    "period": 6,
+    "year": 1887,
+    "title": "Dawes Act",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "The Dawes Act broke up reservations into individual allotments to Native families, with 'surplus' land sold to whites, aiming to assimilate Native peoples as farmers.",
+    "apTheme": [
+      "MIG",
+      "POL",
+      "CUL",
+      "GEO"
+    ],
+    "significance": "A devastating assault on tribal landholding and sovereignty that transferred millions of acres to whites under the guise of assimilation.",
+    "keywords": [
+      "dawes act",
+      "allotment",
+      "assimilation",
+      "native lands",
+      "severalty"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 16 (textbook pp. 1018-1022).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "wounded-knee-1890",
+    "period": 6,
+    "year": 1890,
+    "title": "Wounded Knee Massacre",
+    "lat": 43.171,
+    "lng": -102.723,
+    "city": "Wounded Knee Creek, SD",
+    "description": "U.S. cavalry killed roughly 250 Lakota, mostly women and children, while suppressing the Ghost Dance, marking the violent end of the Plains Indian Wars.",
+    "apTheme": [
+      "MIG",
+      "POL",
+      "CUL",
+      "NAT"
+    ],
+    "significance": "Symbolic end of armed Native resistance on the Plains and a stark emblem of the conquest of the West.",
+    "keywords": [
+      "wounded knee",
+      "ghost dance",
+      "lakota",
+      "sioux",
+      "plains wars",
+      "massacre"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 16 (textbook pp. 1024-1025).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "plessy-1896",
+    "period": 6,
+    "year": 1896,
+    "title": "Plessy v. Ferguson",
+    "lat": 29.9511,
+    "lng": -90.0725,
+    "city": "New Orleans, LA (arrest and case origin)",
+    "description": "The Supreme Court upheld Louisiana's segregated railcars, endorsing 'separate but equal' facilities and legitimizing Jim Crow segregation.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "Constitutionalized Jim Crow segregation for nearly sixty years until overturned by Brown v. Board in 1954.",
+    "keywords": [
+      "plessy v ferguson",
+      "separate but equal",
+      "jim crow",
+      "segregation",
+      "supreme court"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 17 (textbook pp. 1063-1067).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "chinese-exclusion-1882",
+    "period": 6,
+    "year": 1882,
+    "title": "Chinese Exclusion Act",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "city": "San Francisco, CA (center of anti-Chinese politics)",
+    "description": "The first major federal law to restrict immigration by nationality, the act banned Chinese laborers-a concession to West Coast anti-Chinese agitation and working-class fears.",
+    "apTheme": [
+      "MIG",
+      "POL",
+      "NAT",
+      "WXT"
+    ],
+    "significance": "The first federal law to bar a group by nationality, marking the rise of nativism and race-based immigration restriction.",
+    "keywords": [
+      "chinese exclusion act",
+      "nativism",
+      "immigration restriction",
+      "workingmens party",
+      "san francisco"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 16 (textbook pp. 1011-1013); Ch. 17 (textbook pp. 1072-1073).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "statue-liberty-1886",
+    "period": 6,
+    "year": 1886,
+    "title": "Statue of Liberty Dedicated",
+    "lat": 40.6892,
+    "lng": -74.0445,
+    "city": "New York, NY",
+    "description": "France's gift, dedicated in New York Harbor, became the welcoming symbol to millions of arriving immigrants-even as its original meaning debated freedom and empire.",
+    "apTheme": [
+      "MIG",
+      "CUL",
+      "NAT"
+    ],
+    "significance": "Became America's iconic symbol of freedom and immigrant welcome at the gateway of the nation's busiest port.",
+    "keywords": [
+      "statue of liberty",
+      "immigration",
+      "freedom",
+      "new york harbor",
+      "emma lazarus"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 16 (textbook pp. 996-998).",
+    "reviewStatus": "seed"
+  },
+  {
+    "id": "brooklyn-bridge-1883",
+    "period": 6,
+    "year": 1883,
+    "title": "Brooklyn Bridge Opens",
+    "lat": 40.7061,
+    "lng": -73.9969,
+    "city": "New York, NY",
+    "description": "The great suspension bridge linking Manhattan and Brooklyn was an engineering marvel symbolizing Gilded Age urban ambition and the rise of the modern metropolis.",
+    "apTheme": [
+      "WXT",
+      "GEO",
+      "CUL"
+    ],
+    "significance": "A landmark of Gilded Age engineering that physically unified New York and signaled the age of the great industrial city.",
+    "keywords": [
+      "brooklyn bridge",
+      "engineering",
+      "urbanization",
+      "new york",
+      "gilded age"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 16 (textbook p. 991).",
+    "reviewStatus": "seed"
+  },
+  {
+    "id": "menlo-park-1879",
+    "period": 6,
+    "year": 1879,
+    "title": "Edison's Incandescent Lamp",
+    "lat": 40.5198,
+    "lng": -74.403,
+    "city": "Menlo Park, NJ",
+    "description": "Thomas Edison's lab produced a practical incandescent lightbulb and the systems to electrify cities, helping launch the Second Industrial Revolution.",
+    "apTheme": [
+      "WXT",
+      "GEO",
+      "CUL"
+    ],
+    "significance": "Electrification transformed work, cities, and daily life, epitomizing the inventive, corporate-industrial economy of the era.",
+    "keywords": [
+      "edison",
+      "incandescent bulb",
+      "menlo park",
+      "electricity",
+      "second industrial revolution"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 16 (textbook pp. 983-984).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "tuskegee-1881",
+    "period": 6,
+    "year": 1881,
+    "title": "Tuskegee Institute Founded",
+    "lat": 32.4273,
+    "lng": -85.6903,
+    "city": "Tuskegee, AL",
+    "description": "Booker T. Washington built the Tuskegee Institute to train Black teachers and skilled workers, advancing his strategy of economic self-help and accommodation.",
+    "apTheme": [
+      "CUL",
+      "WXT",
+      "NAT",
+      "MIG"
+    ],
+    "significance": "Embodied the debate over Black advancement-Washington's self-help and industrial education versus the later civil-rights challenge of Du Bois.",
+    "keywords": [
+      "tuskegee institute",
+      "booker t washington",
+      "industrial education",
+      "self help",
+      "dubois"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 17 (textbook pp. 1067-1070).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "populist-omaha-1892",
+    "period": 6,
+    "year": 1892,
+    "title": "Populist Party and the Omaha Platform",
+    "lat": 41.2524,
+    "lng": -95.998,
+    "city": "Omaha, NE",
+    "description": "The People's (Populist) Party adopted the Omaha Platform, demanding free silver, a graduated income tax, railroad regulation, and direct election of senators to aid farmers and workers.",
+    "apTheme": [
+      "WXT",
+      "POL",
+      "GEO",
+      "NAT"
+    ],
+    "significance": "A powerful protest movement of farmers and laborers whose reforms (income tax, direct Senate election, etc.) later became law.",
+    "keywords": [
+      "populist party",
+      "people s party",
+      "omaha platform",
+      "free silver",
+      "william jennings bryan",
+      "farmers alliance"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 17 (textbook pp. 1048-1058).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "spanish-american-war-1898",
+    "period": 6,
+    "year": 1898,
+    "title": "Spanish-American War: San Juan Hill",
+    "lat": 20.0247,
+    "lng": -75.8216,
+    "city": "Santiago de Cuba (San Juan Hill)",
+    "description": "U.S. forces, including the Rough Riders and Black 'Buffalo Soldiers,' stormed San Juan Hill; the victory led Spain to surrender Cuba and cede Puerto Rico, Guam, and the Philippines.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "The decisive battle of a 'splendid little war' that made the U.S. an overseas imperial power and sparked debate over empire.",
+    "keywords": [
+      "spanish american war",
+      "san juan hill",
+      "rough riders",
+      "roosevelt",
+      "empire",
+      "cuba",
+      "philippines"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 17 (textbook pp. 1082-1090).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "hawaii-annexation-1898",
+    "period": 7,
+    "year": 1898,
+    "title": "Annexation of Hawaii",
+    "lat": 21.3069,
+    "lng": -157.8583,
+    "city": "Honolulu, HI",
+    "description": "American planters, backed by U.S. Marines, had overthrown the Hawaiian monarchy in 1893; formal annexation in 1898 made Hawaii a U.S. territory and Pacific stepping-stone.",
+    "apTheme": [
+      "WOR",
+      "MIG",
+      "POL",
+      "GEO"
+    ],
+    "significance": "A key act of American overseas expansion, extending U.S. power into the Pacific and dispossessing Native Hawaiians of sovereignty.",
+    "keywords": [
+      "hawaii annexation",
+      "queen liliuokalani",
+      "imperialism",
+      "pacific",
+      "dole"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 17 (textbook pp. 1080-1082); Ch. 18 (textbook pp. 1119-1120).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "panama-canal-1914",
+    "period": 7,
+    "year": 1914,
+    "title": "Panama Canal Opens",
+    "lat": 9.082,
+    "lng": -79.6805,
+    "city": "Panama City, Panama",
+    "description": "The U.S., having engineered Panama's independence, completed a canal linking the Atlantic and Pacific, dramatically shortening naval and commercial routes.",
+    "apTheme": [
+      "WOR",
+      "WXT",
+      "GEO",
+      "POL"
+    ],
+    "significance": "An engineering and strategic triumph of U.S. imperialism that reshaped global naval and commercial geography.",
+    "keywords": [
+      "panama canal",
+      "roosevelt",
+      "panama",
+      "imperialism",
+      "naval power"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 18 (textbook pp. 1120-1121).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "wright-brothers-1903",
+    "period": 7,
+    "year": 1903,
+    "title": "Wright Brothers' First Flight",
+    "lat": 36.0197,
+    "lng": -75.6712,
+    "city": "Kitty Hawk, NC",
+    "description": "Orville and Wilbur Wright achieved the first sustained, controlled, powered flight at Kitty Hawk, inaugurating the aviation age.",
+    "apTheme": [
+      "WXT",
+      "GEO",
+      "CUL"
+    ],
+    "significance": "The birth of aviation, a technological leap with profound consequences for warfare, commerce, and culture in the twentieth century.",
+    "keywords": [
+      "wright brothers",
+      "kitty hawk",
+      "first flight",
+      "aviation",
+      "technology"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 20 (textbook p. 1252).",
+    "reviewStatus": "seed"
+  },
+  {
+    "id": "triangle-fire-1911",
+    "period": 7,
+    "year": 1911,
+    "title": "Triangle Shirtwaist Fire",
+    "lat": 40.7282,
+    "lng": -73.9975,
+    "city": "New York, NY",
+    "description": "A fire at the Triangle Shirtwaist Factory killed 146 garment workers, mostly young immigrant women, trapped behind locked doors; it horrified the nation and spurred workplace-safety reform.",
+    "apTheme": [
+      "WXT",
+      "POL",
+      "CUL",
+      "MIG"
+    ],
+    "significance": "A catalyst for Progressive-era labor and safety regulation and a galvanizing tragedy for the union and women's-labor movements.",
+    "keywords": [
+      "triangle shirtwaist fire",
+      "factory safety",
+      "progressivism",
+      "immigrant labor",
+      "unions"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 18 (textbook pp. 1132-1133).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "progressive-amendments-1913",
+    "period": 7,
+    "year": 1913,
+    "title": "Progressive-Era Amendments",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "The 16th Amendment authorized a federal income tax, and the 17th Amendment provided for direct election of U.S. senators-two core Progressive reforms democratizing and modernizing government.",
+    "apTheme": [
+      "POL",
+      "WXT",
+      "NAT"
+    ],
+    "significance": "Structural Progressive reforms that funded an expanding federal state and made the Senate directly accountable to voters.",
+    "keywords": [
+      "sixteenth amendment",
+      "income tax",
+      "seventeenth amendment",
+      "direct election of senators",
+      "progressivism"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 18 (textbook pp. 1146-1148).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "federal-reserve-1913",
+    "period": 7,
+    "year": 1913,
+    "title": "Federal Reserve Act",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "Wilson's Federal Reserve Act created a central banking system with regional reserve banks to stabilize the currency and regulate credit, the cornerstone of modern U.S. finance.",
+    "apTheme": [
+      "WXT",
+      "POL"
+    ],
+    "significance": "Created the central banking system that still anchors U.S. monetary policy and the modern economy.",
+    "keywords": [
+      "federal reserve act",
+      "woodrow wilson",
+      "central banking",
+      "currency",
+      "progressivism"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 18 (textbook pp. 1148-1150).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "us-enters-wwi-1917",
+    "period": 7,
+    "year": 1917,
+    "title": "United States Enters World War I",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "After German unrestricted submarine warfare and the Zimmermann Telegram, Wilson asked Congress to declare war, 'to make the world safe for democracy.'",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "Marked America's emergence as a global power and reshaped the war-and Wilson's vision of liberal internationalism-onto the world stage.",
+    "keywords": [
+      "world war i",
+      "wilson",
+      "zimmermann telegram",
+      "unrestricted submarine warfare",
+      "make the world safe for democracy"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 19 (textbook pp. 1189-1195).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "versailles-1919",
+    "period": 7,
+    "year": 1919,
+    "title": "Senate Rejects the Treaty of Versailles",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C. (U.S. Senate)",
+    "description": "Wilson returned from Paris with the Treaty of Versailles and League of Nations covenant, but the Senate rejected both over Article 10 and concerns about entangling alliances.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "America's retreat from Wilsonian internationalism and the League shaped interwar isolationism and the coming of World War II.",
+    "keywords": [
+      "treaty of versailles",
+      "league of nations",
+      "article x",
+      "wilson",
+      "henry cabot lodge",
+      "isolationism"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 19 (textbook pp. 1232-1239).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "red-summer-1919",
+    "period": 7,
+    "year": 1919,
+    "title": "Red Summer and the Great Migration",
+    "lat": 41.8826,
+    "lng": -87.6226,
+    "city": "Chicago, IL (race riot)",
+    "description": "Racial violence swept U.S. cities during the 'Red Summer' as the Great Migration brought Black Americans north; Chicago's riot typified the era's racial tension.",
+    "apTheme": [
+      "MIG",
+      "CUL",
+      "POL",
+      "NAT"
+    ],
+    "significance": "Marked the Great Migration's urban tensions and a new, militant 'New Negro' politics that foreshadowed the civil rights struggle.",
+    "keywords": [
+      "red summer",
+      "great migration",
+      "chicago race riot",
+      "new negro",
+      "naacp"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 20 (textbook pp. 1260-1263); Ch. 23 (textbook p. 1470).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "nineteenth-amendment-1920",
+    "period": 7,
+    "year": 1920,
+    "title": "Nineteenth Amendment",
+    "lat": 36.1627,
+    "lng": -86.7816,
+    "city": "Nashville, TN (decisive ratification)",
+    "description": "Tennessee became the 36th state to ratify, securing women's constitutional right to vote after a decades-long suffrage campaign rooted in Seneca Falls.",
+    "apTheme": [
+      "POL",
+      "CUL",
+      "NAT"
+    ],
+    "significance": "The culmination of the women's suffrage movement, enfranchising half the population and reshaping American democracy.",
+    "keywords": [
+      "nineteenth amendment",
+      "womens suffrage",
+      "ratification",
+      "tennessee",
+      "anthony",
+      "stanton"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 20 (textbook pp. 1271-1273).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "scopes-trial-1925",
+    "period": 7,
+    "year": 1925,
+    "title": "Scopes 'Monkey' Trial",
+    "lat": 35.234,
+    "lng": -85.2038,
+    "city": "Dayton, TN",
+    "description": "The trial of teacher John Scopes for teaching evolution became a national spectacle pitting William Jennings Bryan against Clarence Darrow-modernity against fundamentalism.",
+    "apTheme": [
+      "CUL",
+      "NAT",
+      "POL"
+    ],
+    "significance": "A defining 'culture war' clash between modern science and religious fundamentalism that still echoes today.",
+    "keywords": [
+      "scopes trial",
+      "evolution",
+      "bryan",
+      "darrow",
+      "fundamentalism",
+      "culture war"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 20 (textbook pp. 1277-1280).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "stock-crash-1929",
+    "period": 7,
+    "year": 1929,
+    "title": "Stock Market Crash",
+    "lat": 40.7069,
+    "lng": -74.0113,
+    "city": "New York, NY (Wall Street)",
+    "description": "The October 1929 crash on Wall Street wiped out billions in wealth, triggering a banking crisis and the Great Depression that defined the 1930s.",
+    "apTheme": [
+      "WXT",
+      "POL",
+      "NAT"
+    ],
+    "significance": "The financial collapse that ended the Roaring Twenties and opened the worst economic crisis in modern history.",
+    "keywords": [
+      "stock market crash",
+      "wall street",
+      "great depression",
+      "speculation",
+      "1929"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 20 (textbook pp. 1290-1298).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "bonus-army-1932",
+    "period": 7,
+    "year": 1932,
+    "title": "Bonus Army March",
+    "lat": 38.874,
+    "lng": -77.0,
+    "city": "Anacostia, Washington, D.C.",
+    "description": "Thousands of World War I veterans camped in Washington demanding early bonus pay; the U.S. Army, led by MacArthur, violently dispersed them, damaging Hoover's presidency.",
+    "apTheme": [
+      "POL",
+      "WXT",
+      "NAT"
+    ],
+    "significance": "Symbolized Depression desperation and discredited Hoover, helping elect FDR and the New Deal.",
+    "keywords": [
+      "bonus army",
+      "hoover",
+      "macarthur",
+      "veterans",
+      "great depression"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 21 (textbook pp. 1306-1308).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "first-new-deal-tva-1933",
+    "period": 7,
+    "year": 1933,
+    "title": "Tennessee Valley Authority",
+    "lat": 35.0456,
+    "lng": -85.3094,
+    "city": "Chattanooga, TN (TVA region)",
+    "description": "The TVA built dams to bring electricity, flood control, and jobs to a impoverished seven-state region, exemplifying the New Deal's activist, regional planning.",
+    "apTheme": [
+      "WXT",
+      "POL",
+      "GEO"
+    ],
+    "significance": "A flagship New Deal program that brought electrification and economic planning to the rural South, modeling federal intervention in the economy.",
+    "keywords": [
+      "tennessee valley authority",
+      "tva",
+      "new deal",
+      "electrification",
+      "public works"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 21 (textbook pp. 1314-1316).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "social-security-1935",
+    "period": 7,
+    "year": 1935,
+    "title": "Social Security Act",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "The Second New Deal's centerpiece created old-age pensions, unemployment insurance, and aid to dependent children, establishing the modern social-welfare state.",
+    "apTheme": [
+      "WXT",
+      "POL",
+      "NAT"
+    ],
+    "significance": "Created the enduring foundation of the American welfare state, the most lasting New Deal achievement.",
+    "keywords": [
+      "social security act",
+      "new deal",
+      "welfare state",
+      "frances perkins",
+      "pensions"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 21 (textbook pp. 1335-1340).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "dust-bowl-1934",
+    "period": 7,
+    "year": 1934,
+    "title": "Dust Bowl",
+    "lat": 36.873,
+    "lng": -101.953,
+    "city": "Oklahoma Panhandle",
+    "description": "Drought and poor farming practices turned the southern Plains into a dust bowl, driving hundreds of thousands of 'Okie' migrants west to California.",
+    "apTheme": [
+      "GEO",
+      "MIG",
+      "WXT",
+      "NAT"
+    ],
+    "significance": "An environmental catastrophe worsened by human practice that displaced farmers and shaped New Deal soil-conservation policy.",
+    "keywords": [
+      "dust bowl",
+      "okies",
+      "great plains",
+      "soil conservation",
+      "great depression",
+      "steinbeck"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 21 (textbook pp. 1320-1328).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "pearl-harbor-1941",
+    "period": 7,
+    "year": 1941,
+    "title": "Attack on Pearl Harbor",
+    "lat": 21.3647,
+    "lng": -157.9511,
+    "city": "Pearl Harbor, HI",
+    "description": "Japan's surprise attack on the U.S. Pacific Fleet at Pearl Harbor killed over 2,400 Americans and propelled the United States into World War II.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT",
+      "GEO"
+    ],
+    "significance": "The \"day of infamy\" that ended American isolationism and committed the nation fully to World War II.",
+    "keywords": [
+      "pearl harbor",
+      "world war ii",
+      "fdr",
+      "japan",
+      "day of infamy"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 22 (textbook pp. 1371-1374).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "japanese-internment-1942",
+    "period": 7,
+    "year": 1942,
+    "title": "Japanese-American Internment",
+    "lat": 36.7266,
+    "lng": -118.1578,
+    "city": "Manzanar, CA (one of ten camps)",
+    "description": "FDR's Executive Order 9066 forced over 110,000 Japanese Americans-mostly citizens-into desolate camps such as Manzanar, upheld by Korematsu v. United States.",
+    "apTheme": [
+      "MIG",
+      "POL",
+      "CUL",
+      "NAT"
+    ],
+    "significance": "A major civil-liberties violation against citizens based on race, later acknowledged as wrong and (slowly) redressed.",
+    "keywords": [
+      "japanese internment",
+      "executive order 9066",
+      "manzanar",
+      "korematsu",
+      "civil liberties"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 22 (textbook pp. 1392-1394).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "d-day-1944",
+    "period": 7,
+    "year": 1944,
+    "title": "D-Day (Normandy Landings)",
+    "lat": 49.3733,
+    "lng": -0.8833,
+    "city": "Normandy, France",
+    "description": "The Allied invasion of Nazi-occupied France at Normandy opened the western front; massive American forces made it the largest amphibious assault in history.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "GEO"
+    ],
+    "significance": "The operation that opened the road to liberating Western Europe and ended the war against Nazi Germany.",
+    "keywords": [
+      "d day",
+      "normandy",
+      "eisenhower",
+      "world war ii",
+      "dday",
+      "overlord"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 22 (textbook pp. 1424-1426).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "manhattan-project-1945",
+    "period": 7,
+    "year": 1945,
+    "title": "Manhattan Project and Trinity Test",
+    "lat": 33.675,
+    "lng": -106.475,
+    "city": "Jornada del Muerto, NM (Trinity test site)",
+    "description": "The secret U.S. program at Los Alamos developed the atomic bomb, first tested at Trinity in New Mexico before the bombings of Hiroshima and Nagasaki ended the Pacific war.",
+    "apTheme": [
+      "WXT",
+      "WOR",
+      "POL",
+      "GEO"
+    ],
+    "significance": "Produced the atomic bomb, ending the Pacific war and launching the nuclear age and the Cold War arms race.",
+    "keywords": [
+      "manhattan project",
+      "trinity test",
+      "los alamos",
+      "oppenheimer",
+      "atomic bomb",
+      "nuclear"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 22 (textbook pp. 1428-1431).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "iron-curtain-1946",
+    "period": 8,
+    "year": 1946,
+    "title": "'Iron Curtain' Speech",
+    "lat": 39.7184,
+    "lng": -91.8785,
+    "city": "Fulton, MO",
+    "description": "Winston Churchill warned at Westminster College that an 'iron curtain' had descended across Europe, framing the emerging Cold War for an American audience.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "Articulated the ideological framing-containment of communism-that would guide U.S. foreign policy for four decades.",
+    "keywords": [
+      "iron curtain",
+      "churchill",
+      "cold war",
+      "containment",
+      "fulton"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 23 (textbook pp. 1442-1447).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "truman-doctrine-1947",
+    "period": 8,
+    "year": 1947,
+    "title": "Truman Doctrine",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "Truman pledged U.S. aid to any nation resisting communist subjugation, beginning with Greece and Turkey and inaugurating the policy of containment.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "Declared global containment as U.S. policy, committing America to opposing communism worldwide throughout the Cold War.",
+    "keywords": [
+      "truman doctrine",
+      "containment",
+      "greece",
+      "turkey",
+      "cold war"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 23 (textbook pp. 1448-1450).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "nato-1949",
+    "period": 8,
+    "year": 1949,
+    "title": "NATO Founded",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C. (treaty signed here)",
+    "description": "The United States, Canada, and Western European allies formed the North Atlantic Treaty Organization, a peacetime military alliance against Soviet aggression.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "America's first peacetime military alliance, a permanent break with isolationism and the anchor of Western Cold War defense.",
+    "keywords": [
+      "nato",
+      "north atlantic treaty",
+      "cold war",
+      "military alliance",
+      "collective security"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 23 (textbook pp. 1452-1453).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "korean-war-1950",
+    "period": 8,
+    "year": 1950,
+    "title": "Korean War",
+    "lat": 38.3167,
+    "lng": 127.0,
+    "city": "38th Parallel, Korea",
+    "description": "North Korea's invasion of the South drew U.S. and U.N. forces into a three-year war; it ended in armistice and a divided Korea, the first hot conflict of the Cold War.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "The first limited war of containment, fought without a formal declaration and setting the pattern for Cold War interventions.",
+    "keywords": [
+      "korean war",
+      "containment",
+      "truman",
+      "macarthur",
+      "38th parallel",
+      "limited war"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 23 (textbook pp. 1467-1469).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "brown-v-board-1954",
+    "period": 8,
+    "year": 1954,
+    "title": "Brown v. Board of Education",
+    "lat": 39.0489,
+    "lng": -95.678,
+    "city": "Topeka, KS (lead case)",
+    "description": "The Supreme Court unanimously ruled racial segregation in public schools unconstitutional, overturning 'separate but equal' and energizing the Civil Rights Movement.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "Overturned Plessy, delegitimized legal segregation, and supplied the legal and moral basis for the Civil Rights Movement.",
+    "keywords": [
+      "brown v board",
+      "segregation",
+      "warren court",
+      "civil rights",
+      "fourteenth amendment",
+      "topeka"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 24 (textbook pp. 1535-1537).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "montgomery-boycott-1955",
+    "period": 8,
+    "year": 1955,
+    "title": "Montgomery Bus Boycott",
+    "lat": 32.3617,
+    "lng": -86.2792,
+    "city": "Montgomery, AL",
+    "description": "After Rosa Parks's arrest, Black Montgomerians boycotted segregated buses for over a year, launching the modern Civil Rights Movement and the leadership of Martin Luther King Jr.",
+    "apTheme": [
+      "CUL",
+      "POL",
+      "NAT"
+    ],
+    "significance": "A successful mass nonviolent protest that launched MLK and demonstrated the power of Black economic solidarity.",
+    "keywords": [
+      "montgomery bus boycott",
+      "rosa parks",
+      "martin luther king",
+      "nonviolence",
+      "civil rights"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 24 (textbook pp. 1538-1541).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "little-rock-1957",
+    "period": 8,
+    "year": 1957,
+    "title": "Little Rock Nine",
+    "lat": 34.7465,
+    "lng": -92.2896,
+    "city": "Little Rock, AR",
+    "description": "Nine Black students integrated Central High School under federal troop protection, confronting defiant Governor Orval Faubus and exposing resistance to desegregation.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "Showed federal commitment (and local resistance) to enforcing Brown, dramatizing civil rights on the world stage.",
+    "keywords": [
+      "little rock nine",
+      "central high",
+      "eisenhower",
+      "faubus",
+      "desegregation"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 24 (textbook pp. 1544-1546).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "freedom-rides-1961",
+    "period": 8,
+    "year": 1961,
+    "title": "Freedom Rides",
+    "lat": 33.6596,
+    "lng": -85.8317,
+    "city": "Anniston, AL (bus firebombing)",
+    "description": "Interracial Freedom Riders tested desegregation of interstate bus terminals; a bus was firebombed at Anniston, and beatings drew federal intervention.",
+    "apTheme": [
+      "CUL",
+      "POL",
+      "NAT"
+    ],
+    "significance": "Forced the federal government to enforce desegregation of interstate travel and showcased nonviolent direct action against brutal resistance.",
+    "keywords": [
+      "freedom rides",
+      "core",
+      "anniston",
+      "interstate travel",
+      "nonviolence",
+      "civil rights"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 25 (textbook pp. 1583-1585).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "cuban-missile-crisis-1962",
+    "period": 8,
+    "year": 1962,
+    "title": "Cuban Missile Crisis",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C. (decision-making center)",
+    "description": "The discovery of Soviet nuclear missiles in Cuba brought the U.S. and USSR to the brink of nuclear war; Kennedy's naval quarantine and back-channel talks averted catastrophe.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "The closest the Cold War came to nuclear war, after which a hotline and arms-control talks reduced the risk of annihilation.",
+    "keywords": [
+      "cuban missile crisis",
+      "kennedy",
+      "khrushchev",
+      "nuclear",
+      "cold war",
+      "quarantine"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 25 (textbook pp. 1578-1580).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "march-on-washington-1963",
+    "period": 8,
+    "year": 1963,
+    "title": "March on Washington",
+    "lat": 38.8893,
+    "lng": -77.0183,
+    "city": "Washington, D.C. (Lincoln Memorial)",
+    "description": "A quarter-million people gathered at the Lincoln Memorial for jobs and freedom, where MLK delivered his 'I Have a Dream' speech.",
+    "apTheme": [
+      "CUL",
+      "POL",
+      "NAT"
+    ],
+    "significance": "A moral high point of the Civil Rights Movement that helped build momentum for the Civil Rights Act of 1964.",
+    "keywords": [
+      "march on washington",
+      "i have a dream",
+      "martin luther king",
+      "lincoln memorial",
+      "civil rights"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 25 (textbook pp. 1585-1586).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "jfk-assassination-1963",
+    "period": 8,
+    "year": 1963,
+    "title": "Assassination of JFK",
+    "lat": 32.7767,
+    "lng": -96.797,
+    "city": "Dallas, TX",
+    "description": "President John F. Kennedy was shot in Dallas, shocking the nation; the trauma helped Lyndon Johnson push Kennedy's stalled agenda, including civil rights.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "A national trauma that empowered LBJ to pass the Great Society and civil rights laws in Kennedy's memory.",
+    "keywords": [
+      "jfk assassination",
+      "lee harvey oswald",
+      "dallas",
+      "johnson",
+      "camelot"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 25 (textbook pp. 1570-1571).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "civil-rights-act-1964",
+    "period": 8,
+    "year": 1964,
+    "title": "Civil Rights Act of 1964",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "LBJ's landmark law banned segregation in public accommodations and employment discrimination, the strongest civil rights law since Reconstruction.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "Outlawed Jim Crow in public life and workplace discrimination-the legal fulfillment of the movement's core demands.",
+    "keywords": [
+      "civil rights act 1964",
+      "lyndon johnson",
+      "public accommodations",
+      "equal employment",
+      "title ii"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 25 (textbook pp. 1587-1589).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "selma-1965",
+    "period": 8,
+    "year": 1965,
+    "title": "Selma to Montgomery Marches",
+    "lat": 32.406,
+    "lng": -87.021,
+    "city": "Selma, AL",
+    "description": "Marchers demanding voting rights were beaten on the Edmund Pettus Bridge ('Bloody Sunday'); the outrage spurred passage of the Voting Rights Act.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "Televised police brutality galvanized the nation and forced passage of the Voting Rights Act, the movement's second great legislative victory.",
+    "keywords": [
+      "selma",
+      "bloody sunday",
+      "edmund pettus bridge",
+      "voting rights",
+      "mlk",
+      "lewis"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 25 (textbook pp. 1590-1592).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "voting-rights-act-1965",
+    "period": 8,
+    "year": 1965,
+    "title": "Voting Rights Act of 1965",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "The act outlawed literacy tests and sent federal examiners to the South, finally enforcing the Fifteenth Amendment and enfranchising Black voters.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "Revived the Fifteenth Amendment, transformed southern politics, and stood as the movement's greatest legislative achievement.",
+    "keywords": [
+      "voting rights act 1965",
+      "johnson",
+      "literacy tests",
+      "fifteenth amendment",
+      "civil rights"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 25 (textbook pp. 1592-1595).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "mlk-assassination-1968",
+    "period": 8,
+    "year": 1968,
+    "title": "Assassination of Martin Luther King Jr.",
+    "lat": 35.1495,
+    "lng": -90.0518,
+    "city": "Memphis, TN",
+    "description": "MLK was assassinated in Memphis while supporting striking sanitation workers, sparking riots and mourning; the Civil Rights Act of 1968 followed.",
+    "apTheme": [
+      "CUL",
+      "POL",
+      "NAT"
+    ],
+    "significance": "Marked the end of the movement's unity, the rise of Black Power, and the limits of nonviolent reform in a turbulent year.",
+    "keywords": [
+      "mlk assassination",
+      "memphis",
+      "civil rights act 1968",
+      "riots 1968"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 25 (textbook pp. 1615-1616).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "stonewall-1969",
+    "period": 8,
+    "year": 1969,
+    "title": "Stonewall Uprising",
+    "lat": 40.733,
+    "lng": -74.004,
+    "city": "New York, NY (Greenwich Village)",
+    "description": "Patrons of the Stonewall Inn resisted a police raid, sparking days of protest that ignited the modern LGBTQ rights movement.",
+    "apTheme": [
+      "CUL",
+      "POL",
+      "NAT"
+    ],
+    "significance": "The spark of the modern LGBTQ rights movement and a symbol of the era's broader 'rights revolution.'",
+    "keywords": [
+      "stonewall",
+      "lgbtq",
+      "greenwich village",
+      "rights revolution",
+      "gay liberation"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 25 (textbook p. 1613).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "moon-landing-1969",
+    "period": 8,
+    "year": 1969,
+    "title": "Apollo 11 Moon Landing",
+    "lat": 28.5733,
+    "lng": -80.6489,
+    "city": "Cape Canaveral (Kennedy Space Center), FL",
+    "description": "Launched from Cape Canaveral, Apollo 11 put the first humans on the moon, a Cold War technological triumph over the Soviet Union.",
+    "apTheme": [
+      "WXT",
+      "WOR",
+      "CUL"
+    ],
+    "significance": "A Cold War prestige victory and a milestone of American science and technology, fulfilling Kennedy's challenge.",
+    "keywords": [
+      "apollo 11",
+      "moon landing",
+      "armstrong",
+      "kennedy space center",
+      "cold war",
+      "space race"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 25 (textbook p. 1597); Ch. 24 (textbook p. 1519).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "kent-state-1970",
+    "period": 8,
+    "year": 1970,
+    "title": "Kent State Shootings",
+    "lat": 41.1495,
+    "lng": -81.3415,
+    "city": "Kent, OH",
+    "description": "National Guardsmen shot and killed four students during a protest against the Cambodia invasion, intensifying national division over the Vietnam War.",
+    "apTheme": [
+      "POL",
+      "CUL",
+      "NAT"
+    ],
+    "significance": "A tragic symbol of the era's polarization over Vietnam that hardened the generation gap and antiwar sentiment.",
+    "keywords": [
+      "kent state",
+      "vietnam protest",
+      "national guard",
+      "cambodia",
+      "antiwar"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 26 (textbook p. 1663).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "watergate-1972",
+    "period": 8,
+    "year": 1972,
+    "title": "Watergate Break-in",
+    "lat": 38.8951,
+    "lng": -77.05,
+    "city": "Washington, D.C. (Watergate complex)",
+    "description": "A break-in at Democratic headquarters, tied to Nixon's campaign, unfolded into a cover-up scandal that forced Nixon to resign-the only presidential resignation.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "A constitutional crisis that exposed executive abuse, strengthened Congress and press oversight, and deepened public cynicism.",
+    "keywords": [
+      "watergate",
+      "nixon",
+      "resignation",
+      "woodward bernstein",
+      "cover up",
+      "impeachment"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 26 (textbook pp. 1650-1653).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "roe-v-wade-1973",
+    "period": 8,
+    "year": 1973,
+    "title": "Roe v. Wade",
+    "lat": 38.89,
+    "lng": -77.0365,
+    "city": "Washington, D.C. (Supreme Court)",
+    "description": "The Supreme Court established a constitutional right to abortion, a landmark of the era's rights revolution that fueled enduring political conflict.",
+    "apTheme": [
+      "POL",
+      "CUL",
+      "NAT"
+    ],
+    "significance": "A defining ruling of the rights revolution-and of American culture-war politics-for the next half-century.",
+    "keywords": [
+      "roe v wade",
+      "abortion",
+      "supreme court",
+      "privacy",
+      "rights revolution"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 26 (textbook p. 1661).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "fall-saigon-1975",
+    "period": 8,
+    "year": 1975,
+    "title": "Fall of Saigon",
+    "lat": 10.7831,
+    "lng": 106.696,
+    "city": "Saigon, South Vietnam",
+    "description": "The collapse of South Vietnam to communist North Vietnam, captured in dramatic helicopter evacuations from Saigon, ended the Vietnam War.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "The traumatic end of the Vietnam War, a humbling Cold War defeat that reshaped U.S. foreign policy and national confidence.",
+    "keywords": [
+      "fall of saigon",
+      "vietnam war",
+      "evacuation",
+      "communism",
+      "cold war"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 26 (textbook pp. 1664-1666).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "reagan-revolution-1980",
+    "period": 9,
+    "year": 1980,
+    "title": "Reagan Revolution",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "Ronald Reagan's 1980 election launched a conservative era of tax cuts, deregulation, military buildup, and a rollback of New Deal-Great Society assumptions.",
+    "apTheme": [
+      "POL",
+      "WXT",
+      "NAT"
+    ],
+    "significance": "Reoriented American politics toward free-market conservatism, reshaping both parties for decades to come.",
+    "keywords": [
+      "reagan revolution",
+      "conservatism",
+      "supply side",
+      "tax cuts",
+      "new right"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 26 (textbook pp. 1677-1691).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "iran-contra-1986",
+    "period": 9,
+    "year": 1986,
+    "title": "Iran-Contra Affair",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "Reagan officials secretly sold arms to Iran and funneled the proceeds to Nicaraguan Contra rebels, violating Congress, sparking a major scandal.",
+    "apTheme": [
+      "POL",
+      "WOR",
+      "NAT"
+    ],
+    "significance": "A scandal testing the rule of law and executive power in foreign policy during the late Cold War.",
+    "keywords": [
+      "iran contra",
+      "reagan",
+      "contras",
+      "nicaragua",
+      "scandal",
+      "executive power"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 26 (textbook pp. 1686-1688).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "berlin-wall-1989",
+    "period": 9,
+    "year": 1989,
+    "title": "Fall of the Berlin Wall",
+    "lat": 52.5163,
+    "lng": 13.3777,
+    "city": "Berlin, Germany",
+    "description": "The opening of the Berlin Wall signaled the collapse of communist Eastern Europe; the Soviet Union itself dissolved by 1991, ending the Cold War.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "The symbolic and geopolitical end of the Cold War, leading to a brief 'unipolar' moment of American global primacy.",
+    "keywords": [
+      "berlin wall",
+      "cold war end",
+      "soviet union collapse",
+      "1989",
+      "reagan",
+      "gorbachev"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 27 (textbook pp. 1700-1708).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "gulf-war-1991",
+    "period": 9,
+    "year": 1991,
+    "title": "Persian Gulf War",
+    "lat": 29.375,
+    "lng": 47.97,
+    "city": "Kuwait",
+    "description": "A U.S.-led coalition expelled Iraq from Kuwait in a swift war that showcased American military technology and a 'new world order.'",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "A quick, decisive post-Cold War victory that boosted U.S. confidence and set patterns for later interventions.",
+    "keywords": [
+      "gulf war",
+      "operation desert storm",
+      "bush",
+      "kuwait",
+      "saddam hussein",
+      "new world order"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 27 (textbook pp. 1711-1712).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "nafta-1994",
+    "period": 9,
+    "year": 1994,
+    "title": "NAFTA Takes Effect",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "The North American Free Trade Agreement linked the U.S., Canada, and Mexico in a major trade bloc, a milestone of 1990s globalization.",
+    "apTheme": [
+      "WXT",
+      "WOR",
+      "GEO",
+      "POL"
+    ],
+    "significance": "Symbolized the era's free-trade globalization-and the backlash that later reshaped American politics.",
+    "keywords": [
+      "nafta",
+      "free trade",
+      "globalization",
+      "clinton",
+      "mexico",
+      "canada"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 27 (textbook pp. 1716-1719).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "seattle-wto-1999",
+    "period": 9,
+    "year": 1999,
+    "title": "Seattle WTO Protests",
+    "lat": 47.6062,
+    "lng": -122.3321,
+    "city": "Seattle, WA",
+    "description": "Mass protests against the World Trade Organization's ministerial meeting in Seattle announced a global anti-globalization movement.",
+    "apTheme": [
+      "WXT",
+      "WOR",
+      "POL",
+      "CUL"
+    ],
+    "significance": "A coming-out for the alter-globalization movement, linking labor, environmental, and human-rights critiques of free trade.",
+    "keywords": [
+      "wto protests",
+      "seattle",
+      "globalization",
+      "anti globalization",
+      "labor"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 27 (textbook p. 1719).",
+    "reviewStatus": "seed"
+  },
+  {
+    "id": "nine-eleven-2001",
+    "period": 9,
+    "year": 2001,
+    "title": "September 11 Attacks",
+    "lat": 40.7117,
+    "lng": -74.0125,
+    "city": "New York, NY (World Trade Center)",
+    "description": "Al-Qaeda hijackers flew planes into the World Trade Center and the Pentagon, killing nearly 3,000 and launching the U.S. 'War on Terror.'",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "The defining attack of the century, launching the wars in Afghanistan and Iraq and a sweeping reorganization of security and civil liberties.",
+    "keywords": [
+      "september 11",
+      "9 11",
+      "al qaeda",
+      "war on terror",
+      "world trade center",
+      "patriot act"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 27 (textbook pp. 1747-1764).",
+    "reviewStatus": "final"
+  },
+  {
+    "id": "iraq-war-2003",
+    "period": 9,
+    "year": 2003,
+    "title": "Iraq War Begins",
+    "lat": 33.3152,
+    "lng": 44.3661,
+    "city": "Baghdad, Iraq",
+    "description": "A U.S.-led coalition invaded Iraq to topple Saddam Hussein over alleged weapons of mass destruction that were never found, beginning a long, divisive occupation.",
+    "apTheme": [
+      "WOR",
+      "POL",
+      "NAT"
+    ],
+    "significance": "A controversial war that reshaped the Middle East, strained alliances, and deeply divided the American public.",
+    "keywords": [
+      "iraq war",
+      "bush",
+      "weapons of mass destruction",
+      "saddam hussein",
+      "war on terror"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 27 (textbook pp. 1750-1758).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "hurricane-katrina-2005",
+    "period": 9,
+    "year": 2005,
+    "title": "Hurricane Katrina",
+    "lat": 29.9511,
+    "lng": -90.0725,
+    "city": "New Orleans, LA",
+    "description": "The hurricane and levee failures devastated New Orleans; the sluggish, unequal federal response exposed deep racial and class fault lines.",
+    "apTheme": [
+      "GEO",
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "A catastrophe that exposed racial and class inequality and government failure in disaster response.",
+    "keywords": [
+      "hurricane katrina",
+      "new orleans",
+      "fema",
+      "race",
+      "inequality",
+      "disaster"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 28 (textbook pp. 1796-1798).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "obama-election-2008",
+    "period": 9,
+    "year": 2008,
+    "title": "Election of Barack Obama",
+    "lat": 41.8781,
+    "lng": -87.6298,
+    "city": "Chicago, IL (election night)",
+    "description": "Obama's election made him the first Black president, arriving amid the worst financial crisis since the Great Depression.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "A historic milestone on race and democracy, arriving amid the Great Recession that reshaped the era's politics.",
+    "keywords": [
+      "barack obama",
+      "first black president",
+      "2008 election",
+      "great recession"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 28 (textbook pp. 1786-1798).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "affordable-care-act-2010",
+    "period": 9,
+    "year": 2010,
+    "title": "Affordable Care Act",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "city": "Washington, D.C.",
+    "description": "Obamacare extended health insurance to millions through Medicaid expansion and insurance exchanges, the biggest health-care overhaul since Medicare.",
+    "apTheme": [
+      "WXT",
+      "POL",
+      "NAT"
+    ],
+    "significance": "The largest expansion of the American welfare state since the Great Society-and a partisan flashpoint for a decade.",
+    "keywords": [
+      "affordable care act",
+      "obamacare",
+      "health care",
+      "medicaid",
+      "reform"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 28 (textbook pp. 1801-1803).",
+    "reviewStatus": "checked"
+  },
+  {
+    "id": "obergefell-2015",
+    "period": 9,
+    "year": 2015,
+    "title": "Obergefell v. Hodges",
+    "lat": 38.89,
+    "lng": -77.0365,
+    "city": "Washington, D.C. (Supreme Court)",
+    "description": "The Supreme Court legalized same-sex marriage nationwide, a landmark of the rights revolution begun at Stonewall.",
+    "apTheme": [
+      "POL",
+      "CUL",
+      "NAT"
+    ],
+    "significance": "A major civil-rights ruling of the modern era, extending marriage equality nationwide.",
+    "keywords": [
+      "obergefell",
+      "same sex marriage",
+      "supreme court",
+      "civil rights",
+      "lgbtq"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 28 (textbook p. 1834).",
+    "reviewStatus": "seed"
+  },
+  {
+    "id": "george-floyd-2020",
+    "period": 9,
+    "year": 2020,
+    "title": "Murder of George Floyd",
+    "lat": 44.9778,
+    "lng": -93.265,
+    "city": "Minneapolis, MN",
+    "description": "George Floyd's murder by police sparked a global wave of Black Lives Matter protests, the largest civil-rights demonstrations since the 1960s, amid the COVID-19 pandemic.",
+    "apTheme": [
+      "CUL",
+      "POL",
+      "NAT"
+    ],
+    "significance": "Sparked the largest civil-rights protests in two generations and a national reckoning on race and policing, during the COVID-19 crisis.",
+    "keywords": [
+      "george floyd",
+      "black lives matter",
+      "police",
+      "race",
+      "protests",
+      "2020"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 28 (textbook pp. 1826-1830).",
+    "reviewStatus": "seed"
+  },
+  {
+    "id": "jan6-2021",
+    "period": 9,
+    "year": 2021,
+    "title": "January 6 Capitol Attack",
+    "lat": 38.8895,
+    "lng": -77.0091,
+    "city": "Washington, D.C. (U.S. Capitol)",
+    "description": "A mob stormed the U.S. Capitol seeking to overturn the 2020 election results, a dramatic episode in the era's deep partisan polarization.",
+    "apTheme": [
+      "POL",
+      "NAT",
+      "CUL"
+    ],
+    "significance": "An unprecedented assault on the peaceful transfer of power, underscoring the intensity of modern polarization.",
+    "keywords": [
+      "january 6",
+      "capitol attack",
+      "2020 election",
+      "polarization",
+      "democracy"
+    ],
+    "sources": "Foner, Give Me Liberty!, Ch. 28 (textbook pp. 1833-1841).",
+    "reviewStatus": "seed"
+  }
+]
