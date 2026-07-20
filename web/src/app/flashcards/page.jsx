@@ -1,19 +1,26 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import flashcards from "@/data/flashcards.json";
 import periodsData from "@/data/periods.json";
+import { apiGet } from "@/lib/api";
 
 const periods = periodsData.periods;
 
 export default function FlashcardsPage() {
+  const [flashcards, setFlashcards] = useState(null);
   const [period, setPeriod] = useState(1);
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
 
+  useEffect(() => {
+    apiGet("/api/content/flashcards")
+      .then((d) => setFlashcards(d.items || []))
+      .catch(() => setFlashcards([]));
+  }, []);
+
   const deck = useMemo(
-    () => flashcards.filter((c) => c.period === period),
-    [period]
+    () => (flashcards ? flashcards.filter((c) => c.period === period) : []),
+    [flashcards, period]
   );
 
   const card = deck[index];
@@ -77,7 +84,7 @@ export default function FlashcardsPage() {
       {/* Period selector */}
       <div className="no-scrollbar flex gap-2 overflow-x-auto">
         {periods.map((p) => {
-          const count = flashcards.filter((c) => c.period === p.num).length;
+          const count = (flashcards || []).filter((c) => c.period === p.num).length;
           const on = p.num === period;
           return (
             <button

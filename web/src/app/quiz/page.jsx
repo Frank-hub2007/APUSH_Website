@@ -1,19 +1,26 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import quizzes from "@/data/quizzes.json";
+import { useEffect, useMemo, useState } from "react";
 import periodsData from "@/data/periods.json";
+import { apiGet } from "@/lib/api";
 
 const periods = periodsData.periods;
 
 export default function QuizPage() {
+  const [quizzes, setQuizzes] = useState(null);
   const [period, setPeriod] = useState(null); // null = picker
   const [answers, setAnswers] = useState({}); // index -> chosen option index
   const [submitted, setSubmitted] = useState(false);
 
+  useEffect(() => {
+    apiGet("/api/content/quizzes")
+      .then((d) => setQuizzes(d.items || []))
+      .catch(() => setQuizzes([]));
+  }, []);
+
   const deck = useMemo(
-    () => (period ? quizzes.filter((q) => Number(q.period) === Number(period)) : []),
-    [period]
+    () => (period && quizzes ? quizzes.filter((q) => Number(q.period) === Number(period)) : []),
+    [quizzes, period]
   );
 
   const start = (p) => {
@@ -38,10 +45,14 @@ export default function QuizPage() {
         </p>
       </header>
 
-      {!period && (
+      {!period && quizzes === null && (
+        <div className="grid h-40 place-items-center text-sm text-ink-400">Loading quizzes…</div>
+      )}
+
+      {!period && quizzes !== null && (
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {periods.map((p) => {
-            const count = quizzes.filter((q) => Number(q.period) === p.num).length;
+            const count = (quizzes || []).filter((q) => Number(q.period) === p.num).length;
             return (
               <button
                 key={p.num}
@@ -131,12 +142,33 @@ export default function QuizPage() {
                     );
                   })}
                 </div>
-                {submitted && (
-                  <p className="mt-2 rounded-md bg-ink-50 p-2 text-xs text-ink-700">
-                    <span className="font-semibold">Explanation: </span>
-                    {q.explanation}
-                  </p>
-                )}
+                {submitted &&
+                  (q.optionExplanations &&
+                  q.optionExplanations.length === q.options.length ? (
+                    <div className="mt-2 space-y-1.5">
+                      {q.optionExplanations.map((exp, oi) => (
+                        <p
+                          key={oi}
+                          className={`rounded-md p-2 text-xs ${
+                            oi === q.answer
+                              ? "bg-emerald-50 text-emerald-900"
+                              : "bg-garnet/5 text-garnet"
+                          }`}
+                        >
+                          <span className="font-semibold">
+                            {String.fromCharCode(65 + oi)}.{" "}
+                            {oi === q.answer ? "Correct — " : "Not right — "}
+                          </span>
+                          {exp}
+                        </p>
+                      ))}
+                    </div>
+                  ) : (
+                    <p className="mt-2 rounded-md bg-ink-50 p-2 text-xs text-ink-700">
+                      <span className="font-semibold">Explanation: </span>
+                      {q.explanation}
+                    </p>
+                  ))}
               </div>
             );
           })}

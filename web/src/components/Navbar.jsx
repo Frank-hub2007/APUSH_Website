@@ -5,17 +5,18 @@ import { usePathname } from "next/navigation";
 import { useAuth } from "@/lib/auth";
 
 const links = [
-  { href: "/", label: "Atlas", public: true },
-  { href: "/periods", label: "Periods", public: true },
-  { href: "/flashcards", label: "Flashcards", public: true },
-  { href: "/frq", label: "LEQ · DBQ · SAQ", public: true },
-  { href: "/quiz", label: "Quizzes", public: true },
+  { href: "/", label: "Atlas" },
+  { href: "/periods", label: "Periods" },
+  { href: "/flashcards", label: "Flashcards" },
+  { href: "/frq", label: "LEQ · DBQ · SAQ" },
+  { href: "/quiz", label: "Quizzes" },
+  { href: "/stats", label: "Statistics", adminOnly: true },
   { href: "/admin", label: "Admin", adminOnly: true },
 ];
 
 export default function Navbar() {
   const pathname = usePathname();
-  const { user, role, signOut } = useAuth();
+  const { user, role, isAdmin, signOut } = useAuth();
 
   return (
     <header className="sticky top-0 z-[1100] border-b border-ink-200 bg-navy/95 text-parchment backdrop-blur">
@@ -31,7 +32,7 @@ export default function Navbar() {
 
         <nav className="no-scrollbar flex flex-1 items-center gap-1 overflow-x-auto">
           {links.map((l) => {
-            if (l.adminOnly && role !== "admin") return null;
+            if (l.adminOnly && !isAdmin) return null;
             const active = pathname === l.href;
             return (
               <Link

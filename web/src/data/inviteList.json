@@ -5,18 +5,13 @@
     "active": true
   },
   {
-    "email": "contributor@apush.edu",
-    "role": "contributor",
-    "active": true
-  },
-  {
     "email": "student@apush.edu",
-    "role": "reader",
+    "role": "guest",
     "active": true
   },
   {
     "email": "demo@apush.edu",
-    "role": "reader",
+    "role": "guest",
     "active": true
   }
 ]

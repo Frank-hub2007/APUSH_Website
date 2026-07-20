@@ -1,8 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import frq from "@/data/frq.json";
+import { useEffect, useMemo, useState } from "react";
 import periodsData from "@/data/periods.json";
+import { apiGet } from "@/lib/api";
 
 const periods = periodsData.periods;
 
@@ -48,17 +48,24 @@ const GUIDES = {
 };
 
 export default function FrqPage() {
+  const [frq, setFrq] = useState(null);
   const [type, setType] = useState("all");
   const [period, setPeriod] = useState("all");
 
+  useEffect(() => {
+    apiGet("/api/content/frq")
+      .then((d) => setFrq(d.items || []))
+      .catch(() => setFrq([]));
+  }, []);
+
   const filtered = useMemo(
     () =>
-      frq.filter(
+      (frq || []).filter(
         (f) =>
           (type === "all" || f.type === type) &&
           (period === "all" || Number(f.period) === Number(period))
       ),
-    [type, period]
+    [frq, type, period]
   );
 
   return (

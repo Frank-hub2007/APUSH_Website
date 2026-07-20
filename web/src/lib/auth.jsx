@@ -1,85 +1,57 @@
 "use client";
 
-import { createContext, useContext, useEffect, useMemo, useState } from "react";
-import inviteList from "@/data/inviteList.json";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 
 // ---------------------------------------------------------------------------
-// Client-side invite gate + role control (first version)
+// Client session hook (server-backed).
+// The real access gate is src/middleware.js + the route handlers. This context
+// simply mirrors the server session so components can render role-aware UI
+// (e.g., show the admin link, sign out). Sign-in / registration happen via the
+// /api/auth/* routes from the login page.
 // ---------------------------------------------------------------------------
-// Per the project scope decision, v1 keeps all content in local JSON and
-// enforces access on the client. The "invite list" lives in
-// src/data/inviteList.json. This is NOT cryptographically secure — it is a
-// lightweight, deployable gate for a classroom tool. A real backend
-// (Next.js API routes + a database) is the documented next step for
-// hardening. See README § Access & roles.
-// ---------------------------------------------------------------------------
-
-const SESSION_KEY = "apush-atlas-session";
-
-// When true, EVERY page requires an invited, signed-in user (full "invite only").
-// Defaults to false so the learning content (atlas, periods, flashcards, FRQ,
-// quiz) is openly viewable for students and verifiable by reviewers; the admin
-// panel and any edit/contribute actions are always role-gated regardless.
-// Flip to true in src/data/siteConfig.json to lock the whole site down.
-export const GATE_ALL = false;
 
 const AuthContext = createContext(null);
 
-function readSession() {
-  if (typeof window === "undefined") return null;
-  try {
-    const raw = window.localStorage.getItem(SESSION_KEY);
-    return raw ? JSON.parse(raw) : null;
-  } catch {
-    return null;
-  }
-}
-
 export function AuthProvider({ children }) {
-  const [session, setSession] = useState(null);
+  const [user, setUser] = useState(null);
   const [ready, setReady] = useState(false);
 
+  const refresh = useCallback(async () => {
+    try {
+      const res = await fetch("/api/session", { cache: "no-store" });
+      const data = await res.json();
+      setUser(data.user || null);
+    } catch {
+      setUser(null);
+    } finally {
+      setReady(true);
+    }
+  }, []);
+
   useEffect(() => {
-    setSession(readSession());
-    setReady(true);
+    refresh();
+  }, [refresh]);
+
+  const signOut = useCallback(async () => {
+    await fetch("/api/auth/logout", { method: "POST" });
+    setUser(null);
+    // middleware will bounce to /login on the next protected navigation,
+    // but send the browser there explicitly.
+    if (typeof window !== "undefined") window.location.assign("/login");
   }, []);
 
   const value = useMemo(() => {
-    const findInvite = (email) =>
-      inviteList.find(
-        (u) => u.email.toLowerCase() === String(email || "").toLowerCase().trim()
-      );
-
-    const signIn = (email) => {
-      const invite = findInvite(email);
-      if (!invite) {
-        return { ok: false, error: "That email is not on the invite list." };
-      }
-      if (!invite.active) {
-        return { ok: false, error: "That invite has been deactivated." };
-      }
-      const next = { email: invite.email, role: invite.role, since: Date.now() };
-      window.localStorage.setItem(SESSION_KEY, JSON.stringify(next));
-      setSession(next);
-      return { ok: true, role: invite.role };
-    };
-
-    const signOut = () => {
-      window.localStorage.removeItem(SESSION_KEY);
-      setSession(null);
-    };
-
-    const role = session?.role || "reader";
+    const role = user?.role || "guest";
     return {
       ready,
-      user: session,
+      user,
       role,
       isAdmin: role === "admin",
-      isContributor: role === "admin" || role === "contributor",
-      signIn,
+      isGuest: role === "guest",
+      refresh,
       signOut,
     };
-  }, [session, ready]);
+  }, [user, ready, refresh, signOut]);
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }
@@ -91,11 +63,11 @@ export function useAuth() {
     return {
       ready: false,
       user: null,
-      role: "reader",
+      role: "guest",
       isAdmin: false,
-      isContributor: false,
-      signIn: () => ({ ok: false, error: "Not available" }),
-      signOut: () => {},
+      isGuest: true,
+      refresh: async () => {},
+      signOut: async () => {},
     };
   }
   return ctx;

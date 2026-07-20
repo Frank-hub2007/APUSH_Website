@@ -1,6 +1,5 @@
 import Link from "next/link";
 import AtlasApp from "@/components/AtlasApp";
-import events from "@/data/events.json";
 
 export default function HomePage() {
   return (
@@ -87,7 +86,7 @@ export default function HomePage() {
               The Interactive Atlas
             </h2>
             <p className="text-sm text-ink-500">
-              {events.length} historically placed events across all nine APUSH periods.
+              Historically placed events across all nine APUSH periods.
             </p>
           </div>
         </div>

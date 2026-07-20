@@ -5,7 +5,7 @@ import { MapContainer, TileLayer, Marker, useMap } from "react-leaflet";
 import L from "leaflet";
 import eventsData from "@/data/events.json";
 import periodsData from "@/data/periods.json";
-import { recordClick } from "@/lib/stats";
+import { recordEventFocus } from "@/lib/stats";
 
 const PERIOD_COLOR = Object.fromEntries(
   periodsData.periods.map((p) => [p.num, p.color])
@@ -77,7 +77,7 @@ export default function AtlasMap({ filtered, selectedId, onSelect }) {
           key={e.id}
           position={[e.lat, e.lng]}
           icon={e.icon}
-          eventHandlers={{ click: () => { recordClick(e.id); onSelect(e.id); } }}
+          eventHandlers={{ click: () => { recordEventFocus(e.id, e.period); onSelect(e.id); } }}
         />
       ))}
       <FitBounds events={filtered} selectedId={selectedId} />

@@ -1,10 +1,10 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import dynamic from "next/dynamic";
-import events from "@/data/events.json";
 import periodsData from "@/data/periods.json";
 import { filterEvents } from "@/lib/filterEvents";
+import { apiGet } from "@/lib/api";
 import FilterPanel from "./FilterPanel";
 import TimelineSlider from "./TimelineSlider";
 import EventDrawer from "./EventDrawer";
@@ -20,6 +20,7 @@ const AtlasMap = dynamic(() => import("./AtlasMap"), {
 });
 
 export default function AtlasApp() {
+  const [events, setEvents] = useState(null);
   const [from, setFrom] = useState(1400);
   const [to, setTo] = useState(2030);
   const [period, setPeriod] = useState("all");
@@ -27,15 +28,25 @@ export default function AtlasApp() {
   const [themes, setThemes] = useState([]);
   const [selectedId, setSelectedId] = useState(null);
 
+  useEffect(() => {
+    apiGet("/api/content/events")
+      .then((d) => setEvents(d.items || []))
+      .catch(() => setEvents([]));
+  }, []);
+
   const filtered = useMemo(
-    () => filterEvents(events, { startYear: from, endYear: to, period, query, themes }),
-    [from, to, period, query, themes]
+    () => (events ? filterEvents(events, { startYear: from, endYear: to, period, query, themes }) : []),
+    [events, from, to, period, query, themes]
   );
 
   const selected = useMemo(
-    () => events.find((e) => e.id === selectedId) || null,
-    [selectedId]
+    () => (events ? events.find((e) => e.id === selectedId) : null) || null,
+    [events, selectedId]
   );
+
+  if (!events) {
+    return <div className="grid h-40 place-items-center text-sm text-ink-400">Loading atlas…</div>;
+  }
 
   return (
     <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
@@ -79,3 +90,4 @@ export default function AtlasApp() {
     </div>
   );
 }
+

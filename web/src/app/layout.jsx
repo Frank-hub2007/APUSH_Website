@@ -1,5 +1,6 @@
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import StatsTracker from "@/components/StatsTracker";
 import { AuthProvider } from "@/lib/auth";
 
 export const metadata = {
@@ -21,6 +22,7 @@ export default function RootLayout({ children }) {
       </head>
       <body className="bg-topo min-h-screen font-sans text-ink-900">
         <AuthProvider>
+          <StatsTracker />
           <Navbar />
           <main className="mx-auto w-full max-w-7xl px-4 py-6">{children}</main>
           <footer className="mx-auto w-full max-w-7xl px-4 pb-10 pt-6 text-center text-xs text-ink-500">

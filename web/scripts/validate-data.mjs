@@ -24,7 +24,10 @@ const invites = load("inviteList.json");
 
 const VALID_THEMES = periods.themes.map((t) => t.code);
 const VALID_STATUSES = ["seed", "checked", "reviewed", "final"];
-const VALID_ROLES = ["admin", "contributor", "reader"];
+// Two-role model. Legacy contributor/reader still validate (seed maps them to
+// guest) but warn so the JSON source eventually converges on admin/guest.
+const VALID_ROLES = ["admin", "guest", "contributor", "reader"];
+const LEGACY_ROLES = new Set(["contributor", "reader"]);
 const PERIOD_YEARS = {
   1: [1491, 1607], 2: [1607, 1754], 3: [1754, 1800], 4: [1800, 1848],
   5: [1844, 1877], 6: [1865, 1898], 7: [1890, 1945], 8: [1945, 1980], 9: [1980, 2030],
@@ -104,6 +107,19 @@ quizzes.forEach((q, i) => {
   if (!Array.isArray(q.options) || q.options.length < 2) err(`${where}: need >=2 options`);
   if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= (q.options?.length || 0))
     err(`${where}: answer index invalid (${q.answer})`);
+  // Per-option rationale (optional). When present, one explanation per option.
+  if (q.optionExplanations !== undefined && q.optionExplanations !== null) {
+    if (!Array.isArray(q.optionExplanations))
+      err(`${where}: optionExplanations must be an array`);
+    else if (q.optionExplanations.length !== q.options.length)
+      err(`${where}: optionExplanations length (${q.optionExplanations.length}) must match options (${q.options.length})`);
+    else {
+      const short = q.optionExplanations.filter((s) => typeof s !== "string" || !s.trim());
+      if (short.length) err(`${where}: every optionExplanations entry must be a non-empty string`);
+    }
+  } else {
+    warn(`${where}: no optionExplanations — per-option "why right / why wrong" rationale recommended`);
+  }
 });
 
 // ---- inviteList.json ----
@@ -115,6 +131,7 @@ invites.forEach((u, i) => {
   if (seenEmails.has(u.email.toLowerCase())) err(`${where}: duplicate email "${u.email}"`);
   seenEmails.add(u.email.toLowerCase());
   if (!VALID_ROLES.includes(u.role)) err(`${where}: bad role "${u.role}"`);
+  if (LEGACY_ROLES.has(u.role)) warn(`${where}: legacy role "${u.role}" maps to "guest" on seed`);
   if (typeof u.active !== "boolean") err(`${where}: active must be boolean`);
 });
 

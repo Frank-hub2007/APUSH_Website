@@ -1,90 +1,37 @@
-// stats.js — computes "hotspot" statistics from the real dataset and tracks
-// per-event clicks in localStorage (lightweight, client-side analytics for v1).
+"use client";
 
-import eventsData from "@/data/events.json";
-import flashcardsData from "@/data/flashcards.json";
-import quizzesData from "@/data/quizzes.json";
-import frqData from "@/data/frq.json";
-import periodsData from "@/data/periods.json";
+// Client analytics: fire-and-forget POSTs to /api/stats/ingest. The server
+// (SQLite) is the single source of truth for the /stats dashboard. Uses
+// keepalive so events survive navigation away from a page.
 
-const CLICK_KEY = "apush-atlas-clicks";
+const INGEST = "/api/stats/ingest";
 
-export function recordClick(id) {
+function post(body) {
   if (typeof window === "undefined") return;
   try {
-    const raw = JSON.parse(window.localStorage.getItem(CLICK_KEY) || "{}");
-    raw[id] = (raw[id] || 0) + 1;
-    window.localStorage.setItem(CLICK_KEY, JSON.stringify(raw));
+    fetch(INGEST, {
+      method: "POST",
+      keepalive: true,
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    }).catch(() => {});
   } catch {
-    /* ignore */
+    /* ignore — analytics must never break the UI */
   }
 }
 
-export function readClicks() {
-  if (typeof window === "undefined") return {};
-  try {
-    return JSON.parse(window.localStorage.getItem(CLICK_KEY) || "{}");
-  } catch {
-    return {};
-  }
+// A user opened an event on the atlas (per-event hotspot).
+export function recordEventFocus(id, period) {
+  if (!id) return;
+  post({ type: "event_focus", target: id, period: Number.isInteger(period) ? period : null });
 }
 
-// events per AP period (1-9)
-export function eventsPerPeriod() {
-  const counts = {};
-  for (let p = 1; p <= 9; p++) counts[p] = 0;
-  eventsData.forEach((e) => (counts[e.period] = (counts[e.period] || 0) + 1));
-  return counts;
+// A route was viewed (site usage, per-route, daily).
+export function trackPageView(path) {
+  post({ type: "page_view", target: path || "/" });
 }
 
-// events per AP theme code
-export function eventsPerTheme() {
-  const counts = {};
-  eventsData.forEach((e) => {
-    (e.apTheme || []).forEach((t) => (counts[t] = (counts[t] || 0) + 1));
-  });
-  return counts;
+// A new browser session started (unique-session counts).
+export function trackSessionStart() {
+  post({ type: "session_start" });
 }
-
-// content per "part" of the site, per period
-export function contentPerPart() {
-  const rows = periodsData.periods.map((p) => ({
-    period: p.num,
-    label: `P${p.num}`,
-    events: eventsData.filter((e) => e.period === p.num).length,
-    flashcards: flashcardsData.filter((f) => f.period === p.num).length,
-    quizzes: quizzesData.filter((q) => q.period === p.num).length,
-    frq: frqData.filter((f) => f.period === p.num).length,
-  }));
-  return rows;
-}
-
-// top events by tracked clicks (per-event hotspots)
-export function topEventsByClicks(limit = 8) {
-  const clicks = readClicks();
-  return Object.entries(clicks)
-    .map(([id, n]) => {
-      const ev = eventsData.find((e) => e.id === id);
-      return ev ? { id, title: ev.title, period: ev.period, clicks: n } : null;
-    })
-    .filter(Boolean)
-    .sort((a, b) => b.clicks - a.clicks)
-    .slice(0, limit);
-}
-
-// review-status breakdown (data-quality view)
-export function reviewBreakdown() {
-  const counts = {};
-  eventsData.forEach((e) => (counts[e.reviewStatus] = (counts[e.reviewStatus] || 0) + 1));
-  return counts;
-}
-
-export const PERMISSION_MATRIX = [
-  { capability: "View atlas & study content", roles: { reader: true, contributor: true, admin: true } },
-  { capability: "Take quizzes & use flashcards", roles: { reader: true, contributor: true, admin: true } },
-  { capability: "Edit event / term content", roles: { reader: false, contributor: true, admin: true } },
-  { capability: "Publish new content", roles: { reader: false, contributor: true, admin: true } },
-  { capability: "Delete content", roles: { reader: false, contributor: false, admin: true } },
-  { capability: "Manage users & invites", roles: { reader: false, contributor: false, admin: true } },
-  { capability: "Access admin panel", roles: { reader: false, contributor: false, admin: true } },
-];
