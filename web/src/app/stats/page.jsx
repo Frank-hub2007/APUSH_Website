@@ -26,7 +26,7 @@ function Bar({ label, value, max, color = "#10233a", sub = "" }) {
 
 function Stat({ label, value, hint }) {
   return (
-    <div className="rounded-xl border border-ink-200 bg-white p-4 shadow-sm">
+    <div className="rounded-xl border border-ink-200 bg-surface p-4 shadow-sm">
       <p className="text-xs font-semibold uppercase tracking-wide text-ink-500">{label}</p>
       <p className="mt-1 font-serif text-3xl font-bold text-ink-900">{value}</p>
       {hint && <p className="mt-0.5 text-[11px] text-ink-400">{hint}</p>}
@@ -94,7 +94,7 @@ function StatsContent() {
       </div>
 
       {daily.length > 0 && (
-        <section className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+        <section className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
           <h2 className="mb-3 font-serif text-lg font-bold text-ink-900">Page views — last 14 days</h2>
           <div className="space-y-1.5">
             {daily.map((r) => (
@@ -105,7 +105,7 @@ function StatsContent() {
       )}
 
       <div className="grid gap-5 lg:grid-cols-2">
-        <section className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+        <section className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
           <h2 className="mb-3 font-serif text-lg font-bold text-ink-900">Event focus per period</h2>
           <div className="space-y-1.5">
             {perPeriod.map((r) => (
@@ -120,7 +120,7 @@ function StatsContent() {
           </div>
         </section>
 
-        <section className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+        <section className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
           <h2 className="mb-3 font-serif text-lg font-bold text-ink-900">Page views per route</h2>
           <div className="space-y-1.5">
             {routes.length ? (
@@ -134,7 +134,7 @@ function StatsContent() {
         </section>
       </div>
 
-      <section className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+      <section className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
         <h2 className="mb-1 font-serif text-lg font-bold text-ink-900">Top events by focus</h2>
         <p className="mb-3 text-xs text-ink-500">Which atlas events users open most.</p>
         {topEvents.length ? (
@@ -163,7 +163,7 @@ function StatsContent() {
 
 function Header() {
   return (
-    <header className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+    <header className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
       <h1 className="font-serif text-2xl font-bold text-ink-900">Statistics</h1>
       <p className="text-sm text-ink-500">
         Site-wide usage and content hotspots, aggregated from signed-in sessions. Per-event and

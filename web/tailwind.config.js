@@ -1,4 +1,7 @@
 /** @type {import('tailwindcss').Config} */
+// Colors map to CSS variables (see globals.css) so the whole site re-themes by
+// switching a single data-theme attribute on <html>. Existing utility classes
+// (bg-navy, text-gold, border-ink-200, …) keep working across every theme.
 module.exports = {
   content: [
     "./src/app/**/*.{js,jsx,ts,tsx}",
@@ -9,22 +12,23 @@ module.exports = {
     extend: {
       colors: {
         ink: {
-          50: "#f6f7f9",
-          100: "#eceef2",
-          200: "#d5dae3",
-          300: "#b0b9c9",
-          400: "#8593aa",
-          500: "#677591",
-          600: "#525e77",
-          700: "#434c61",
-          800: "#3a4251",
-          900: "#1b2230",
-          950: "#11151f",
+          50: "var(--ink-50)",
+          100: "var(--ink-100)",
+          200: "var(--ink-200)",
+          300: "var(--ink-300)",
+          400: "var(--ink-400)",
+          500: "var(--ink-500)",
+          600: "var(--ink-600)",
+          700: "var(--ink-700)",
+          800: "var(--ink-800)",
+          900: "var(--ink-900)",
+          950: "var(--ink-950)",
         },
-        parchment: "#f7f3ea",
-        navy: "#10233a",
-        gold: "#b7892f",
-        garnet: "#7b1e2b",
+        parchment: "var(--parchment)",
+        surface: "var(--surface)",
+        navy: "var(--navy)",
+        gold: "var(--gold)",
+        garnet: "var(--garnet)",
       },
       fontFamily: {
         serif: ["'Source Serif 4'", "Georgia", "Cambria", "serif"],

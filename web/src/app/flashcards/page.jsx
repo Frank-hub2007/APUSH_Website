@@ -63,7 +63,7 @@ export default function FlashcardsPage() {
 
   return (
     <div className="space-y-5">
-      <header className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+      <header className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
         <h1 className="font-serif text-2xl font-bold text-ink-900">Flashcards</h1>
         <p className="text-sm text-ink-500">
           Every important term, by period. Click the card (or press{" "}
@@ -93,7 +93,7 @@ export default function FlashcardsPage() {
               className={`shrink-0 rounded-md border px-3 py-1.5 text-xs font-medium transition-colors ${
                 on
                   ? "border-transparent text-white"
-                  : "border-ink-200 bg-white text-ink-600 hover:border-ink-400"
+                  : "border-ink-200 bg-surface text-ink-600 hover:border-ink-400"
               }`}
               style={on ? { backgroundColor: p.color } : undefined}
             >
@@ -122,7 +122,7 @@ export default function FlashcardsPage() {
               aria-label="Flip card"
             >
               {/* Front */}
-              <div className="flip-face flex h-full w-full flex-col items-center justify-center rounded-2xl border border-ink-200 bg-white p-8 text-center shadow-md">
+              <div className="flip-face flex h-full w-full flex-col items-center justify-center rounded-2xl border border-ink-200 bg-surface p-8 text-center shadow-md">
                 <span className="mb-2 text-[10px] font-bold uppercase tracking-widest text-gold">
                   Term
                 </span>
@@ -147,7 +147,7 @@ export default function FlashcardsPage() {
           <div className="mt-4 flex items-center justify-between">
             <button
               onClick={prev}
-              className="rounded-md border border-ink-200 bg-white px-4 py-2 text-sm font-medium hover:border-ink-400"
+              className="rounded-md border border-ink-200 bg-surface px-4 py-2 text-sm font-medium hover:border-ink-400"
             >
               ← Previous
             </button>
@@ -159,7 +159,7 @@ export default function FlashcardsPage() {
             </button>
             <button
               onClick={next}
-              className="rounded-md border border-ink-200 bg-white px-4 py-2 text-sm font-medium hover:border-ink-400"
+              className="rounded-md border border-ink-200 bg-surface px-4 py-2 text-sm font-medium hover:border-ink-400"
             >
               Next →
             </button>

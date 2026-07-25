@@ -87,7 +87,7 @@ export default function EventDrawer({ event, onClose }) {
               <span
                 key={code}
                 title={THEME_BY_CODE[code]?.name}
-                className="rounded-md border border-ink-200 bg-white px-2 py-0.5 text-xs"
+                className="rounded-md border border-ink-200 bg-surface px-2 py-0.5 text-xs"
               >
                 <span className="font-semibold">{code}</span> ·{" "}
                 {THEME_BY_CODE[code]?.name}

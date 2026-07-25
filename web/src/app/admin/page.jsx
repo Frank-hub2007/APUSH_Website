@@ -105,7 +105,7 @@ function AdminContent() {
 
   return (
     <div className="space-y-5">
-      <header className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+      <header className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
         <h1 className="font-serif text-2xl font-bold text-ink-900">Admin panel</h1>
         <p className="text-sm text-ink-500">
           Signed in as <span className="font-semibold">{user.email}</span> · role{" "}
@@ -123,7 +123,7 @@ function AdminContent() {
             className={`shrink-0 rounded-md border px-3 py-1.5 text-xs font-medium ${
               tab === k
                 ? "border-navy bg-navy text-parchment"
-                : "border-ink-200 bg-white text-ink-600 hover:border-ink-400"
+                : "border-ink-200 bg-surface text-ink-600 hover:border-ink-400"
             }`}
           >
             {label}
@@ -132,7 +132,7 @@ function AdminContent() {
       </div>
 
       {tab === "overview" && (
-        <section className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+        <section className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
           <h2 className="mb-3 font-serif text-lg font-bold text-ink-900">Events per period</h2>
           <div className="space-y-1.5">
             {periods.map((p) => (
@@ -183,7 +183,7 @@ function AdminContent() {
                 className={`shrink-0 rounded-md border px-3 py-1.5 text-xs font-medium ${
                   contentType === k
                     ? "border-navy bg-navy text-parchment"
-                    : "border-ink-200 bg-white text-ink-600 hover:border-ink-400"
+                    : "border-ink-200 bg-surface text-ink-600 hover:border-ink-400"
                 }`}
               >
                 {label}
@@ -197,7 +197,7 @@ function AdminContent() {
       {tab === "users" && <UsersPanel />}
 
       {tab === "perms" && (
-        <section className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+        <section className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
           <h2 className="mb-3 font-serif text-lg font-bold text-ink-900">Permission matrix</h2>
           <table className="w-full text-sm">
             <thead>
@@ -221,7 +221,7 @@ function AdminContent() {
       )}
 
       {tab === "quality" && (
-        <section className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+        <section className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
           <h2 className="mb-1 font-serif text-lg font-bold text-ink-900">Data quality (review status)</h2>
           <p className="mb-3 text-xs text-ink-500">Review ladder: seed → checked → reviewed → final.</p>
           <div className="space-y-1.5">

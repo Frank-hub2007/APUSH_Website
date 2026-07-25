@@ -61,7 +61,7 @@ function LoginForm() {
 
   return (
     <div className="mx-auto max-w-md">
-      <div className="rounded-xl border border-ink-200 bg-white p-6 shadow-sm">
+      <div className="rounded-xl border border-ink-200 bg-surface p-6 shadow-sm">
         <h1 className="font-serif text-2xl font-bold text-ink-900">
           {mode === "login" ? "Sign in" : "Claim your invite"}
         </h1>
@@ -132,14 +132,14 @@ function LoginForm() {
         <div className="mt-5 rounded-md border border-dashed border-ink-200 bg-ink-50 p-3">
           <p className="text-xs font-semibold text-ink-700">Seeded accounts (dev)</p>
           <p className="mb-2 text-[11px] text-ink-500">
-            Click to autofill an email. Set passwords via <code className="rounded bg-white px-1">BOOTSTRAP_ADMIN_PASSWORD</code> or the claim-invite flow.
+            Click to autofill an email. Set passwords via <code className="rounded bg-surface px-1">BOOTSTRAP_ADMIN_PASSWORD</code> or the claim-invite flow.
           </p>
           <div className="flex flex-wrap gap-1.5">
             {inviteList.map((u) => (
               <button
                 key={u.email}
                 onClick={() => quickFill(u.email)}
-                className="rounded-md border border-ink-200 bg-white px-2 py-1 text-[11px] text-ink-700 hover:border-ink-400"
+                className="rounded-md border border-ink-200 bg-surface px-2 py-1 text-[11px] text-ink-700 hover:border-ink-400"
               >
                 {u.email}
               </button>

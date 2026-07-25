@@ -1558,67 +1558,19 @@ w("frq.json", FRQ)
 # ---------------------------------------------------------------------------
 # quizzes.json — multiple-choice items (AP-style), grouped by period
 # ---------------------------------------------------------------------------
-def MCQ(period, stem, options, answer, explanation):
-    return dict(period=period, stem=stem, options=options, answer=answer,
-                explanation=explanation, reviewStatus="seed")
+def MCQ(period, stem, options, answer, explanation, opt_exp=None):
+    d = dict(period=period, stem=stem, options=options, answer=answer,
+             explanation=explanation, reviewStatus="seed")
+    if opt_exp:
+        d["optionExplanations"] = opt_exp
+    return d
 
 QUIZ = []
-QUIZ += [
-    MCQ(1, "The introduction of new crops and livestock to the Americas and Europe after 1492 is best known as the",
-        ["Great Migration","Columbian Exchange","Middle Passage","Encomienda system"], 1,
-        "The Columbian Exchange was the transatlantic transfer of crops, animals, people, and diseases after contact."),
-    MCQ(1, "Which Native political structure is widely cited as an example of representative, intertribal governance?",
-        ["Cahokia chiefdom","Haudenosaunee (Iroquois) Confederacy","Pueblo mission system","Powhatan Paramount chiefdom"], 1,
-        "The Haudenosaunee Confederacy's Great Law of Peace is a model of stable representative federation."),
-    MCQ(2, "Bacon's Rebellion (1676) is most significant because it",
-        ["established religious toleration in Maryland","led directly to the American Revolution","exposed class tensions and helped harden racial slavery","secured the rights of indentured servants"], 2,
-        "The cross-racial uprising frightened elites and contributed to the legal hardening of racial slavery."),
-    MCQ(2, "The First Great Awakening is best described as a movement that",
-        ["challenged established churches by stressing personal, emotional conversion","unified Puritans and Quakers politically","rejected slavery on religious grounds","introduced the Enlightenment to the colonies"], 0,
-        "Revivalists like Whitefield and Edwards emphasized individual conversion and democratized religious experience."),
-    MCQ(3, "Marbury v. Madison (1803) is significant for establishing the principle of",
-        ["judicial review","federal supremacy","interstate commerce","popular sovereignty"], 0,
-        "The case established the Supreme Court's power to strike down unconstitutional laws."),
-    MCQ(3, "The Virginia and Kentucky Resolutions argued that states could",
-        ["tax interstate commerce","nullify federal laws they deemed unconstitutional","abolish slavery within their borders","elect senators directly"], 1,
-        "Jefferson and Madison advanced nullification in response to the Alien and Sedition Acts."),
-    MCQ(4, "The Louisiana Purchase (1803) most directly raised which constitutional question?",
-        ["Whether the Supreme Court could review federal laws","Whether the president could acquire new territory","Whether Congress could charter a national bank","Whether states could nullify federal laws"], 1,
-        "Jefferson, a strict constructionist, struggled with the Constitution's silence on acquiring territory."),
-    MCQ(4, "The Seneca Falls Convention (1848) is best known for",
-        ["demanding the abolition of slavery","issuing a Declaration of Sentiments for women's rights","proposing temperance legislation","launching the labor movement"], 1,
-        "Stanton and Mott's convention issued the Declaration of Sentiments demanding women's legal and political equality."),
-    MCQ(5, "The Dred Scott decision (1857) held that",
-        ["Congress could ban slavery in the territories","enslaved people were citizens with standing to sue","Black Americans were not citizens and Congress could not ban slavery in territories","state laws on slavery were unconstitutional"], 2,
-        "Taney's ruling denied Black citizenship and struck down the Missouri Compromise's territorial slavery ban."),
-    MCQ(5, "The Compromise of 1877 resulted in",
-        ["the impeachment of Andrew Johnson","the withdrawal of federal troops from the South, ending Reconstruction","the passage of the 15th Amendment","the founding of the Freedmen's Bureau"], 1,
-        "The compromise gave Hayes the presidency in exchange for ending federal Reconstruction in the South."),
-    MCQ(6, "The Supreme Court's ruling in Plessy v. Ferguson (1896) established the doctrine of",
-        ["separate but equal","judicial review","separate but equal is unconstitutional","segregation is unconstitutional"], 0,
-        "Plessy upheld 'separate but equal,' legitimizing Jim Crow segregation until Brown in 1954."),
-    MCQ(6, "The Populist (People's) Party's Omaha Platform (1892) called for all of the following EXCEPT",
-        ["free coinage of silver","a graduated income tax","direct election of senators","laissez-faire deregulation of railroads"], 3,
-        "Populists wanted to REGULATE railroads, not deregulate them; the other three were core Populist demands."),
-    MCQ(7, "The Espionage Act (1917) and Schenck v. United States (1919) are most associated with",
-        ["expanding civil liberties during wartime","restricting dissent during World War I","ending child labor","granting women the vote"], 1,
-        "Wartime laws curtailed free speech; Schenck upheld limits via the 'clear and present danger' test."),
-    MCQ(7, "The New Deal program that created old-age pensions and unemployment insurance was the",
-        ["Tennessee Valley Authority","Civilian Conservation Corps","Social Security Act","National Industrial Recovery Act"], 2,
-        "The Social Security Act (1935) established pensions, unemployment insurance, and welfare aid."),
-    MCQ(8, "The policy of 'containment' is best defined as",
-        ["using military force to overthrow communist governments","preventing the spread of communism abroad","negotiating arms-limitation treaties only","isolating the United States from foreign conflicts"], 1,
-        "Containment, formalized in the Truman Doctrine, aimed to stop communism's expansion without direct war where possible."),
-    MCQ(8, "Brown v. Board of Education (1954) is significant because it",
-        ["upheld segregation in public schools","overturned 'separate but equal' in public schools","legalized interracial marriage","ended the poll tax"], 1,
-        "Brown unanimously struck down school segregation, energizing the Civil Rights Movement."),
-    MCQ(9, "Supply-side economics, as practiced under Reagan, relied primarily on",
-        ["increased government spending on social programs","tax cuts and deregulation to stimulate investment","wage and price controls","expanding the federal welfare state"], 1,
-        "Reagan's supply-side approach cut taxes and regulation, expecting growth to 'trickle down.'"),
-    MCQ(9, "The immediate U.S. response to the September 11, 2001 attacks included",
-        ["entry into World War II","the wars in Afghanistan and the Patriot Act","ratification of NAFTA","the Affordable Care Act"], 1,
-        "9/11 prompted the invasion of Afghanistan, the Patriot Act, and the broader War on Terror."),
-]
+# The full MCQ bank (30 per period, each with per-option rationale) lives in
+# scripts/mcq_bank.py for easy review and future enrichment.
+from mcq_bank import MCQ_DATA  # noqa: E402
+for (pnum, stem, options, answer, opt_exp) in MCQ_DATA:
+    QUIZ.append(MCQ(pnum, stem, options, answer, opt_exp[answer], opt_exp))
 w("quizzes.json", QUIZ)
 
 # ---------------------------------------------------------------------------
@@ -1626,9 +1578,8 @@ w("quizzes.json", QUIZ)
 # ---------------------------------------------------------------------------
 INVITES = [
     {"email": "teacher@apush.edu", "role": "admin", "active": True},
-    {"email": "contributor@apush.edu", "role": "contributor", "active": True},
-    {"email": "student@apush.edu", "role": "reader", "active": True},
-    {"email": "demo@apush.edu", "role": "reader", "active": True},
+    {"email": "student@apush.edu", "role": "guest", "active": True},
+    {"email": "demo@apush.edu", "role": "guest", "active": True},
 ]
 w("inviteList.json", INVITES)
 

@@ -19,7 +19,7 @@ export default function TimelineSlider({ from, to, onChange }) {
   const clamp = (val) => Math.max(MIN_YEAR, Math.min(MAX_YEAR, Number(val) || 0));
 
   return (
-    <div className="rounded-lg border border-ink-200 bg-white/70 p-4">
+    <div className="rounded-lg border border-ink-200 bg-surface/70 p-4">
       <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
         <h3 className="font-serif text-sm font-semibold uppercase tracking-wide text-ink-700">
           Timeline
@@ -70,7 +70,7 @@ export default function TimelineSlider({ from, to, onChange }) {
               className={`rounded-full border px-2.5 py-1 text-xs transition-colors ${
                 active
                   ? "border-navy bg-navy text-parchment"
-                  : "border-ink-200 bg-white text-ink-600 hover:border-ink-400"
+                  : "border-ink-200 bg-surface text-ink-600 hover:border-ink-400"
               }`}
             >
               {p.label}

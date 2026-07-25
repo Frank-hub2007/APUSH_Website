@@ -26,7 +26,7 @@ export default function AccessGate({ children, mode = "optional", title, blurb }
   if (!user) {
     // Middleware should have redirected already; this is a graceful fallback.
     return (
-      <div className="mx-auto max-w-md rounded-xl border border-ink-200 bg-white p-8 text-center shadow-sm">
+      <div className="mx-auto max-w-md rounded-xl border border-ink-200 bg-surface p-8 text-center shadow-sm">
         <h2 className="font-serif text-2xl font-bold text-ink-900">Sign in required</h2>
         <p className="mt-2 text-sm text-ink-600">
           This site is invite-only. Sign in with your invited email to continue.

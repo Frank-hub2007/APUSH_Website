@@ -34,7 +34,7 @@ export default function FigureCard({ title, fallbackLabel }) {
   const initial = (fallbackLabel || title).trim().charAt(0).toUpperCase();
 
   return (
-    <div className="overflow-hidden rounded-lg border border-ink-200 bg-white shadow-sm">
+    <div className="overflow-hidden rounded-lg border border-ink-200 bg-surface shadow-sm">
       <div className="flex">
         <div className="grid h-24 w-20 shrink-0 place-items-center overflow-hidden bg-ink-100">
           {status === "ok" && data?.thumbnail?.source ? (

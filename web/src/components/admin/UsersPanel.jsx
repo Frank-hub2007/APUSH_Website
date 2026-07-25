@@ -64,7 +64,7 @@ export default function UsersPanel() {
   };
 
   return (
-    <section className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+    <section className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
       <h2 className="mb-1 font-serif text-lg font-bold text-ink-900">Users & invites</h2>
       <p className="mb-3 text-xs text-ink-500">
         Invite by email; new users choose a password at <strong>/login → Claim invite</strong>.

@@ -31,7 +31,7 @@ export default function FilterPanel({
           value={query}
           onChange={(e) => onQuery(e.target.value)}
           placeholder="Event, place, person, theme, or keyword…"
-          className="w-full rounded-md border border-ink-200 bg-white px-3 py-2 text-sm outline-none focus:border-navy focus:ring-2 focus:ring-navy/20"
+          className="w-full rounded-md border border-ink-200 bg-surface px-3 py-2 text-sm outline-none focus:border-navy focus:ring-2 focus:ring-navy/20"
         />
       </div>
 
@@ -51,7 +51,7 @@ export default function FilterPanel({
             className={`rounded-md border px-2.5 py-1 text-xs font-medium transition-colors ${
               period === "all"
                 ? "border-navy bg-navy text-parchment"
-                : "border-ink-200 bg-white text-ink-700 hover:border-ink-400"
+                : "border-ink-200 bg-surface text-ink-700 hover:border-ink-400"
             }`}
           >
             All
@@ -66,7 +66,7 @@ export default function FilterPanel({
                 className={`flex items-center gap-1.5 rounded-md border px-2.5 py-1 text-xs font-medium transition-colors ${
                   active
                     ? "border-transparent text-white"
-                    : "border-ink-200 bg-white text-ink-700 hover:border-ink-400"
+                    : "border-ink-200 bg-surface text-ink-700 hover:border-ink-400"
                 }`}
                 style={active ? { backgroundColor: p.color } : undefined}
               >
@@ -97,7 +97,7 @@ export default function FilterPanel({
                 className={`rounded-full border px-2.5 py-1 text-xs transition-colors ${
                   active
                     ? "border-gold bg-gold/15 text-ink-900"
-                    : "border-ink-200 bg-white text-ink-500 hover:border-ink-400"
+                    : "border-ink-200 bg-surface text-ink-500 hover:border-ink-400"
                 }`}
               >
                 <span className="font-semibold">{t.code}</span>{" "}

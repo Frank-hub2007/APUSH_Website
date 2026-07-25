@@ -5,7 +5,7 @@ export default function HomePage() {
   return (
     <div className="space-y-6">
       {/* Hero — purpose in one glance (acceptance criterion #1) */}
-      <section className="overflow-hidden rounded-xl border border-ink-200 bg-gradient-to-br from-navy to-ink-800 text-parchment shadow-sm">
+      <section className="overflow-hidden rounded-xl border border-navy/40 bg-navy text-parchment shadow-sm">
         <div className="grid items-center gap-6 p-6 md:grid-cols-5 md:p-8">
           <div className="md:col-span-3">
             <p className="mb-2 inline-block rounded-full bg-gold/20 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-gold">

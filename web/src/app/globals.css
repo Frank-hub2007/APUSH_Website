@@ -2,26 +2,119 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Leaflet base styles (imported here so static export bundles them) */
+/* Leaflet base styles (imported here so the bundle includes them) */
 @import "leaflet/dist/leaflet.css";
 
-:root {
-  --bg: #f7f3ea;
-  --ink: #1b2230;
+/* ===========================================================================
+   Theme tokens. Each [data-theme] block overrides the semantic color vars.
+   Tailwind tokens (ink-*, parchment, navy, gold, garnet) reference these, so
+   flipping data-theme on <html> re-themes the entire site.
+
+   The ink scale is ROLE-based, not lightness-based: low numbers are surfaces,
+   high numbers are text. In dark themes the scale inverts so bg-ink-50 becomes
+   a dark surface and text-ink-900 becomes light text — preserving every
+   existing class's contrast role.
+   ======================================================================== */
+:root,
+[data-theme="parchment"] {
+  --bg: #f7f3ea;              /* app background */
+  --surface: #ffffff;         /* cards, inputs */
+  --parchment: #f7f3ea;       /* light foreground on navy */
+  --navy: #10233a;            /* primary dark (navbar, buttons) */
+  --gold: #b7892f;            /* accent */
+  --garnet: #7b1e2b;          /* danger / emphasis */
+  --ink-50:  #f6f7f9;
+  --ink-100: #eceef2;
+  --ink-200: #d5dae3;
+  --ink-300: #b0b9c9;
+  --ink-400: #8593aa;
+  --ink-500: #677591;
+  --ink-600: #525e77;
+  --ink-700: #434c61;
+  --ink-800: #3a4251;
+  --ink-900: #1b2230;
+  --ink-950: #11151f;
+  --topo-dot: rgba(27, 34, 48, 0.05);
+  color-scheme: light;
+}
+
+[data-theme="midnight"] {
+  --bg: #0e1420;              /* dark app background */
+  --surface: #1b2230;         /* dark card surface */
+  --parchment: #f1ece0;       /* light foreground on navy */
+  --navy: #1e2d47;            /* primary surface (navbar) */
+  --gold: #d4a04a;            /* brighter accent for dark */
+  --garnet: #d05866;          /* brighter danger for dark */
+  --ink-50:  #11151f;         /* darkest surface */
+  --ink-100: #1b2230;
+  --ink-200: #2a3346;
+  --ink-300: #3a465e;
+  --ink-400: #525e77;
+  --ink-500: #6b7891;
+  --ink-600: #8593aa;
+  --ink-700: #a0adc0;
+  --ink-800: #c2cad6;
+  --ink-900: #e6e9ef;         /* lightest text */
+  --ink-950: #f5f6f8;
+  --topo-dot: rgba(255, 255, 255, 0.05);
+  color-scheme: dark;
+}
+
+[data-theme="academic"] {
+  --bg: #eef2f8;              /* cool light background */
+  --surface: #ffffff;
+  --parchment: #eef3fb;       /* light foreground on navy */
+  --navy: #1e3a5f;            /* deep academic blue */
+  --gold: #b8860b;            /* dark goldenrod accent */
+  --garnet: #6e2b3a;          /* maroon */
+  --ink-50:  #f4f7fb;
+  --ink-100: #e6ecf4;
+  --ink-200: #cbd6e4;
+  --ink-300: #a8b8cf;
+  --ink-400: #7e91b1;
+  --ink-500: #5f7393;
+  --ink-600: #4c5e7a;
+  --ink-700: #3e4d64;
+  --ink-800: #34414f;
+  --ink-900: #18232e;
+  --ink-950: #0f171f;
+  --topo-dot: rgba(30, 58, 95, 0.05);
+  color-scheme: light;
+}
+
+[data-theme="sepia"] {
+  --bg: #efe6d3;              /* warm paper */
+  --surface: #fbf6ea;
+  --parchment: #f4ecda;       /* light foreground on navy */
+  --navy: #4a3520;            /* dark brown primary */
+  --gold: #a9762b;            /* amber */
+  --garnet: #7a2f2f;          /* burgundy */
+  --ink-50:  #f6efdf;
+  --ink-100: #ece1c8;
+  --ink-200: #d8c8a4;
+  --ink-300: #c0a87d;
+  --ink-400: #a08756;
+  --ink-500: #806a3f;
+  --ink-600: #65532f;
+  --ink-700: #4e4024;
+  --ink-800: #3a2f1b;
+  --ink-900: #241d11;
+  --ink-950: #16110a;
+  --topo-dot: rgba(74, 53, 32, 0.06);
+  color-scheme: light;
 }
 
 html,
 body {
   background-color: var(--bg);
-  color: var(--ink);
+  color: var(--ink-900);
   -webkit-font-smoothing: antialiased;
 }
 
-/* Subtle topographic parchment texture for the app shell */
+/* Subtle topographic texture for the app shell */
 .bg-topo {
-  background-color: #f7f3ea;
-  background-image:
-    radial-gradient(circle at 1px 1px, rgba(27, 34, 48, 0.05) 1px, transparent 0);
+  background-color: var(--bg);
+  background-image: radial-gradient(circle at 1px 1px, var(--topo-dot) 1px, transparent 0);
   background-size: 22px 22px;
 }
 
@@ -67,13 +160,13 @@ body {
   transform: rotateY(180deg);
 }
 
-/* Range slider (timeline) */
+/* Range slider (timeline) — themed via vars */
 input[type="range"].timeline {
   -webkit-appearance: none;
   appearance: none;
   height: 6px;
   border-radius: 9999px;
-  background: linear-gradient(to right, #10233a, #677591);
+  background: linear-gradient(to right, var(--navy), var(--ink-400));
   outline: none;
 }
 input[type="range"].timeline::-webkit-slider-thumb {
@@ -82,7 +175,7 @@ input[type="range"].timeline::-webkit-slider-thumb {
   width: 20px;
   height: 20px;
   border-radius: 9999px;
-  background: #b7892f;
+  background: var(--gold);
   border: 2px solid #fff;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
   cursor: pointer;
@@ -91,7 +184,7 @@ input[type="range"].timeline::-moz-range-thumb {
   width: 20px;
   height: 20px;
   border-radius: 9999px;
-  background: #b7892f;
+  background: var(--gold);
   border: 2px solid #fff;
   cursor: pointer;
 }

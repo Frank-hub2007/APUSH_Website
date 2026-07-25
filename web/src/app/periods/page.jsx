@@ -3,9 +3,23 @@
 import { useState } from "react";
 import periodsData from "@/data/periods.json";
 import FigureCard from "@/components/FigureCard";
+import WikiImage from "@/components/WikiImage";
 
 const { periods, themes } = periodsData;
 const THEME_BY_CODE = Object.fromEntries(themes.map((t) => [t.code, t]));
+
+// A representative Wikipedia article whose lead image illustrates each period.
+const PERIOD_WIKI = {
+  1: "Columbian Exchange",
+  2: "Thirteen Colonies",
+  3: "American Revolution",
+  4: "Manifest destiny",
+  5: "American Civil War",
+  6: "Gilded Age",
+  7: "Great Depression in the United States",
+  8: "Civil rights movement",
+  9: "History of the United States (1991–2008)",
+};
 
 const FIGURES = {
   1: [
@@ -61,7 +75,7 @@ export default function PeriodsPage() {
 
   return (
     <div className="space-y-5">
-      <header className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+      <header className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
         <h1 className="font-serif text-2xl font-bold text-ink-900">Periods</h1>
         <p className="text-sm text-ink-500">
           College-Board-aligned overviews, key terms, and themes for each of the
@@ -70,7 +84,7 @@ export default function PeriodsPage() {
       </header>
 
       {/* Period tab strip */}
-      <div className="no-scrollbar flex gap-2 overflow-x-auto rounded-lg border border-ink-200 bg-white p-2">
+      <div className="no-scrollbar flex gap-2 overflow-x-auto rounded-lg border border-ink-200 bg-surface p-2">
         {periods.map((x) => {
           const on = x.num === active;
           return (
@@ -97,9 +111,16 @@ export default function PeriodsPage() {
       <div key={p.num} className="animate-fade-in grid gap-5 lg:grid-cols-3">
         <div className="space-y-5 lg:col-span-2">
           <section
-            className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm"
+            className="overflow-hidden rounded-xl border border-ink-200 bg-surface shadow-sm"
             style={{ borderTopColor: p.color, borderTopWidth: 4 }}
           >
+            <WikiImage
+              key={p.num}
+              title={PERIOD_WIKI[p.num]}
+              label={`${p.name} (${p.years})`}
+              height="h-36"
+            />
+            <div className="p-5">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <h2 className="font-serif text-2xl font-bold text-ink-900">
                 Period {p.num}: {p.name}
@@ -117,9 +138,10 @@ export default function PeriodsPage() {
                 <p key={i}>{para}</p>
               ))}
             </div>
+            </div>
           </section>
 
-          <section className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+          <section className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
             <h3 className="mb-2 font-serif text-lg font-bold text-ink-900">Key terms</h3>
             <div className="flex flex-wrap gap-2">
               {p.keyTerms.map((t) => (
@@ -133,7 +155,7 @@ export default function PeriodsPage() {
             </div>
           </section>
 
-          <section className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+          <section className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
             <h3 className="mb-1 font-serif text-lg font-bold text-ink-900">
               College Board themes for this period
             </h3>
@@ -150,7 +172,7 @@ export default function PeriodsPage() {
                     className={`rounded-lg border p-3 ${
                       focus
                         ? "border-gold bg-gold/10"
-                        : "border-ink-200 bg-white opacity-70"
+                        : "border-ink-200 bg-surface opacity-70"
                     }`}
                   >
                     <div className="flex items-center gap-2">

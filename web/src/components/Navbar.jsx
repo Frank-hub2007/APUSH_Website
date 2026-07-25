@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useAuth } from "@/lib/auth";
+import { useTheme } from "@/lib/theme";
 
 const links = [
   { href: "/", label: "Atlas" },
@@ -17,6 +18,7 @@ const links = [
 export default function Navbar() {
   const pathname = usePathname();
   const { user, role, isAdmin, signOut } = useAuth();
+  const { theme, setTheme, themes } = useTheme();
 
   return (
     <header className="sticky top-0 z-[1100] border-b border-ink-200 bg-navy/95 text-parchment backdrop-blur">
@@ -51,6 +53,22 @@ export default function Navbar() {
         </nav>
 
         <div className="ml-2 flex shrink-0 items-center gap-2">
+          <label className="relative hidden items-center sm:flex">
+            <span className="sr-only">Theme</span>
+            <select
+              value={theme}
+              onChange={(e) => setTheme(e.target.value)}
+              title="Change theme"
+              className="appearance-none rounded-md border border-parchment/30 bg-navy/40 py-1 pl-2 pr-6 text-xs text-parchment hover:bg-parchment/10 focus:outline-none"
+            >
+              {themes.map((t) => (
+                <option key={t.key} value={t.key} className="text-ink-900">
+                  {t.label}
+                </option>
+              ))}
+            </select>
+            <span className="pointer-events-none absolute right-1.5 text-[10px] text-parchment/70">▾</span>
+          </label>
           {user ? (
             <>
               <span className="hidden text-xs text-parchment/70 sm:block">

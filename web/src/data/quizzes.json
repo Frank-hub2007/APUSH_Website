@@ -1,7 +1,7 @@
 [
   {
     "period": 1,
-    "stem": "The introduction of new crops and livestock to the Americas and Europe after 1492 is best known as the",
+    "stem": "The introduction of new crops, animals, and diseases between the Americas and Europe after 1492 is known as the",
     "options": [
       "Great Migration",
       "Columbian Exchange",
@@ -9,228 +9,5143 @@
       "Encomienda system"
     ],
     "answer": 1,
-    "explanation": "The Columbian Exchange was the transatlantic transfer of crops, animals, people, and diseases after contact.",
-    "reviewStatus": "seed"
+    "explanation": "The Columbian Exchange was the two-way transfer of crops, livestock, people, and pathogens after contact.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Great Migration moved Puritans to New England, not crops and animals across the Atlantic.",
+      "The Columbian Exchange was the two-way transfer of crops, livestock, people, and pathogens after contact.",
+      "The Middle Passage was the forced transport of enslaved Africans, not crop/disease exchange.",
+      "The encomienda was a labor grant, not the name for the biological exchange."
+    ]
   },
   {
     "period": 1,
-    "stem": "Which Native political structure is widely cited as an example of representative, intertribal governance?",
+    "stem": "Which Native society built a large, stratified, mound-building center at Cahokia?",
     "options": [
-      "Cahokia chiefdom",
-      "Haudenosaunee (Iroquois) Confederacy",
-      "Pueblo mission system",
-      "Powhatan Paramount chiefdom"
+      "Haudenosaunee (Iroquois)",
+      "Mississippian",
+      "Pueblo",
+      "Powhatan"
     ],
     "answer": 1,
-    "explanation": "The Haudenosaunee Confederacy's Great Law of Peace is a model of stable representative federation.",
-    "reviewStatus": "seed"
+    "explanation": "The Mississippians built Cahokia, the largest pre-Columbian settlement north of Mexico.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Haudenosaunee farmed and governed in what is now New York, not at Cahokia.",
+      "The Mississippians built Cahokia, the largest pre-Columbian settlement north of Mexico.",
+      "Pueblo peoples farmed the Southwest in adobe towns, not the Mississippi floodplain.",
+      "The Powhatan were a Chesapeake chiefdom, not mound-builders."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "The Haudenosaunee (Iroquois) Confederacy is historically notable as a model of",
+    "options": [
+      "Spanish colonial government",
+      "representative, intertribal federation",
+      "European feudalism",
+      " plantation slavery"
+    ],
+    "answer": 1,
+    "explanation": "The Great Law of Peace united five (later six) nations in a durable representative federation.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Spain governed its colonies through viceroys, not the Iroquois league.",
+      "The Great Law of Peace united five (later six) nations in a durable representative federation.",
+      "Feudalism was a European land/labor hierarchy unrelated to Iroquois governance.",
+      "The Confederacy was a political structure, not an economic system of slavery."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "Which European power led the conquest of Mexico in the early 1500s?",
+    "options": [
+      "England",
+      "France",
+      "Spain",
+      "The Netherlands"
+    ],
+    "answer": 2,
+    "explanation": "Spain, under Cortes, conquered the Aztec Empire by 1521.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "England's sustained colonization came later, in the 1600s.",
+      "France focused on fur trading in Canada and the Mississippi Valley.",
+      "Spain, under Cortes, conquered the Aztec Empire by 1521.",
+      "The Dutch built trade outposts but did not conquer central Mexico."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "The oldest continuously occupied European settlement in what is now the United States is",
+    "options": [
+      "Jamestown",
+      "Plymouth",
+      "St. Augustine",
+      "Santa Fe"
+    ],
+    "answer": 2,
+    "explanation": "Spain founded St. Augustine in 1565, the oldest enduring European settlement in the present-day U.S.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Jamestown (1607) was the first enduring ENGLISH settlement, but later than St. Augustine.",
+      "Plymouth was founded by Pilgrims in 1620.",
+      "Spain founded St. Augustine in 1565, the oldest enduring European settlement in the present-day U.S.",
+      "Santa Fe was established by Spain in 1610, after St. Augustine."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "The encomienda system allowed Spanish colonists to",
+    "options": [
+      "trade freely with other European powers",
+      "extract labor and tribute from Native peoples",
+      "establish self-governing town councils",
+      "import enslaved Africans duty-free"
+    ],
+    "answer": 1,
+    "explanation": "Encomienda granted colonists Native labor and tribute in exchange for Christianization.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Spain tightly restricted colonial trade, forbidding free trade with rivals.",
+      "Encomienda granted colonists Native labor and tribute in exchange for Christianization.",
+      "Town councils (cabildos) were a separate administrative institution.",
+      "Slave importation was governed by the asiento, not the encomienda."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "Which best explains the dramatic decline of Native populations after European contact?",
+    "options": [
+      "Superior European military tactics alone",
+      "Virgin-soil epidemic diseases like smallpox",
+      "Voluntary migration westward",
+      "Crop failures from drought"
+    ],
+    "answer": 1,
+    "explanation": "Native peoples lacked immunity to Old World diseases, causing catastrophic mortality.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Warfare contributed, but disease was the overwhelming cause of population collapse.",
+      "Native peoples lacked immunity to Old World diseases, causing catastrophic mortality.",
+      "There was no wholesale voluntary migration; displacement came later and by force.",
+      "Drought occurred but was not the primary driver of the demographic catastrophe."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "The 1494 Treaty of Tordesillas, brokered by the pope, divided the non-Christian world between",
+    "options": [
+      "England and France",
+      "Spain and Portugal",
+      "the Netherlands and Spain",
+      "France and Spain"
+    ],
+    "answer": 1,
+    "explanation": "Tordesillas drew a line granting Spain most of the Americas and Portugal Brazil and Asia.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "England and France were largely excluded from the papal division.",
+      "Tordesillas drew a line granting Spain most of the Americas and Portugal Brazil and Asia.",
+      "The Dutch rebelled against Spain later and were not party to the 1494 treaty.",
+      "France challenged the treaty and pursued its own exploration."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "The mestizo population of Spain's American colonies resulted from",
+    "options": [
+      "the slave trade",
+      "intermarriage between Spanish settlers and Native peoples",
+      "European immigration",
+      "the encomienda system"
+    ],
+    "answer": 1,
+    "explanation": "Mestizos were of mixed Spanish and Native ancestry.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The slave trade produced Afro-descended populations, not mestizos.",
+      "Mestizos were of mixed Spanish and Native ancestry.",
+      "European immigration alone would not create a mixed population.",
+      "The encomienda was a labor system, not a category of ancestry."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "French colonization in North America was characterized primarily by",
+    "options": [
+      "large plantation agriculture",
+      "fur trading and alliances with Native peoples",
+      "missionary conversions only",
+      "dense family settlements"
+    ],
+    "answer": 1,
+    "explanation": "New France centered on the fur trade and close alliances with Native trading partners.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Plantation agriculture was the Chesapeake and Caribbean model, not New France.",
+      "New France centered on the fur trade and close alliances with Native trading partners.",
+      "Missionary work occurred but economic life was fur-driven.",
+      "French settlements were sparse and male-dominated, not dense family colonies."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "Bartolome de Las Casas is best remembered for",
+    "options": [
+      "conquering the Inca",
+      "defending the rights of Native peoples against Spanish abuse",
+      "founding St. Augustine",
+      "establishing the encomienda system"
+    ],
+    "answer": 1,
+    "explanation": "Las Casas, a Dominican friar, championed Native rights and condemned conquest's brutality.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Pizarro conquered the Inca, not Las Casas.",
+      "Las Casas, a Dominican friar, championed Native rights and condemned conquest's brutality.",
+      "Menendez founded St. Augustine.",
+      "Las Casas opposed the encomienda, he did not create it."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "The 'Lost Colony' of Roanoke (1587) demonstrates that early English colonization",
+    "options": [
+      "was well-funded and reliably supplied",
+      "depended on reliable supply and local alliances",
+      "relied on Spanish military aid",
+      "succeeded through tobacco"
+    ],
+    "answer": 1,
+    "explanation": "English colonization depended on reliable resupply and Native alliances, both lacking at Roanoke.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Roanoke was poorly supplied, which contributed to its failure.",
+      "English colonization depended on reliable resupply and Native alliances, both lacking at Roanoke.",
+      "Spain was England's rival, not its supporter.",
+      "Tobacco success came later at Jamestown, not Roanoke."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "The Columbian Exchange most directly increased the growth of which in Europe?",
+    "options": [
+      "Population, via new calorie-rich crops like maize and potatoes",
+      "Religious uniformity",
+      "Feudal obligations",
+      "Native political power"
+    ],
+    "answer": 0,
+    "explanation": "New World crops boosted European caloric intake and population.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "New World crops boosted European caloric intake and population.",
+      "The exchange did not increase religious uniformity.",
+      "Feudalism was declining, not strengthened, in this era.",
+      "Native political power declined, not rose, after contact."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "Which best describes most Native North American societies before 1492?",
+    "options": [
+      "Uniform and unchanging",
+      "Diverse in language, economy, and political organization",
+      "Largely urban and industrialized",
+      "Without any agriculture"
+    ],
+    "answer": 1,
+    "explanation": "Native North America held diverse, complex societies with distinct economies and governments.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Native societies varied widely; they were not uniform.",
+      "Native North America held diverse, complex societies with distinct economies and governments.",
+      "Most were not urban-industrial, though some (Cahokia) were large.",
+      "Many practiced agriculture, including maize, beans, and squash."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "Spain's primary economic interest in its American colonies was",
+    "options": [
+      "fur",
+      "silver and other precious metals",
+      "tobacco",
+      "fish"
+    ],
+    "answer": 1,
+    "explanation": "Spain extracted vast silver wealth (e.g., from Mexico and Peru).",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Fur was the French colonial staple.",
+      "Spain extracted vast silver wealth (e.g., from Mexico and Peru).",
+      "Tobacco was the Chesapeake cash crop.",
+      "Fish were a New England resource."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "The mission system in the Spanish borderlands was designed to",
+    "options": [
+      "extract silver",
+      "convert and settle Native peoples under Spanish control",
+      "trade with French colonists",
+      "defend against English settlers"
+    ],
+    "answer": 1,
+    "explanation": "Missions aimed to Christianize and congregate Native peoples under Spanish authority.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Silver extraction occurred in core mining regions, not via missions.",
+      "Missions aimed to Christianize and congregate Native peoples under Spanish authority.",
+      "Missions were not trade posts with the French.",
+      "Their purpose was religious and social control, not defense against the English."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "Which was an economic effect of the horse on Native peoples of the Great Plains?",
+    "options": [
+      "It ended all intertribal conflict",
+      "It transformed hunting, warfare, and migration",
+      "It caused immediate European conquest",
+      "It had little impact"
+    ],
+    "answer": 1,
+    "explanation": "Horses (reintroduced by Europeans) revolutionized Plains bison hunting, warfare, and mobility.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Horses intensified some conflict; they did not end it.",
+      "Horses (reintroduced by Europeans) revolutionized Plains bison hunting, warfare, and mobility.",
+      "Conquest came from disease and settlement, not horses.",
+      "The horse profoundly reshaped Plains life."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "John Cabot's 1497 voyage to Newfoundland is significant because it gave which nation an early claim to North America?",
+    "options": [
+      "Spain",
+      "Portugal",
+      "England",
+      "France"
+    ],
+    "answer": 2,
+    "explanation": "Cabot sailed for England, giving it an early North American claim.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Spain's claims were to the south and west.",
+      "Portugal's claims focused on Brazil and Asia.",
+      "Cabot sailed for England, giving it an early North American claim.",
+      "France's claims came through later exploration."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "The asiento was",
+    "options": [
+      "a Spanish labor grant",
+      "a license to import enslaved Africans into Spanish colonies",
+      "a mission settlement",
+      "a fur-trade agreement"
+    ],
+    "answer": 1,
+    "explanation": "The asiento licensed the importation of enslaved Africans into Spain's colonies.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The labor grant was the encomienda.",
+      "The asiento licensed the importation of enslaved Africans into Spain's colonies.",
+      "A mission was a religious settlement.",
+      "Fur-trade agreements were French, not the asiento."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "Which best describes the Pueblo peoples' relationship to the Spanish in New Mexico before 1680?",
+    "options": [
+      "They fully assimilated",
+      "They resisted Spanish mission and labor demands",
+      "They allied with the English",
+      "They migrated to Mexico"
+    ],
+    "answer": 1,
+    "explanation": "Pueblo resistance to missionization and exploitation culminated in the 1680 Pueblo Revolt.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Pueblo did not fully assimilate; tensions persisted.",
+      "Pueblo resistance to missionization and exploitation culminated in the 1680 Pueblo Revolt.",
+      "The English were not a factor in 17th-century New Mexico.",
+      "The Pueblo remained in their homeland."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "Three-Sister farming refers to the cultivation of",
+    "options": [
+      "wheat, rye, and barley",
+      "maize, beans, and squash",
+      "tobacco, cotton, and indigo",
+      "rice, sugar, and coffee"
+    ],
+    "answer": 1,
+    "explanation": "Three-Sister farming combined maize, beans, and squash, mutually beneficial.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Wheat, rye, and barley were Old World crops.",
+      "Three-Sister farming combined maize, beans, and squash, mutually beneficial.",
+      "Tobacco, cotton, and indigo were cash crops, not the Three Sisters.",
+      "Rice, sugar, and coffee were plantation crops."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "The 'Black Legend' refers to the idea that",
+    "options": [
+      "Native peoples resisted all Europeans equally",
+      "Spanish colonization was uniquely cruel",
+      "English colonization was peaceful",
+      "disease had no role in conquest"
+    ],
+    "answer": 1,
+    "explanation": "The Black Legend held Spanish conquest to be exceptionally brutal, used by rival powers.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Resistance varied; the legend is specifically anti-Spanish.",
+      "The Black Legend held Spanish conquest to be exceptionally brutal, used by rival powers.",
+      "English colonization was also violent; the legend singled out Spain.",
+      "Disease was central to conquest; the legend did not deny it."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "Which factor most helped Spanish conquistadors defeat large Native empires?",
+    "options": [
+      "Superior numbers of European soldiers",
+      "Native allies and epidemic disease",
+      "Control of the sea routes alone",
+      "Christian conversion"
+    ],
+    "answer": 1,
+    "explanation": "Native allies and especially disease were decisive in defeating the Aztec and Inca.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Conquistadors were vastly outnumbered.",
+      "Native allies and especially disease were decisive in defeating the Aztec and Inca.",
+      "Naval control mattered but was not the decisive factor on land.",
+      "Conversion followed conquest; it did not cause military victory."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "Pre-Columbian Native peoples of the Great Basin and parts of California generally lived as",
+    "options": [
+      "large urban empires",
+      "mobile hunter-gatherers",
+      "plantation slave societies",
+      "maritime traders"
+    ],
+    "answer": 1,
+    "explanation": "Many in the Great Basin and California survived as mobile hunter-gatherers.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Large urban centers like Cahokia were exceptional, not typical of arid regions.",
+      "Many in the Great Basin and California survived as mobile hunter-gatherers.",
+      "Plantation slavery was a European colonial institution.",
+      "Maritime trade characterized some Northwest Coast peoples, not the Great Basin."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "The Northwest Passage was sought as a route to",
+    "options": [
+      "the Pacific and Asia",
+      "the Caribbean",
+      "South America",
+      "Africa"
+    ],
+    "answer": 0,
+    "explanation": "The Northwest Passage aimed to reach the Pacific and Asia via North America.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Northwest Passage aimed to reach the Pacific and Asia via North America.",
+      "The Caribbean was already accessible.",
+      "South America was already colonized by Spain and Portugal.",
+      "Africa was reached via the Atlantic, not a North American passage."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "Which best describes the political structure of the Aztec Empire at European contact?",
+    "options": [
+      "A loose trade league",
+      "A centralized tribute empire centered at Tenochtitlan",
+      "A democratic republic",
+      "A nomadic confederacy"
+    ],
+    "answer": 1,
+    "explanation": "The Aztecs ruled a centralized tribute empire from Tenochtitlan.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Aztec Empire was a tribute empire, not merely a trade league.",
+      "The Aztecs ruled a centralized tribute empire from Tenochtitlan.",
+      "It was not a democratic republic.",
+      "The Aztecs were urban and sedentary, not nomadic."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "The cabildo in Spanish America was",
+    "options": [
+      "a military fort",
+      "a colonial town council",
+      "a silver mine",
+      "a mission church"
+    ],
+    "answer": 1,
+    "explanation": "The cabildo was the Spanish colonial town council administering local government.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "A military fort was a presidio.",
+      "The cabildo was the Spanish colonial town council administering local government.",
+      "Silver mines were economic sites, not councils.",
+      "A mission church was religious, not governmental."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "The viceroy in Spain's empire was",
+    "options": [
+      "a Native leader",
+      "the crown's governing representative in a colony",
+      "a church official",
+      "a military deserter"
+    ],
+    "answer": 1,
+    "explanation": "The viceroy governed a major colonial division (e.g., New Spain) for the crown.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Native leaders were not viceroys.",
+      "The viceroy governed a major colonial division (e.g., New Spain) for the crown.",
+      "Church officials were separate from the viceregal civil authority.",
+      "A deserter is unrelated to colonial office."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "Which best explains why Europe, not the Americas, initiated the voyages of exploration?",
+    "options": [
+      "European population decline",
+      "Rival nation-states, wealth-seeking, and new maritime technology",
+      "Native lack of ships",
+      "Religious conversion of Europe"
+    ],
+    "answer": 1,
+    "explanation": "Competitive states, desire for wealth, and improved ships/navigation drove exploration.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Europe's population was growing, not declining.",
+      "Competitive states, desire for wealth, and improved ships/navigation drove exploration.",
+      "Native peoples had watercraft; the imbalance was not about ships alone.",
+      "Conversion was a motive but not the structural driver."
+    ]
+  },
+  {
+    "period": 1,
+    "stem": "Which was a long-term result of the Columbian Exchange for Native peoples?",
+    "options": [
+      "Population growth",
+      "Catastrophic population decline and social disruption",
+      "Political unification",
+      "Economic isolation"
+    ],
+    "answer": 1,
+    "explanation": "Disease and disruption caused catastrophic decline.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Native populations collapsed, they did not grow.",
+      "Disease and disruption caused catastrophic decline.",
+      "Disunity generally increased rather than a single political unification.",
+      "Native economies were drawn into global exchange, not isolated."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "Jamestown survived its early years largely because of the cultivation of",
+    "options": [
+      "tobacco",
+      "rice",
+      "wheat",
+      "cotton"
+    ],
+    "answer": 0,
+    "explanation": "Tobacco became the profitable cash crop that saved the Virginia colony.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Tobacco became the profitable cash crop that saved the Virginia colony.",
+      "Rice was a Carolina lowcountry staple, not Jamestown's salvation.",
+      "Wheat was not a profitable export staple in early Virginia.",
+      "Cotton's boom came much later, after the cotton gin (1793)."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The headright system in Virginia",
+    "options": [
+      "granted land to those who paid for passage to the colony",
+      "guaranteed religious freedom",
+      "abolished slavery",
+      "created elected assemblies"
+    ],
+    "answer": 0,
+    "explanation": "The headright system awarded land (e.g., 50 acres) to anyone who paid a settler's passage.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The headright system awarded land (e.g., 50 acres) to anyone who paid a settler's passage.",
+      "Religious freedom was not the headright system's purpose.",
+      "Slavery was expanding, not abolished, in this era.",
+      "The House of Burgesses was the elected assembly, separate from headrights."
+    ]
   },
   {
     "period": 2,
     "stem": "Bacon's Rebellion (1676) is most significant because it",
     "options": [
-      "established religious toleration in Maryland",
-      "led directly to the American Revolution",
+      "established religious toleration",
       "exposed class tensions and helped harden racial slavery",
-      "secured the rights of indentured servants"
+      "won independence for Virginia",
+      "ended the tobacco trade"
     ],
-    "answer": 2,
-    "explanation": "The cross-racial uprising frightened elites and contributed to the legal hardening of racial slavery.",
-    "reviewStatus": "seed"
+    "answer": 1,
+    "explanation": "The cross-class, cross-racial uprising frightened elites and accelerated racial slavery's codification.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Maryland's toleration was separate from Bacon's Rebellion.",
+      "The cross-class, cross-racial uprising frightened elites and accelerated racial slavery's codification.",
+      "Virginia did not gain independence in 1676.",
+      "The rebellion did not end the tobacco trade."
+    ]
   },
   {
     "period": 2,
-    "stem": "The First Great Awakening is best described as a movement that",
+    "stem": "The first elected legislative assembly in the American colonies was the",
     "options": [
-      "challenged established churches by stressing personal, emotional conversion",
-      "unified Puritans and Quakers politically",
-      "rejected slavery on religious grounds",
-      "introduced the Enlightenment to the colonies"
+      "New England town meeting",
+      "Virginia House of Burgesses",
+      "Massachusetts General Court",
+      "Albany Congress"
+    ],
+    "answer": 1,
+    "explanation": "The House of Burgesses, established in 1619, was the first elected assembly.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Town meetings came later and were local, not the first colonial assembly.",
+      "The House of Burgesses, established in 1619, was the first elected assembly.",
+      "The Massachusetts General Court came after 1619.",
+      "The Albany Congress met in 1754."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "Chesapeake society in the 1600s was characterized by",
+    "options": [
+      "balanced sex ratios and long lifespans",
+      "male-dominated populations, high mortality, and scattered farms",
+      "large urban centers",
+      "religious uniformity"
+    ],
+    "answer": 1,
+    "explanation": "Chesapeake society was male-heavy, disease-plagued, and dispersed around tobacco.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Sex ratios were skewed male and lifespans short in the early Chesapeake.",
+      "Chesapeake society was male-heavy, disease-plagued, and dispersed around tobacco.",
+      "There were few towns; settlement was scattered along rivers.",
+      "Religious diversity, not uniformity, marked the region."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The transition from indentured servitude to African slavery in the Chesapeake was encouraged by",
+    "options": [
+      "declining servant immigration and elite fears after Bacon's Rebellion",
+      "a ban on tobacco",
+      "religious revival",
+      "the Enlightenment"
     ],
     "answer": 0,
-    "explanation": "Revivalists like Whitefield and Edwards emphasized individual conversion and democratized religious experience.",
-    "reviewStatus": "seed"
+    "explanation": "Falling servant supply and post-Bacon's Rebellion fears pushed elites toward enslaved labor.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Falling servant supply and post-Bacon's Rebellion fears pushed elites toward enslaved labor.",
+      "Tobacco remained profitable; it was not banned.",
+      "Revivalism is unrelated to the labor transition.",
+      "The Enlightenment did not drive the shift to slavery."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The Puritans who settled Massachusetts Bay sought to",
+    "options": [
+      "practice religious toleration for all",
+      "establish a model religious community ('city upon a hill')",
+      "find gold",
+      "trade with the Spanish"
+    ],
+    "answer": 1,
+    "explanation": "Puritans aimed to build a godly model community, a 'city upon a hill.'",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Puritans sought conformity, not broad toleration.",
+      "Puritans aimed to build a godly model community, a 'city upon a hill.'",
+      "Their motives were religious, not gold-seeking.",
+      "They did not settle to trade with Spain."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The Mayflower Compact (1620) is significant because it",
+    "options": [
+      "established an early form of self-government by consent",
+      "granted religious freedom to all",
+      "created a national bank",
+      "ended slavery"
+    ],
+    "answer": 0,
+    "explanation": "The Compact established government by consent among the Plymouth settlers.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Compact established government by consent among the Plymouth settlers.",
+      "It did not grant broad religious freedom.",
+      "It was not an economic document.",
+      "Slavery was not addressed by the Compact."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "Anne Hutchinson was banished from Massachusetts Bay for",
+    "options": [
+      "advocating tobacco farming",
+      "challenging clerical authority and claiming direct revelation",
+      "supporting the king",
+      "practicing Catholicism"
+    ],
+    "answer": 1,
+    "explanation": "Hutchinson challenged ministers' authority and claimed personal revelation, threatening order.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Her challenge was theological, not about tobacco.",
+      "Hutchinson challenged ministers' authority and claimed personal revelation, threatening order.",
+      "She was not a Royalist loyalist in that sense.",
+      "Catholicism was not the charge."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "Roger Williams founded Rhode Island as a haven for",
+    "options": [
+      "Catholics",
+      "religious dissenters and separation of church and state",
+      "debtors",
+      "indentured servants"
+    ],
+    "answer": 1,
+    "explanation": "Williams founded Rhode Island protecting religious liberty and church-state separation.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Maryland, not Rhode Island, was associated with Catholics.",
+      "Williams founded Rhode Island protecting religious liberty and church-state separation.",
+      "Georgia, not Rhode Island, began partly as a debtor colony.",
+      "Rhode Island was not specifically for servants."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The Half-Way Covenant (1662) was adopted to",
+    "options": [
+      "ban new immigration",
+      "allow children of the unconverted partial church membership",
+      "end Puritanism",
+      "tax nonmembers"
+    ],
+    "answer": 1,
+    "explanation": "It let second-generation Puritans' children gain partial membership to sustain the church.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It did not ban immigration.",
+      "It let second-generation Puritans' children gain partial membership to sustain the church.",
+      "It sought to preserve, not end, Puritan churches.",
+      "It was not a tax measure."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "William Penn's Pennsylvania was notable for",
+    "options": [
+      "forced military service",
+      "religious toleration and relatively peaceful Native relations",
+      "tobacco monoculture",
+      "slave-based plantations"
+    ],
+    "answer": 1,
+    "explanation": "Penn promoted toleration and initially fair dealings with Native peoples.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Penn opposed forced service; Pennsylvania was pacifist-leaning.",
+      "Penn promoted toleration and initially fair dealings with Native peoples.",
+      "Pennsylvania's economy was diverse, not tobacco monoculture.",
+      "It was not a slave plantation colony."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "Mercantilism held that colonies should",
+    "options": [
+      "trade freely with all nations",
+      "supply raw materials and markets to enrich the mother country",
+      "become self-sufficient industrial powers",
+      "govern themselves fully"
+    ],
+    "answer": 1,
+    "explanation": "Colonies existed to supply materials and markets, enriching the mother country.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Mercantilism restricted trade, forbidding free trade with rivals.",
+      "Colonies existed to supply materials and markets, enriching the mother country.",
+      "Colonies were discouraged from competing manufactures.",
+      "Self-government was limited, not full."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The First Great Awakening of the 1730s-40s",
+    "options": [
+      "strengthened established churches' authority",
+      "emphasized personal, emotional conversion and democratized religion",
+      "rejected religion entirely",
+      "spread Catholicism"
+    ],
+    "answer": 1,
+    "explanation": "Revivalists like Edwards and Whitefield democratized religion through emotional conversion.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It challenged established authority by stressing individual conversion.",
+      "Revivalists like Edwards and Whitefield democratized religion through emotional conversion.",
+      "It was a religious revival, not a rejection of religion.",
+      "It was Protestant, not Catholic."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "Jonathan Edwards and George Whitefield were leading figures of the",
+    "options": [
+      "Enlightenment",
+      "First Great Awakening",
+      "American Revolution",
+      "Transcendentalist movement"
+    ],
+    "answer": 1,
+    "explanation": "Edwards and Whitefield were preachers central to the Great Awakening.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Franklin and others represented the Enlightenment.",
+      "Edwards and Whitefield were preachers central to the Great Awakening.",
+      "They were not Revolution-era political figures.",
+      "Transcendentalism came in the 1800s."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The Enlightenment in the colonies emphasized",
+    "options": [
+      "emotion over reason",
+      "reason, science, and natural rights",
+      "religious revival",
+      "monarchical authority"
+    ],
+    "answer": 1,
+    "explanation": "It stressed reason, scientific inquiry, and natural rights.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Enlightenment privileged reason, not emotion.",
+      "It stressed reason, scientific inquiry, and natural rights.",
+      "Revival was the Great Awakening, not the Enlightenment.",
+      "The Enlightenment often questioned unchecked monarchical authority."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "Benjamin Franklin is most associated with which intellectual movement?",
+    "options": [
+      "The First Great Awakening",
+      "The Enlightenment",
+      "Transcendentalism",
+      "The Harlem Renaissance"
+    ],
+    "answer": 1,
+    "explanation": "Franklin embodied Enlightenment science, reason, and self-improvement.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Franklin was a rationalist, not a revivalist preacher.",
+      "Franklin embodied Enlightenment science, reason, and self-improvement.",
+      "Transcendentalism came later.",
+      "The Harlem Renaissance was 20th-century."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The Salem witch trials (1692) are best understood as reflecting",
+    "options": [
+      "Enlightenment rationalism",
+      "social tensions and religious fervor in a strained community",
+      "royal religious policy",
+      "economic boom"
+    ],
+    "answer": 1,
+    "explanation": "They expressed social, religious, and gender tensions in a stressed Puritan town.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The trials reflected fear and fervor, not rationalism.",
+      "They expressed social, religious, and gender tensions in a stressed Puritan town.",
+      "They were local, not direct royal policy.",
+      "They occurred in a period of anxiety, not boom."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The Stono Rebellion (1739) was",
+    "options": [
+      "a slave uprising in South Carolina",
+      "a Native attack on Boston",
+      "a labor strike in Philadelphia",
+      "a Puritan schism"
+    ],
+    "answer": 0,
+    "explanation": "Stono was an enslaved-people rebellion in South Carolina.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Stono was an enslaved-people rebellion in South Carolina.",
+      "It occurred in South Carolina, not Boston.",
+      "It was not a Philadelphia labor strike.",
+      "It was not a Puritan religious dispute."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The Middle Colonies were characterized by",
+    "options": [
+      "religious and ethnic diversity and grain exports",
+      "tobacco monoculture",
+      "Catholic uniformity",
+      "puritan theocracy"
+    ],
+    "answer": 0,
+    "explanation": "The Middle Colonies were diverse and exported grain.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Middle Colonies were diverse and exported grain.",
+      "Tobacco monoculture belonged to the Chesapeake.",
+      "They were pluralistic, not uniformly Catholic.",
+      "They were not Puritan theocracies."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The Navigation Acts were designed to",
+    "options": [
+      "encourage colonial manufacturing",
+      "control colonial trade for England's benefit",
+      "grant colonies self-government",
+      "abolish the slave trade"
+    ],
+    "answer": 1,
+    "explanation": "They subordinated colonial trade to English mercantilist interests.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They restricted colonial manufacturing.",
+      "They subordinated colonial trade to English mercantilist interests.",
+      "They did not grant self-government.",
+      "They did not abolish the slave trade."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "Which colony was founded partly as a haven for Catholics?",
+    "options": [
+      "Massachusetts",
+      "Maryland",
+      "Georgia",
+      "Connecticut"
+    ],
+    "answer": 1,
+    "explanation": "Maryland was founded with Catholic toleration in mind.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Massachusetts was Puritan.",
+      "Maryland was founded with Catholic toleration in mind.",
+      "Georgia was a debtor/trustee colony.",
+      "Connecticut was Puritan."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "Georgia was originally founded as a",
+    "options": [
+      "Catholic theocracy",
+      "defensive buffer colony and debtor haven",
+      "tobacco plantation",
+      "Dutch trading post"
+    ],
+    "answer": 1,
+    "explanation": "Georgia served as a buffer against Spanish Florida and a fresh start for debtors.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Georgia was not a Catholic theocracy.",
+      "Georgia served as a buffer against Spanish Florida and a fresh start for debtors.",
+      "It was not a tobacco plantation colony.",
+      "It was English, not Dutch."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The 'middle passage' refers to",
+    "options": [
+      "the trek west of pioneers",
+      "the forced sea voyage of enslaved Africans to the Americas",
+      "colonial trade with England",
+      "the route to Massachusetts"
+    ],
+    "answer": 1,
+    "explanation": "The Middle Passage was the brutal transport of enslaved Africans across the Atlantic.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Westward migration was much later.",
+      "The Middle Passage was the brutal transport of enslaved Africans across the Atlantic.",
+      "It was not colonial-English trade.",
+      "It was not the route to Massachusetts."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "Chattel slavery, as it developed in the colonies, meant enslaved people were",
+    "options": [
+      "temporary servants",
+      "treated as permanent, heritable property",
+      "paid laborers",
+      "free after seven years"
+    ],
+    "answer": 1,
+    "explanation": "Chattel slavery defined people as permanent, inheritable property.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Enslaved people were not temporary servants.",
+      "Chattel slavery defined people as permanent, inheritable property.",
+      "They were not paid laborers.",
+      "There was no fixed term of service."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The Pueblo Revolt (1680) resulted in",
+    "options": [
+      "permanent Spanish expulsion from North America",
+      "a temporary Spanish expulsion from New Mexico",
+      "the founding of St. Augustine",
+      "the Navigation Acts"
+    ],
+    "answer": 1,
+    "explanation": "The Pueblos briefly drove the Spanish from New Mexico before reconquest.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Spain returned after about 12 years; it was not permanent expulsion.",
+      "The Pueblos briefly drove the Spanish from New Mexico before reconquest.",
+      "St. Augustine was founded much earlier (1565).",
+      "The Navigation Acts were English economic policy."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The Albany Congress (1754) is notable for",
+    "options": [
+      "declaring independence",
+      "an early plan of union (Benjamin Franklin) and Native diplomacy",
+      "ending slavery",
+      "founding Harvard"
+    ],
+    "answer": 1,
+    "explanation": "It produced Franklin's Albany Plan of Union and sought Iroquois alliance.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Independence was declared in 1776.",
+      "It produced Franklin's Albany Plan of Union and sought Iroquois alliance.",
+      "It did not end slavery.",
+      "Harvard was founded in 1636."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "Which best describes New England family life compared with the Chesapeake?",
+    "options": [
+      "More stable, with longer lifespans and stronger family networks",
+      "More male-dominated and short-lived",
+      "Based on plantation slavery",
+      "Urban and industrial"
+    ],
+    "answer": 0,
+    "explanation": "New England had more stable families and longer lives than the Chesapeake.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "New England had more stable families and longer lives than the Chesapeake.",
+      "That describes the Chesapeake, not New England.",
+      "Plantation slavery was Chesapeake/Carolina, not New England.",
+      "New England was largely rural-farming."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "Indentured servants in the Chesapeake generally",
+    "options": [
+      "worked a term of years in exchange for passage",
+      "owned plantations",
+      "could not be freed",
+      "came from Africa"
+    ],
+    "answer": 0,
+    "explanation": "Servants exchanged several years of labor for passage to America.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Servants exchanged several years of labor for passage to America.",
+      "They did not own plantations; they served owners.",
+      "They were freed after their term.",
+      "Most early servants came from England, not Africa."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The dominant economic activity of the Carolina lowcountry was",
+    "options": [
+      "tobacco",
+      "rice and indigo cultivation",
+      "shipbuilding",
+      "fur trading"
+    ],
+    "answer": 1,
+    "explanation": "Carolina lowcountry plantations grew rice and indigo.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Tobacco was Virginia's crop.",
+      "Carolina lowcountry plantations grew rice and indigo.",
+      "Shipbuilding was a New England industry.",
+      "Fur trading was French and northern frontier."
+    ]
+  },
+  {
+    "period": 2,
+    "stem": "The consumer revolution in the colonies was fueled by",
+    "options": [
+      "British manufacturing and expanded trade",
+      "isolation from Europe",
+      "the Great Awakening",
+      "the Pueblo Revolt"
+    ],
+    "answer": 0,
+    "explanation": "British manufactured goods and trade drove colonial consumption.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "British manufactured goods and trade drove colonial consumption.",
+      "Isolation would have limited consumption.",
+      "The Awakening was religious, not commercial.",
+      "The Pueblo Revolt was in the Southwest."
+    ]
   },
   {
     "period": 3,
-    "stem": "Marbury v. Madison (1803) is significant for establishing the principle of",
+    "stem": "The French and Indian War (Seven Years' War) resulted in",
     "options": [
-      "judicial review",
-      "federal supremacy",
-      "interstate commerce",
-      "popular sovereignty"
+      "French expansion in North America",
+      "British dominance of North America and massive war debt",
+      "independence for the colonies",
+      "Spanish control of Canada"
+    ],
+    "answer": 1,
+    "explanation": "Britain gained Canada and territory east of the Mississippi but incurred huge debt.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "France lost territory; it did not expand.",
+      "Britain gained Canada and territory east of the Mississippi but incurred huge debt.",
+      "Independence came later, in 1776-1783.",
+      "Spain, not Britain, was allied with France; it lost Florida."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "Pontiac's Rebellion (1763) helped prompt Britain to issue the",
+    "options": [
+      "Stamp Act",
+      "Proclamation of 1763",
+      "Declaration of Independence",
+      "Navigation Acts"
+    ],
+    "answer": 1,
+    "explanation": "To avoid frontier conflict, Britain issued the Proclamation limiting western settlement.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Stamp Act was a revenue measure, not a response to Pontiac.",
+      "To avoid frontier conflict, Britain issued the Proclamation limiting western settlement.",
+      "The Declaration came in 1776.",
+      "The Navigation Acts predated the war."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Proclamation of 1763 angered colonists because it",
+    "options": [
+      "raised taxes on tea",
+      "banned colonial settlement west of the Appalachian crest",
+      "ended colonial assemblies",
+      "quartered troops in homes"
+    ],
+    "answer": 1,
+    "explanation": "It forbade settlement west of the Appalachians, frustrating land-hungry colonists.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The tea tax was separate.",
+      "It forbade settlement west of the Appalachians, frustrating land-hungry colonists.",
+      "It did not end assemblies.",
+      "Quartering related to later Quartering Acts."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Stamp Act (1765) was unpopular because it",
+    "options": [
+      "applied only to Massachusetts",
+      "taxed printed materials and violated colonists' ideas of self-taxation",
+      "freed enslaved people",
+      "lowered trade duties"
+    ],
+    "answer": 1,
+    "explanation": "It taxed paper goods, sparking 'no taxation without representation' protests.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It applied across the colonies, not just Massachusetts.",
+      "It taxed paper goods, sparking 'no taxation without representation' protests.",
+      "It did not affect slavery.",
+      "It was a new tax, not a duty reduction."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "Colonists who called themselves 'Sons of Liberty' primarily",
+    "options": [
+      "supported British taxation",
+      "protested British tax measures through direct action",
+      "served in the British army",
+      "lobbied Parliament"
+    ],
+    "answer": 1,
+    "explanation": "The Sons of Liberty organized protests and resistance to British policy.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They opposed British taxation.",
+      "The Sons of Liberty organized protests and resistance to British policy.",
+      "They did not serve the British army.",
+      "They acted outside formal parliamentary lobbying."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Boston Massacre (1770) involved",
+    "options": [
+      "colonists dumping tea",
+      "British soldiers killing several colonists",
+      "the burning of the capital",
+      "a Native uprising"
+    ],
+    "answer": 1,
+    "explanation": "British troops killed five colonists, fueling anti-British sentiment.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Tea dumping was the Boston Tea Party.",
+      "British troops killed five colonists, fueling anti-British sentiment.",
+      "It did not involve burning a capital.",
+      "It was not a Native conflict."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Boston Tea Party (1773) was a protest against",
+    "options": [
+      "the Proclamation of 1763",
+      "British tea policy and the Tea Act",
+      "the Constitution",
+      "the French alliance"
+    ],
+    "answer": 1,
+    "explanation": "Colonists dumped tea to protest the Tea Act and British trade policy.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Proclamation preceded the tea crisis.",
+      "Colonists dumped tea to protest the Tea Act and British trade policy.",
+      "The Constitution came after independence.",
+      "The French alliance came during the war."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Intolerable (Coercive) Acts of 1774 were Britain's response to",
+    "options": [
+      "the French and Indian War",
+      "the Boston Tea Party",
+      "Shays's Rebellion",
+      "the Constitution"
+    ],
+    "answer": 1,
+    "explanation": "They punished Massachusetts for the Boston Tea Party.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The war ended in 1763, long before these acts.",
+      "They punished Massachusetts for the Boston Tea Party.",
+      "Shays's Rebellion occurred in 1786-87.",
+      "The Constitution was ratified in 1787-88."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "Thomas Paine's Common Sense (1776) argued for",
+    "options": [
+      "reconciliation with Britain",
+      "American independence in plain language",
+      "a stronger monarchy",
+      "loyalty to the king"
+    ],
+    "answer": 1,
+    "explanation": "Common Sense made a popular, accessible case for independence.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Paine rejected reconciliation.",
+      "Common Sense made a popular, accessible case for independence.",
+      "It attacked monarchy, not strengthened it.",
+      "It rejected loyalty to the king."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Declaration of Independence is most associated with the ideas of",
+    "options": [
+      "divine right of kings",
+      "natural rights and consent of the governed",
+      "mercantilism",
+      "feudalism"
+    ],
+    "answer": 1,
+    "explanation": "It grounded independence in natural rights and government by consent.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It rejected divine right.",
+      "It grounded independence in natural rights and government by consent.",
+      "Mercantilism was an economic theory, not the Declaration's basis.",
+      "Feudalism was irrelevant to its argument."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "Which best explains why the Patriots won the Revolutionary War?",
+    "options": [
+      "A large professional army",
+      "Foreign alliance (France) and guerrilla resilience",
+      "Naval superiority over Britain",
+      "British popular support"
+    ],
+    "answer": 1,
+    "explanation": "French aid and resilient, flexible fighting helped overcome British power.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Continental Army was often small and underfunded.",
+      "French aid and resilient, flexible fighting helped overcome British power.",
+      "Britain had naval superiority, not the Patriots.",
+      "British public opinion was divided and often war-weary."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "Loyalists (Tories) during the Revolution were colonists who",
+    "options": [
+      "supported independence",
+      "remained loyal to Britain",
+      "joined the French army",
+      "founded new states"
+    ],
+    "answer": 1,
+    "explanation": "Loyalists stayed loyal to the British crown.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They supported independence is the Patriots' position.",
+      "Loyalists stayed loyal to the British crown.",
+      "They did not join the French army.",
+      "They did not found new states."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Articles of Confederation created a national government that",
+    "options": [
+      "had a strong executive and independent tax power",
+      "was weak, with no executive and limited taxing power",
+      "regulated interstate commerce tightly",
+      "controlled a standing army"
+    ],
+    "answer": 1,
+    "explanation": "The Articles created a weak Congress with no executive and weak finances.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Articles intentionally lacked a strong executive and tax power.",
+      "The Articles created a weak Congress with no executive and weak finances.",
+      "The Articles could not effectively regulate commerce.",
+      "There was no standing national army."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Northwest Ordinances (1780s) were significant for",
+    "options": [
+      "banning slavery in the Northwest Territory and providing statehood procedures",
+      "taxing exports",
+      "creating a national bank",
+      "ending the Revolution"
     ],
     "answer": 0,
-    "explanation": "The case established the Supreme Court's power to strike down unconstitutional laws.",
-    "reviewStatus": "seed"
+    "explanation": "They banned slavery north of the Ohio River and set statehood procedures.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They banned slavery north of the Ohio River and set statehood procedures.",
+      "They were not about export taxes.",
+      "The national bank came under the Constitution.",
+      "They came after the war."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "Shays's Rebellion (1786-87) exposed weaknesses in",
+    "options": [
+      "the Constitution",
+      "the Articles of Confederation",
+      "the Bill of Rights",
+      "the Federalist Papers"
+    ],
+    "answer": 1,
+    "explanation": "The rebellion revealed the Articles' inability to maintain order.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Constitution was written afterward.",
+      "The rebellion revealed the Articles' inability to maintain order.",
+      "The Bill of Rights came later.",
+      "The Federalist Papers defended the new Constitution."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Great (Connecticut) Compromise at the Constitutional Convention",
+    "options": [
+      "abolished slavery",
+      "created a bicameral Congress with House and Senate",
+      "made the king president",
+      "ended the slave trade"
+    ],
+    "answer": 1,
+    "explanation": "It combined proportional (House) and equal (Senate) representation.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Slavery was not abolished by the compromise.",
+      "It combined proportional (House) and equal (Senate) representation.",
+      "There was no king; it created an elected president.",
+      "It did not end the slave trade (allowed until 1808)."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Three-Fifths Compromise dealt with",
+    "options": [
+      "taxation of exports",
+      "counting enslaved people for representation and taxation",
+      "the electoral college",
+      "judicial review"
+    ],
+    "answer": 1,
+    "explanation": "It counted three-fifths of the enslaved population for representation and taxes.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was about population counting, not export taxes.",
+      "It counted three-fifths of the enslaved population for representation and taxes.",
+      "The electoral college was a separate compromise.",
+      "Judicial review came via later case law."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Federalist Papers were written to",
+    "options": [
+      "oppose the Constitution",
+      "argue for ratification of the Constitution",
+      "support the Articles",
+      "defend the king"
+    ],
+    "answer": 1,
+    "explanation": "Hamilton, Madison, and Jay wrote them to urge ratification.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Anti-Federalists opposed the Constitution.",
+      "Hamilton, Madison, and Jay wrote them to urge ratification.",
+      "They sought to replace the Articles, not support them.",
+      "They rejected monarchy."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "Anti-Federalists generally opposed the Constitution because it",
+    "options": [
+      "gave too much power to the states",
+      "lacked a bill of rights and centralized power",
+      "ended slavery",
+      "weakened the presidency"
+    ],
+    "answer": 1,
+    "explanation": "Anti-Federalists objected to centralized power without a bill of rights.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They feared federal power, not state power.",
+      "Anti-Federalists objected to centralized power without a bill of rights.",
+      "The Constitution did not end slavery.",
+      "They thought the presidency too strong, not weak."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Bill of Rights was added to the Constitution to",
+    "options": [
+      "strengthen the federal government",
+      "protect individual liberties and satisfy Anti-Federalists",
+      "end slavery",
+      "create political parties"
+    ],
+    "answer": 1,
+    "explanation": "It protected liberties and secured ratification support.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It limited government to protect rights.",
+      "It protected liberties and secured ratification support.",
+      "It did not end slavery.",
+      "It did not create parties."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "Hamilton's financial plan included",
+    "options": [
+      "abolishing the national bank",
+      "funding the national debt and creating a national bank",
+      "freeing enslaved workers",
+      "ending tariffs"
+    ],
+    "answer": 1,
+    "explanation": "His plan funded federal debt, assumed state debts, and created a bank.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Hamilton wanted a national bank.",
+      "His plan funded federal debt, assumed state debts, and created a bank.",
+      "His plan did not address freeing enslaved workers.",
+      "He favored tariffs for revenue."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Whiskey Rebellion (1794) showed that, unlike under the Articles, the new government could",
+    "options": [
+      "not collect taxes",
+      "enforce federal law through force",
+      "end slavery",
+      "print money only"
+    ],
+    "answer": 1,
+    "explanation": "Washington's suppression of the rebellion showed federal enforcement power.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The point was that it COULD enforce law.",
+      "Washington's suppression of the rebellion showed federal enforcement power.",
+      "It did not end slavery.",
+      "It was about tax enforcement, not currency."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The emergence of the first political parties (Federalists and Democratic-Republicans) centered on disagreements over",
+    "options": [
+      "the size and power of the federal government",
+      "whether to have elections",
+      "the capital's name",
+      "ending the Bill of Rights"
+    ],
+    "answer": 0,
+    "explanation": "Party conflict centered on federal power's scope.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Party conflict centered on federal power's scope.",
+      "Elections were accepted by both sides.",
+      "The capital location was a deal, not the core divide.",
+      "Neither party opposed the Bill of Rights."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "Washington's Farewell Address warned against",
+    "options": [
+      "industry and trade",
+      "permanent alliances and political factions",
+      "the Constitution",
+      "religious freedom"
+    ],
+    "answer": 1,
+    "explanation": "It warned of entangling alliances and the dangers of faction.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It did not warn against industry.",
+      "It warned of entangling alliances and the dangers of faction.",
+      "It supported constitutional government.",
+      "It did not oppose religious freedom."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Alien and Sedition Acts (1798) were criticized for",
+    "options": [
+      "expanding immigration",
+      "restricting speech and targeting immigrants",
+      "freeing enslaved people",
+      "lowering taxes"
+    ],
+    "answer": 1,
+    "explanation": "They curtailed free speech and targeted foreign-born residents.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They made citizenship harder, not easier.",
+      "They curtailed free speech and targeted foreign-born residents.",
+      "They did not affect slavery.",
+      "They were unrelated to tax cuts."
+    ]
   },
   {
     "period": 3,
     "stem": "The Virginia and Kentucky Resolutions argued that states could",
     "options": [
-      "tax interstate commerce",
-      "nullify federal laws they deemed unconstitutional",
-      "abolish slavery within their borders",
-      "elect senators directly"
+      "tax exports",
+      "nullify federal laws deemed unconstitutional",
+      "abolish the presidency",
+      "print foreign currency"
     ],
     "answer": 1,
-    "explanation": "Jefferson and Madison advanced nullification in response to the Alien and Sedition Acts.",
-    "reviewStatus": "seed"
+    "explanation": "They advanced state nullification of federal law.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Export taxes were not the issue.",
+      "They advanced state nullification of federal law.",
+      "They did not seek to abolish the presidency.",
+      "Currency was federal, not state."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "Republican motherhood encouraged women to",
+    "options": [
+      "avoid education",
+      "raise virtuous citizens educated in civic ideals",
+      "run for office",
+      "join the army"
+    ],
+    "answer": 1,
+    "explanation": "It cast mothers as educators of virtuous republican citizens.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It encouraged female education for civic purposes.",
+      "It cast mothers as educators of virtuous republican citizens.",
+      "Women were not running for office then.",
+      "It did not call for military service."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Treaty of Paris (1783)",
+    "options": [
+      "ended the French and Indian War",
+      "recognized American independence from Britain",
+      "created NATO",
+      "annexed Texas"
+    ],
+    "answer": 1,
+    "explanation": "The 1783 treaty recognized U.S. independence.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The 1763 treaty ended the French and Indian War.",
+      "The 1783 treaty recognized U.S. independence.",
+      "NATO was founded in 1949.",
+      "Texas annexation came in 1845."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "The Constitution's system of checks and balances was designed to",
+    "options": [
+      "concentrate all power in the president",
+      "prevent any one branch from dominating",
+      "end elections",
+      "abolish courts"
+    ],
+    "answer": 1,
+    "explanation": "Checks and balances prevent any branch from dominating.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Power was deliberately separated, not concentrated.",
+      "Checks and balances prevent any branch from dominating.",
+      "Elections were preserved.",
+      "Courts were established, not abolished."
+    ]
+  },
+  {
+    "period": 3,
+    "stem": "Federalism refers to",
+    "options": [
+      "one all-powerful national government",
+      "divided power between national and state governments",
+      "rule by the military",
+      "direct democracy only"
+    ],
+    "answer": 1,
+    "explanation": "Federalism divides sovereignty between national and state governments.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Federalism divides power, it does not centralize everything.",
+      "Federalism divides sovereignty between national and state governments.",
+      "Military rule is unrelated.",
+      "It is not pure direct democracy."
+    ]
   },
   {
     "period": 4,
-    "stem": "The Louisiana Purchase (1803) most directly raised which constitutional question?",
+    "stem": "Marbury v. Madison (1803) established the principle of",
     "options": [
-      "Whether the Supreme Court could review federal laws",
-      "Whether the president could acquire new territory",
-      "Whether Congress could charter a national bank",
-      "Whether states could nullify federal laws"
+      "judicial review",
+      "federal supremacy over states",
+      "the electoral college",
+      "interstate commerce"
     ],
-    "answer": 1,
-    "explanation": "Jefferson, a strict constructionist, struggled with the Constitution's silence on acquiring territory.",
-    "reviewStatus": "seed"
+    "answer": 0,
+    "explanation": "Marbury established courts' power to void unconstitutional laws.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Marbury established courts' power to void unconstitutional laws.",
+      "Federal supremacy was strengthened by other Marshall cases.",
+      "The electoral college was constitutional, not from Marbury.",
+      "Commerce was addressed in Gibbons v. Ogden."
+    ]
   },
   {
     "period": 4,
-    "stem": "The Seneca Falls Convention (1848) is best known for",
+    "stem": "The Louisiana Purchase (1803)",
     "options": [
-      "demanding the abolition of slavery",
-      "issuing a Declaration of Sentiments for women's rights",
-      "proposing temperance legislation",
-      "launching the labor movement"
+      "doubled the size of the United States",
+      "ended the War of 1812",
+      "abolished slavery",
+      "created the national bank"
+    ],
+    "answer": 0,
+    "explanation": "It roughly doubled the nation's territory.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It roughly doubled the nation's territory.",
+      "The War of 1812 came later.",
+      "It did not abolish slavery.",
+      "The bank was Hamilton's, earlier."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The constitutional question raised by the Louisiana Purchase was whether",
+    "options": [
+      "the Supreme Court could strike down laws",
+      "the president had power to acquire territory",
+      "Congress could tax exports",
+      "states could print money"
     ],
     "answer": 1,
-    "explanation": "Stanton and Mott's convention issued the Declaration of Sentiments demanding women's legal and political equality.",
-    "reviewStatus": "seed"
+    "explanation": "Jefferson, a strict constructionist, worried the Constitution did not authorize acquisition.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Judicial review was Marbury's issue.",
+      "Jefferson, a strict constructionist, worried the Constitution did not authorize acquisition.",
+      "Export taxes were not the issue.",
+      "State currency was settled earlier."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The Lewis and Clark expedition (1804-1806) was commissioned to",
+    "options": [
+      "fight the British",
+      "explore and map the new western territory",
+      "build a transcontinental railroad",
+      "annex Texas"
+    ],
+    "answer": 1,
+    "explanation": "They explored and mapped the Louisiana Purchase to the Pacific.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was exploratory, not military against the British.",
+      "They explored and mapped the Louisiana Purchase to the Pacific.",
+      "Railroads came much later.",
+      "Texas annexation was decades later."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The Embargo Act (1807) was intended to",
+    "options": [
+      "open free trade with Britain and France",
+      "punish Britain and France by halting American exports",
+      "start a war with Spain",
+      "build the navy"
+    ],
+    "answer": 1,
+    "explanation": "Jefferson's embargo banned exports to pressure Britain and France.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It restricted trade rather than opening it.",
+      "Jefferson's embargo banned exports to pressure Britain and France.",
+      "It targeted Britain/France, not Spain.",
+      "It was not a navy-building measure."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The War of 1812 was caused partly by",
+    "options": [
+      "British impressment of American sailors and interference with trade",
+      "the Louisiana Purchase",
+      "the Monroe Doctrine",
+      "the cotton gin"
+    ],
+    "answer": 0,
+    "explanation": "British impressment and trade interference were major causes.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "British impressment and trade interference were major causes.",
+      "The Purchase was unrelated to war causes.",
+      "The Monroe Doctrine came in 1823.",
+      "The cotton gin affected slavery, not the war."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The War of 1812's most important long-term effect was to",
+    "options": [
+      "expand British territory",
+      "boost American nationalism and independent industry",
+      "end slavery",
+      "create the UN"
+    ],
+    "answer": 1,
+    "explanation": "The war fostered nationalism and encouraged domestic manufacturing.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Britain did not expand its territory; borders returned to status quo ante.",
+      "The war fostered nationalism and encouraged domestic manufacturing.",
+      "Slavery was untouched.",
+      "International organizations came far later."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The Monroe Doctrine (1823) declared that",
+    "options": [
+      "Europe should not colonize the Americas",
+      "the U.S. would ally with Britain permanently",
+      "the U.S. would abolish slavery",
+      "Europe could retake Latin America"
+    ],
+    "answer": 0,
+    "explanation": "It warned Europe against recolonizing the Western Hemisphere.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It warned Europe against recolonizing the Western Hemisphere.",
+      "It asserted U.S. policy, not a permanent British alliance.",
+      "It did not address slavery.",
+      "It opposed European re-intervention."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The Market Revolution refers to",
+    "options": [
+      "decline of trade",
+      "the spread of cash markets, transportation, and mechanized industry",
+      "the abolition of money",
+      "feudal revival"
+    ],
+    "answer": 1,
+    "explanation": "It was the growth of cash exchange, transport networks, and mechanized production.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It expanded markets, not contracted them.",
+      "It was the growth of cash exchange, transport networks, and mechanized production.",
+      "It relied on money and markets.",
+      "It was modernization, not feudalism."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The Erie Canal (completed 1825) was significant because it",
+    "options": [
+      "linked the Atlantic to the Great Lakes, cutting shipping costs",
+      "connected the Pacific coast",
+      "ended the slave trade",
+      "powered the telegraph"
+    ],
+    "answer": 0,
+    "explanation": "It connected New York Harbor to the Great Lakes economically.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It connected New York Harbor to the Great Lakes economically.",
+      "It was an eastern waterway, not Pacific.",
+      "It was unrelated to the slave trade.",
+      "The telegraph came slightly later."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "Eli Whitney's cotton gin (1793)",
+    "options": [
+      "reduced the profitability of cotton",
+      "made short-staple cotton profitable and expanded slavery",
+      "ended plantation agriculture",
+      "invented the telegraph"
+    ],
+    "answer": 1,
+    "explanation": "It made short-staple cotton profitable, vastly expanding slavery.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It increased, not reduced, cotton's profitability.",
+      "It made short-staple cotton profitable, vastly expanding slavery.",
+      "It intensified plantation agriculture.",
+      "Whitney also promoted interchangeable parts, not the telegraph."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The Missouri Compromise (1820)",
+    "options": [
+      "admitted Missouri as a slave state and Maine as free, banning slavery north of 36 deg 30'",
+      "ended slavery nationwide",
+      "created two new free states",
+      "annexed Texas"
+    ],
+    "answer": 0,
+    "explanation": "It paired Missouri (slave) with Maine (free) and drew a latitude line.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It paired Missouri (slave) with Maine (free) and drew a latitude line.",
+      "It did not end slavery.",
+      "It admitted one slave and one free state.",
+      "Texas annexation came later."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "Andrew Jackson's election (1828) is associated with the rise of",
+    "options": [
+      "the Federalist Party",
+      "Jacksonian democracy and expanded white male suffrage",
+      "the Civil War",
+      "the New Deal"
+    ],
+    "answer": 1,
+    "explanation": "Jackson's era expanded white male political participation.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Federalists had collapsed by then.",
+      "Jackson's era expanded white male political participation.",
+      "The Civil War came decades later.",
+      "The New Deal was 20th-century."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The 'spoils system' under Jackson involved",
+    "options": [
+      "awarding government jobs to political supporters",
+      "ending all government employment",
+      "banning political parties",
+      "electing senators directly"
+    ],
+    "answer": 0,
+    "explanation": "It expanded patronage, not ended employment.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It expanded patronage, not ended employment.",
+      "Jackson rewarded loyalists with public offices.",
+      "It did not ban parties.",
+      "Direct Senate election came in 1913."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The Indian Removal Act (1830) led to",
+    "options": [
+      "Native peoples gaining equal rights",
+      "forced removal such as the Trail of Tears",
+      "the end of slavery",
+      "statehood for all territories"
+    ],
+    "answer": 1,
+    "explanation": "It authorized removal of eastern Native peoples, causing the Trail of Tears.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It diminished Native rights, not expanded them.",
+      "It authorized removal of eastern Native peoples, causing the Trail of Tears.",
+      "It was unrelated to slavery.",
+      "It did not grant statehood."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "Worcester v. Georgia (1832) held that",
+    "options": [
+      "states could remove Native peoples at will",
+      "Native nations were distinct communities not subject to state law",
+      "slavery was constitutional",
+      "the national bank was unconstitutional"
+    ],
+    "answer": 1,
+    "explanation": "It affirmed Native sovereignty against state law, though Jackson did not enforce it.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Court ruled against state authority over Native nations.",
+      "It affirmed Native sovereignty against state law, though Jackson did not enforce it.",
+      "Slavery was not the issue.",
+      "The bank case was McCulloch v. Maryland."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The Nullification Crisis (1832-33) concerned South Carolina's attempt to",
+    "options": [
+      "end slavery",
+      "nullify federal tariff laws",
+      "secede successfully",
+      "elect the president directly"
+    ],
+    "answer": 1,
+    "explanation": "South Carolina tried to nullify federal tariffs.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Slavery was not the nullification issue.",
+      "South Carolina tried to nullify federal tariffs.",
+      "Secession came in 1860-61.",
+      "It did not concern presidential election."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "Jackson's veto of the Second Bank of the United States reflected his view that the bank",
+    "options": [
+      "was too weak",
+      "favored elites over common people",
+      "should be expanded",
+      "was unconstitutional because federal"
+    ],
+    "answer": 1,
+    "explanation": "He attacked the Bank as a tool of privileged elites.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "He thought it too powerful, not too weak.",
+      "He attacked the Bank as a tool of privileged elites.",
+      "He sought to kill, not expand, it.",
+      "His argument was political/economic, not purely federalism."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The Second Great Awakening encouraged",
+    "options": [
+      "decline of religion",
+      "individual reform and social activism",
+      "support for slavery",
+      "political monarchy"
+    ],
+    "answer": 1,
+    "explanation": "It inspired individual conversion and reform movements (temperance, abolition).",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was a religious revival, expanding religion's role.",
+      "It inspired individual conversion and reform movements (temperance, abolition).",
+      "Some reformers turned against slavery.",
+      "It was democratic and anti-elitist, not monarchical."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "Transcendentalism, associated with Emerson and Thoreau, emphasized",
+    "options": [
+      " conformity to churches",
+      "individual intuition and nature",
+      "industrial efficiency",
+      "feudal hierarchy"
+    ],
+    "answer": 1,
+    "explanation": "It stressed individual intuition, nature, and self-reliance.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It rejected conformity to organized churches.",
+      "It stressed individual intuition, nature, and self-reliance.",
+      "It was spiritual, not industrial.",
+      "It was egalitarian, not feudal."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The temperance movement sought to",
+    "options": [
+      "ban immigration",
+      "reduce alcohol consumption",
+      "expand slavery",
+      "end public schools"
+    ],
+    "answer": 1,
+    "explanation": "It campaigned against alcohol abuse.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Temperance concerned alcohol, not immigration.",
+      "It campaigned against alcohol abuse.",
+      "It was unrelated to expanding slavery.",
+      "Many reformers also supported public schools."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "Dorothea Dix is best known for campaigning to improve",
+    "options": [
+      "prisons and mental asylums",
+      "railroads",
+      "the navy",
+      "the cotton market"
+    ],
+    "answer": 0,
+    "explanation": "She advocated for humane treatment of prisoners and the mentally ill.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "She advocated for humane treatment of prisoners and the mentally ill.",
+      "Railroads were not her cause.",
+      "She did not work on the navy.",
+      "She was not involved in cotton markets."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "Horace Mann is most associated with the reform of",
+    "options": [
+      "public education",
+      "slavery",
+      "the currency",
+      "foreign policy"
+    ],
+    "answer": 0,
+    "explanation": "Mann championed tax-supported common schools.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Mann championed tax-supported common schools.",
+      "Slavery reform was others' cause.",
+      "Currency was not his focus.",
+      "He did not lead foreign policy."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The Seneca Falls Convention (1848) issued the",
+    "options": [
+      "Declaration of Sentiments",
+      "Monroe Doctrine",
+      "Emancipation Proclamation",
+      "Mayflower Compact"
+    ],
+    "answer": 0,
+    "explanation": "It issued the Declaration of Sentiments for women's rights.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It issued the Declaration of Sentiments for women's rights.",
+      "The Monroe Doctrine was 1823 foreign policy.",
+      "The Emancipation Proclamation came in 1863.",
+      "The Mayflower Compact was 1620."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "Manifest Destiny was the belief that",
+    "options": [
+      "the U.S. should remain on the Atlantic coast",
+      "American expansion across the continent was destined and justified",
+      "slavery should be abolished everywhere",
+      "Europe should reconquer the Americas"
+    ],
+    "answer": 1,
+    "explanation": "It held that American continental expansion was divinely ordained.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Manifest Destiny urged expansion, not stasis.",
+      "It held that American continental expansion was divinely ordained.",
+      "It was not an antislavery doctrine.",
+      "It opposed European reconquest."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The annexation of Texas (1845)",
+    "options": [
+      "occurred without controversy",
+      "provoked disputes with Mexico over the southern border",
+      "ended slavery in Texas",
+      "was opposed by expansionists"
+    ],
+    "answer": 1,
+    "explanation": "Annexation worsened tensions with Mexico over the border.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was contested, especially by Mexico.",
+      "Annexation worsened tensions with Mexico over the border.",
+      "Texas entered as a slave state.",
+      "Expansionists favored annexation."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The Mexican-American War (1846-48) resulted in",
+    "options": [
+      "Mexican gains of territory",
+      "U.S. acquisition of California and the Southwest",
+      "the end of slavery",
+      "the Louisiana Purchase"
+    ],
+    "answer": 1,
+    "explanation": "The U.S. gained California and the modern Southwest.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Mexico lost territory; it did not gain it.",
+      "The U.S. gained California and the modern Southwest.",
+      "Slavery was not ended by the war.",
+      "The Purchase was from France in 1803."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The Wilmot Proviso (1846) proposed to",
+    "options": [
+      "ban slavery in territory taken from Mexico",
+      "annex all of Mexico",
+      "end the war immediately",
+      "create a national bank"
+    ],
+    "answer": 0,
+    "explanation": "It sought to bar slavery from lands won from Mexico.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It sought to bar slavery from lands won from Mexico.",
+      "It did not propose annexing all Mexico.",
+      "It did not end the war.",
+      "It was unrelated to banking."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "Henry Clay's 'American System' called for",
+    "options": [
+      "free trade and low tariffs",
+      "a national bank, protective tariff, and internal improvements",
+      "ending the currency",
+      "slavery's expansion"
+    ],
+    "answer": 1,
+    "explanation": "The American System combined a bank, protective tariff, and infrastructure.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It supported tariffs and a bank, not free trade.",
+      "The American System combined a bank, protective tariff, and infrastructure.",
+      "It sought a stable currency.",
+      "It did not promote slavery's expansion."
+    ]
+  },
+  {
+    "period": 4,
+    "stem": "The Cumberland (National) Road was built to",
+    "options": [
+      "connect East and West overland",
+      "ship cotton to Europe",
+      "defend against Britain",
+      "reach California by sea"
+    ],
+    "answer": 0,
+    "explanation": "It linked the seaboard to the western settlements.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It linked the seaboard to the western settlements.",
+      "Cotton shipped by river/port, not this road.",
+      "It was a trade route, not a defense works.",
+      "It was a land road, not sea."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The Compromise of 1850 included",
+    "options": [
+      "a ban on slavery in all territories",
+      "a stricter Fugitive Slave Act and California as a free state",
+      "the abolition of the slave trade",
+      "Texas annexation"
+    ],
+    "answer": 1,
+    "explanation": "It admitted California as free and strengthened the Fugitive Slave Act.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It did not ban slavery everywhere; it split differences.",
+      "It admitted California as free and strengthened the Fugitive Slave Act.",
+      "It did not abolish the slave trade.",
+      "Texas was annexed earlier, in 1845."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The Fugitive Slave Act (1850) angered Northerners because it",
+    "options": [
+      "banned slavery in the West",
+      "compelled them to assist in returning escaped enslaved people",
+      "ended the slave trade",
+      "granted citizenship to Black Americans"
+    ],
+    "answer": 1,
+    "explanation": "It required Northern participation in returning alleged fugitives.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It did not ban western slavery.",
+      "It required Northern participation in returning alleged fugitives.",
+      "It did not end the slave trade.",
+      "It denied, not granted, Black citizenship."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "Harriet Beecher Stowe's Uncle Tom's Cabin (1852)",
+    "options": [
+      "defended slavery",
+      "spread antislavery sentiment across the North",
+      "supported the Fugitive Slave Act",
+      "called for secession"
+    ],
+    "answer": 1,
+    "explanation": "It galvanized Northern antislavery feeling.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It attacked slavery, it did not defend it.",
+      "It galvanized Northern antislavery feeling.",
+      "It opposed the Fugitive Slave Act.",
+      "It did not call for Southern secession."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The Kansas-Nebraska Act (1854)",
+    "options": [
+      "banned slavery north of 36 deg 30'",
+      "applied popular sovereignty to Kansas and Nebraska, overturning the Missouri Compromise",
+      "ended slavery",
+      "annexed California"
+    ],
+    "answer": 1,
+    "explanation": "It let settlers vote on slavery, overturning the Missouri Compromise line.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It effectively repealed that ban.",
+      "It let settlers vote on slavery, overturning the Missouri Compromise line.",
+      "It did not end slavery.",
+      "California was already a state."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": " 'Bleeding Kansas' refers to",
+    "options": [
+      "a Native uprising",
+      "violent conflict between pro- and antislavery settlers",
+      "a labor strike",
+      "a battle of the Revolution"
+    ],
+    "answer": 1,
+    "explanation": "Rival settlers fought over slavery in Kansas.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was settlers' violence, not Native conflict.",
+      "Rival settlers fought over slavery in Kansas.",
+      "It was not a strike.",
+      "It was not part of the Revolution."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The new Republican Party of the 1850s opposed",
+    "options": [
+      "the spread of slavery into the territories",
+      "industrialization",
+      "public schools",
+      "the Constitution"
+    ],
+    "answer": 0,
+    "explanation": "Republicans chiefly opposed slavery's expansion.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Republicans chiefly opposed slavery's expansion.",
+      "They generally supported industry.",
+      "They did not oppose public schools.",
+      "They worked within the Constitution."
+    ]
   },
   {
     "period": 5,
     "stem": "The Dred Scott decision (1857) held that",
     "options": [
-      "Congress could ban slavery in the territories",
-      "enslaved people were citizens with standing to sue",
-      "Black Americans were not citizens and Congress could not ban slavery in territories",
-      "state laws on slavery were unconstitutional"
+      "Congress could ban slavery in territories",
+      "Black Americans were not citizens and Congress could not ban territorial slavery",
+      "slavery was abolished",
+      "secession was legal"
     ],
-    "answer": 2,
-    "explanation": "Taney's ruling denied Black citizenship and struck down the Missouri Compromise's territorial slavery ban.",
-    "reviewStatus": "seed"
+    "answer": 1,
+    "explanation": "Taney ruled Black people were not citizens and Congress could not bar territorial slavery.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The ruling denied Congress that power.",
+      "Taney ruled Black people were not citizens and Congress could not bar territorial slavery.",
+      "It did not abolish slavery.",
+      "Secession's legality was not the issue."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The Lincoln-Douglas debates (1858) centered on",
+    "options": [
+      "the tariff",
+      "slavery in the territories",
+      "the national bank",
+      "foreign policy"
+    ],
+    "answer": 1,
+    "explanation": "They debated slavery's expansion, especially Douglas's popular sovereignty.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The tariff was not the focus.",
+      "They debated slavery's expansion, especially Douglas's popular sovereignty.",
+      "The bank was not the subject.",
+      "Foreign policy was secondary."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "John Brown's raid on Harpers Ferry (1859) was an attempt to",
+    "options": [
+      "build a railroad",
+      "spark a slave revolt by seizing a federal arsenal",
+      "negotiate with Britain",
+      "elect Lincoln"
+    ],
+    "answer": 1,
+    "explanation": "Brown seized the arsenal hoping to ignite an enslaved rebellion.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was not about railroads.",
+      "Brown seized the arsenal hoping to ignite an enslaved rebellion.",
+      "It did not involve Britain.",
+      "It was not an electoral effort."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The election of Abraham Lincoln in 1860 prompted",
+    "options": [
+      "immediate abolition nationwide",
+      "Southern secession",
+      "a tariff cut",
+      "the Mexican-American War"
+    ],
+    "answer": 1,
+    "explanation": "Southern states seceded after Lincoln's election.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Abolition was not immediate.",
+      "Southern states seceded after Lincoln's election.",
+      "Tariffs were not the immediate result.",
+      "That war had ended in 1848."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The Confederate states seceded primarily to",
+    "options": [
+      "protect slavery and their way of life",
+      "expand industry",
+      "raise tariffs",
+      "abolish slavery"
+    ],
+    "answer": 0,
+    "explanation": "They seceded to preserve slavery, not expand industry.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They seceded to preserve slavery, not expand industry.",
+      "Secession aimed to protect slavery and slave society.",
+      "They generally opposed high tariffs.",
+      "They did not seek abolition."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The first shots of the Civil War were fired at",
+    "options": [
+      "Gettysburg",
+      "Fort Sumter",
+      "Appomattox",
+      "Bull Run"
+    ],
+    "answer": 1,
+    "explanation": "Fort Sumter (1861) marked the war's start.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Gettysburg was 1863.",
+      "Fort Sumter (1861) marked the war's start.",
+      "Appomattox was the 1865 surrender.",
+      "Bull Run was a later 1861 battle."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The Emancipation Proclamation (1863)",
+    "options": [
+      "freed all enslaved people everywhere",
+      "freed enslaved people in rebelling Confederate states",
+      "ended the war",
+      "gave women the vote"
+    ],
+    "answer": 1,
+    "explanation": "It declared freedom for enslaved people in rebellious states.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It did not apply to border states or already-Union areas.",
+      "It declared freedom for enslaved people in rebellious states.",
+      "The war continued until 1865.",
+      "It did not address women's suffrage."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The Battle of Gettysburg (1863) was significant as",
+    "options": [
+      "the Confederacy's last major invasion of the North",
+      "the war's end",
+      "a naval battle",
+      "a Western cavalry raid"
+    ],
+    "answer": 0,
+    "explanation": "It turned back Lee's invasion of the North.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It turned back Lee's invasion of the North.",
+      "The war continued for nearly two more years.",
+      "It was a land battle.",
+      "It was in Pennsylvania, not the West."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The Union's 'total war' strategy, associated with William T. Sherman, involved",
+    "options": [
+      "limited raids",
+      "destroying Southern resources and morale",
+      "negotiating peace",
+      "defensive sieges only"
+    ],
+    "answer": 1,
+    "explanation": "Sherman targeted the South's economy and will to fight.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Total war went beyond limited raids.",
+      "Sherman targeted the South's economy and will to fight.",
+      "It was offensive, not negotiation.",
+      "It was not merely defensive."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The 13th Amendment (1865)",
+    "options": [
+      "granted Black men the vote",
+      "abolished slavery",
+      "guaranteed equal protection",
+      "ended the war"
+    ],
+    "answer": 1,
+    "explanation": "The 13th abolished slavery.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Voting was the 15th Amendment.",
+      "The 13th abolished slavery.",
+      "Equal protection was the 14th.",
+      "It came after the war effectively ended."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The 14th Amendment (1868) guaranteed",
+    "options": [
+      "the right to bear arms",
+      "birthright citizenship and equal protection",
+      "women's suffrage",
+      "prohibition"
+    ],
+    "answer": 1,
+    "explanation": "It granted citizenship and equal protection of the laws.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Arms are the 2nd Amendment.",
+      "It granted citizenship and equal protection of the laws.",
+      "Women's suffrage was the 19th.",
+      "Prohibition was the 18th."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The 15th Amendment (1870)",
+    "options": [
+      "abolished slavery",
+      "barred denying the vote based on race",
+      "granted women's suffrage",
+      "lowered the voting age"
+    ],
+    "answer": 1,
+    "explanation": "It protected Black male suffrage.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Slavery was the 13th.",
+      "It protected Black male suffrage.",
+      "Women's suffrage was the 19th.",
+      "The voting age changed in the 1970s."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The Freedmen's Bureau (1865) was created to",
+    "options": [
+      "collect war taxes",
+      "aid formerly enslaved people in the South",
+      "rebuild railroads only",
+      "negotiate with Native peoples"
+    ],
+    "answer": 1,
+    "explanation": "It provided food, education, and assistance to freedpeople.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was a relief agency, not a tax body.",
+      "It provided food, education, and assistance to freedpeople.",
+      "Railroads were not its purpose.",
+      "It focused on freedpeople, not Native relations."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "Black Codes passed by Southern states after the war aimed to",
+    "options": [
+      "empower freedpeople",
+      "restrict freedpeople's labor and rights",
+      "redistribute land",
+      "encourage Black voting"
+    ],
+    "answer": 1,
+    "explanation": "They sought to control Black labor and deny rights.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They limited, not empowered, freedpeople.",
+      "They sought to control Black labor and deny rights.",
+      "They did not redistribute land.",
+      "They discouraged Black political participation."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "Radical Reconstruction sought to",
+    "options": [
+      "quickly restore former Confederates to power",
+      "rebuild the South and secure freedpeople's rights",
+      "end federal involvement",
+      "expand slavery"
+    ],
+    "answer": 1,
+    "explanation": "They pushed federal action to protect freedpeople's rights.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Radicals opposed quick restoration of ex-Confederates.",
+      "They pushed federal action to protect freedpeople's rights.",
+      "They increased, not ended, federal involvement.",
+      "Slavery was already abolished."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The Military Reconstruction Acts (1867)",
+    "options": [
+      "divided the South into military districts",
+      "ended Reconstruction",
+      "abolished the army",
+      "recognized the Confederacy"
+    ],
+    "answer": 0,
+    "explanation": "They placed the South under military rule pending new governments.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They placed the South under military rule pending new governments.",
+      "Reconstruction did not end until 1877.",
+      "They did not abolish the army.",
+      "They rejected Confederate legitimacy."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "President Andrew Johnson was impeached because",
+    "options": [
+      "he supported Radical Reconstruction",
+      "he violated the Tenure of Office Act and clashed with Congress",
+      "he ended slavery",
+      "he raised taxes"
+    ],
+    "answer": 1,
+    "explanation": "His clash with Congress over the Tenure of Office Act led to impeachment.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "He opposed Radical Reconstruction.",
+      "His clash with Congress over the Tenure of Office Act led to impeachment.",
+      "Slavery ended via amendment, not Johnson.",
+      "Taxes were not the cause."
+    ]
   },
   {
     "period": 5,
     "stem": "The Compromise of 1877 resulted in",
     "options": [
-      "the impeachment of Andrew Johnson",
-      "the withdrawal of federal troops from the South, ending Reconstruction",
-      "the passage of the 15th Amendment",
-      "the founding of the Freedmen's Bureau"
+      "continued federal occupation of the South",
+      "the withdrawal of federal troops, ending Reconstruction",
+      "Lincoln's election",
+      "the 15th Amendment"
     ],
     "answer": 1,
-    "explanation": "The compromise gave Hayes the presidency in exchange for ending federal Reconstruction in the South.",
-    "reviewStatus": "seed"
+    "explanation": "Troops were withdrawn in exchange for Hayes's presidency.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It ended occupation, not continued it.",
+      "Troops were withdrawn in exchange for Hayes's presidency.",
+      "Lincoln was elected in 1860.",
+      "The 15th Amendment was 1870."
+    ]
   },
   {
-    "period": 6,
-    "stem": "The Supreme Court's ruling in Plessy v. Ferguson (1896) established the doctrine of",
+    "period": 5,
+    "stem": "Sharecropping in the postwar South",
     "options": [
-      "separate but equal",
-      "judicial review",
-      "separate but equal is unconstitutional",
-      "segregation is unconstitutional"
+      "created widespread Black landownership",
+      "tied poor farmers to landowners through debt",
+      "ended agriculture",
+      "was banned by federal law"
+    ],
+    "answer": 1,
+    "explanation": "It bound families to landowners via debt and crop liens.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Most freedpeople did not gain land ownership.",
+      "It bound families to landowners via debt and crop liens.",
+      "Agriculture continued.",
+      "It was not federally banned."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The Supreme Court case Plessy v. Ferguson (1896) would later",
+    "options": [
+      "uphold 'separate but equal' segregation",
+      "overturn segregation",
+      "guarantee Black voting",
+      "abolish slavery"
     ],
     "answer": 0,
-    "explanation": "Plessy upheld 'separate but equal,' legitimizing Jim Crow segregation until Brown in 1954.",
-    "reviewStatus": "seed"
+    "explanation": "It upheld segregation, it did not overturn it.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It upheld segregation, it did not overturn it.",
+      "It legitimized 'separate but equal,' though that came just after Reconstruction.",
+      "It did not guarantee voting.",
+      "Slavery was already abolished."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The Battle of the Little Bighorn (1876) involved",
+    "options": [
+      "a Confederate victory",
+      "conflict between the U.S. Army and Lakota/Cheyenne forces",
+      "a labor dispute",
+      "a naval battle"
+    ],
+    "answer": 1,
+    "explanation": "It was Custer's defeat by Lakota and Cheyenne warriors.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Confederacy had fallen in 1865.",
+      "It was Custer's defeat by Lakota and Cheyenne warriors.",
+      "It was not a labor dispute.",
+      "It was a land battle."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The Homestead Act (1862)",
+    "options": [
+      "sold western land at high prices",
+      "offered 160 acres to settlers who improved the land",
+      "banned western migration",
+      "created reservations"
+    ],
+    "answer": 1,
+    "explanation": "It granted 160 acres to settlers meeting improvement terms.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Land was cheap/free for those who improved it.",
+      "It granted 160 acres to settlers meeting improvement terms.",
+      "It encouraged, not banned, migration.",
+      "Reservations were a separate policy."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "The Pacific Railway Act (1862) promoted",
+    "options": [
+      "canal building",
+      "construction of the transcontinental railroad",
+      "road building only",
+      "shipping subsidies"
+    ],
+    "answer": 1,
+    "explanation": "It supported the transcontinental railroad.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It targeted railroads, not canals.",
+      "It supported the transcontinental railroad.",
+      "It was not limited to roads.",
+      "It was not a general shipping subsidy."
+    ]
+  },
+  {
+    "period": 5,
+    "stem": "Which best describes Reconstruction's overall outcome for freedpeople?",
+    "options": [
+      "Full equality achieved",
+      "Legal gains undermined by segregation, violence, and debt peonage",
+      "Widespread landownership",
+      "Federal protection guaranteed permanently"
+    ],
+    "answer": 1,
+    "explanation": "Constitutional gains were rolled back by Jim Crow and exploitation.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Full equality was not achieved.",
+      "Constitutional gains were rolled back by Jim Crow and exploitation.",
+      "Landownership remained rare.",
+      "Federal protection ended in 1877."
+    ]
   },
   {
     "period": 6,
-    "stem": "The Populist (People's) Party's Omaha Platform (1892) called for all of the following EXCEPT",
+    "stem": "The Second Industrial Revolution was driven largely by",
     "options": [
-      "free coinage of silver",
-      "a graduated income tax",
-      "direct election of senators",
-      "laissez-faire deregulation of railroads"
+      "decline of railroads",
+      "steel, oil, electricity, and railroads",
+      "cotton farming",
+      "fur trading"
     ],
-    "answer": 3,
-    "explanation": "Populists wanted to REGULATE railroads, not deregulate them; the other three were core Populist demands.",
-    "reviewStatus": "seed"
+    "answer": 1,
+    "explanation": "Steel, oil, electricity, and rail networks powered industrial growth.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Railroads expanded rapidly; they did not decline.",
+      "Steel, oil, electricity, and rail networks powered industrial growth.",
+      "Cotton farming was the antebellum economy.",
+      "Fur trading was an earlier frontier economy."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "Andrew Carnegie dominated the",
+    "options": [
+      "oil industry",
+      "steel industry",
+      "meatpacking industry",
+      "railroad passenger trade"
+    ],
+    "answer": 1,
+    "explanation": "Carnegie led steel via vertical integration.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Rockefeller dominated oil, not Carnegie.",
+      "Carnegie led steel via vertical integration.",
+      "Meatpacking was Swift/Armour.",
+      "He was not in passenger rail."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "John D. Rockefeller built a monopoly in",
+    "options": [
+      "steel",
+      "oil",
+      "railroads",
+      "telegraphs"
+    ],
+    "answer": 1,
+    "explanation": "Rockefeller's Standard Oil dominated petroleum.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Steel was Carnegie.",
+      "Rockefeller's Standard Oil dominated petroleum.",
+      "Railroads had many competing owners.",
+      "Telegraphs were Western Union."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "Social Darwinism was used to justify",
+    "options": [
+      "government regulation of business",
+      "the idea that wealth reflected natural competition and fitness",
+      "labor unions",
+      "the welfare state"
+    ],
+    "answer": 1,
+    "explanation": "It applied 'survival of the fittest' to justify business success and inequality.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It opposed regulation, not justified it.",
+      "It applied 'survival of the fittest' to justify business success and inequality.",
+      "It did not support unions.",
+      "It opposed welfare-state ideas."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": " 'Laissez-faire' in the Gilded Age meant",
+    "options": [
+      "heavy government regulation",
+      "minimal government interference in business",
+      "strong labor laws",
+      "high protective tariffs only"
+    ],
+    "answer": 1,
+    "explanation": "It favored minimal government interference in the economy.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Laissez-faire opposed heavy regulation.",
+      "It favored minimal government interference in the economy.",
+      "It did not mean strong labor laws.",
+      "Tariffs coexisted, but the term means non-interference."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The Knights of Labor",
+    "options": [
+      "accepted only skilled workers",
+      "broadly organized skilled and unskilled workers, including women",
+      "opposed the eight-hour day",
+      "were a management group"
+    ],
+    "answer": 1,
+    "explanation": "The Knights opened membership widely, including women and unskilled.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They organized broadly, not only the skilled.",
+      "The Knights opened membership widely, including women and unskilled.",
+      "They championed the eight-hour day.",
+      "They were a worker union, not management."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The American Federation of Labor (AFL) focused on",
+    "options": [
+      "broad social reform",
+      "practical gains like wages and hours for skilled workers",
+      "abolishing capitalism",
+      "electing a president"
+    ],
+    "answer": 1,
+    "explanation": "The AFL pursued 'bread-and-butter' gains for skilled workers.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It avoided broad reform, unlike the Knights.",
+      "The AFL pursued 'bread-and-butter' gains for skilled workers.",
+      "It did not seek to abolish capitalism.",
+      "It was not an electoral vehicle."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The Haymarket Affair (1886) led many Americans to associate labor protest with",
+    "options": [
+      "religious revival",
+      "anarchism and violence",
+      "women's suffrage",
+      "temperance"
+    ],
+    "answer": 1,
+    "explanation": "After a bombing, labor protest was linked to anarchism.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was not a religious event.",
+      "After a bombing, labor protest was linked to anarchism.",
+      "It was unrelated to suffrage.",
+      "It was unrelated to temperance."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The Homestead Strike (1892) was a conflict between steelworkers and",
+    "options": [
+      "the federal government",
+      "Carnegie Steel (managed by Henry Frick)",
+      "the railroad companies",
+      "the Populist Party"
+    ],
+    "answer": 1,
+    "explanation": "Workers struck against Carnegie Steel at Homestead.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was a company dispute, not directly federal.",
+      "Workers struck against Carnegie Steel at Homestead.",
+      "It was not a railroad conflict.",
+      "The Populists were a political party."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The Pullman Strike (1894) was notable because",
+    "options": [
+      "it ended peacefully",
+      "federal troops were used to break it",
+      "it secured an eight-hour day immediately",
+      "it involved only skilled machinists"
+    ],
+    "answer": 1,
+    "explanation": "Cleveland sent federal troops to end the strike.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It turned violent, not peaceful.",
+      "Cleveland sent federal troops to end the strike.",
+      "It did not immediately secure the eight-hour day.",
+      "It involved railroad workers broadly."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The 'New South' promoted by Henry Grady envisioned",
+    "options": [
+      "industrialization and diversified agriculture",
+      "continued plantation slavery",
+      "abolition of railroads",
+      "secession"
+    ],
+    "answer": 0,
+    "explanation": "It sought modernization, not slavery.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It sought modernization, not slavery.",
+      "The New South pushed industry and crop diversification.",
+      "It embraced railroads.",
+      "Secession was long past."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "Sharecropping and crop liens in the postwar South",
+    "options": [
+      "created broad landownership",
+      "tried poor farmers to landowners through debt",
+      "were banned by federal law",
+      "ended cash-crop farming"
+    ],
+    "answer": 1,
+    "explanation": "Debt cycles bound sharecroppers to landowners.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Landownership remained rare.",
+      "Debt cycles bound sharecroppers to landowners.",
+      "They were not federally banned.",
+      "They sustained cash-crop farming."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "Jim Crow laws",
+    "options": [
+      "expanded Black voting rights",
+      "established legal segregation in the South",
+      "ended sharecropping",
+      "created labor unions"
+    ],
+    "answer": 1,
+    "explanation": "They imposed legal racial segregation.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They curtailed rights, not expanded them.",
+      "They imposed legal racial segregation.",
+      "They did not end sharecropping.",
+      "They were not labor laws."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "Plessy v. Ferguson (1896)",
+    "options": [
+      "overturned segregation",
+      "upheld 'separate but equal' segregation",
+      "ended poll taxes",
+      "guaranteed Black voting"
+    ],
+    "answer": 1,
+    "explanation": "It legitimized separate-but-equal for decades.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It upheld, not overturned, segregation.",
+      "It legitimized separate-but-equal for decades.",
+      "Poll taxes persisted.",
+      "It did not guarantee voting."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "Disenfranchisement of Black voters in the South used tools such as",
+    "options": [
+      "poll taxes, literacy tests, and grandfather clauses",
+      "expanded public schools",
+      "federal enforcement",
+      "the Homestead Act"
+    ],
+    "answer": 0,
+    "explanation": "These devices stripped Black men of the vote.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "These devices stripped Black men of the vote.",
+      "Public schools did not disenfranchise.",
+      "Federal enforcement was withdrawn.",
+      "The Homestead Act was unrelated."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "Booker T. Washington's Tuskegee Institute emphasized",
+    "options": [
+      "immediate political protest",
+      "vocational training and economic self-help",
+      "legal challenges to segregation",
+      "back-to-Africa migration"
+    ],
+    "answer": 1,
+    "explanation": "He stressed industrial education and economic advancement.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "He counseled accommodation, not immediate protest.",
+      "He stressed industrial education and economic advancement.",
+      "Legal challenges were the NAACP's later approach.",
+      "Back-to-Africa was Marcus Garvey's later movement."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The Chinese Exclusion Act (1882)",
+    "options": [
+      "opened immigration from China",
+      "barred Chinese labor immigration",
+      "granted citizenship to Chinese immigrants",
+      "applied to all Asian immigrants"
+    ],
+    "answer": 1,
+    "explanation": "It was the first major federal law barring immigration by nationality.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It restricted, not opened, immigration.",
+      "It was the first major federal law barring immigration by nationality.",
+      "It did not grant citizenship.",
+      "It targeted Chinese specifically."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The Dawes Act (1887) sought to",
+    "options": [
+      "preserve Native communal landholding",
+      "assimilate Native peoples by allotting individual plots",
+      "expand reservations",
+      "ban Native religion only"
+    ],
+    "answer": 1,
+    "explanation": "It broke up tribal lands into individual allotments.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It undermined communal landholding.",
+      "It broke up tribal lands into individual allotments.",
+      "It reduced reservation land.",
+      "Assimilation was broader than religion."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The massacre at Wounded Knee (1890) involved",
+    "options": [
+      "a Confederate battle",
+      "the killing of Lakota people by the U.S. Army",
+      "a labor strike",
+      "a mining accident"
+    ],
+    "answer": 1,
+    "explanation": "U.S. troops killed Lakota at Wounded Knee.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Confederacy was gone.",
+      "U.S. troops killed Lakota at Wounded Knee.",
+      "It was not a labor conflict.",
+      "It was not a mining accident."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": " 'New immigration' in the late 1800s came largely from",
+    "options": [
+      "northern and western Europe",
+      "southern and eastern Europe",
+      "East Asia only",
+      "Africa"
+    ],
+    "answer": 1,
+    "explanation": "New immigrants came from southern and eastern Europe.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Old immigration was northern/western European.",
+      "New immigrants came from southern and eastern Europe.",
+      "Chinese immigration was separately restricted.",
+      "It was not primarily African."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "Urban political 'machines' such as New York's Tammany Hall",
+    "options": [
+      "provided services in exchange for political support",
+      "abolished city government",
+      "represented only the wealthy",
+      "enforced Prohibition"
+    ],
+    "answer": 0,
+    "explanation": "Machines traded services for votes.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Machines traded services for votes.",
+      "They did not abolish government.",
+      "They drew on immigrant and working-class support.",
+      "Prohibition was a later reform."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "Jacob Riis's How the Other Half Lives documented",
+    "options": [
+      "rural farm life",
+      "urban poverty and tenement conditions",
+      "western mining",
+      "plantation slavery"
+    ],
+    "answer": 1,
+    "explanation": "It exposed tenement poverty, fueling reform.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It focused on cities, not farms.",
+      "It exposed tenement poverty, fueling reform.",
+      "It was not about mining.",
+      "It was not about slavery."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The Populist (People's) Party appealed especially to",
+    "options": [
+      "Wall Street bankers",
+      "struggling farmers and laborers",
+      "industrial monopolists",
+      "urban elites"
+    ],
+    "answer": 1,
+    "explanation": "It championed farmers and workers.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It opposed banker/elite power.",
+      "It championed farmers and workers.",
+      "It attacked monopolists.",
+      "It was anti-elite."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The Populist Omaha Platform (1892) called for",
+    "options": [
+      "free silver, a graduated income tax, and direct senator election",
+      "higher tariffs only",
+      "abolishing railroads",
+      "ending elections"
+    ],
+    "answer": 0,
+    "explanation": "These were core Populist demands.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "These were core Populist demands.",
+      "Tariffs were not their sole demand.",
+      "They wanted railroad regulation, not abolition.",
+      "They sought more democracy, not less."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": " 'Free silver' populists wanted to",
+    "options": [
+      "contract the money supply",
+      "expand the money supply by coining silver to ease debt",
+      "end silver mining",
+      "abolish paper money"
+    ],
+    "answer": 1,
+    "explanation": "Coining silver would inflate currency and help debtors.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They wanted expansion, not contraction.",
+      "Coining silver would inflate currency and help debtors.",
+      "They supported silver mining.",
+      "They favored easier money."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The Spanish-American War (1898) resulted in",
+    "options": [
+      "Spanish control of Cuba",
+      "U.S. acquisition of overseas territories (e.g., Philippines, Puerto Rico)",
+      "Cuban annexation as a state",
+      "the end of U.S. imperialism"
+    ],
+    "answer": 1,
+    "explanation": "The U.S. gained the Philippines, Puerto Rico, and Guam.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Spain lost Cuba; it did not retain it.",
+      "The U.S. gained the Philippines, Puerto Rico, and Guam.",
+      "Cuba was not annexed as a state.",
+      "It marked the rise of U.S. imperialism."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "Yellow journalism, associated with Hearst and Pulitzer, helped",
+    "options": [
+      "calm international tensions",
+      "stir public support for war with Spain",
+      "end immigration",
+      "promote labor rights"
+    ],
+    "answer": 1,
+    "explanation": "Sensationalist reporting pushed public opinion toward war.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It inflamed, not calmed, tensions.",
+      "Sensationalist reporting pushed public opinion toward war.",
+      "It was unrelated to immigration.",
+      "It was not about labor."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The Sherman Antitrust Act (1890) was intended to",
+    "options": [
+      "encourage monopolies",
+      "curb combinations in restraint of trade",
+      "ban labor unions",
+      "subsidize railroads"
+    ],
+    "answer": 1,
+    "explanation": "It sought to limit monopolistic restraint of trade.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It targeted monopolies, not encouraged them.",
+      "It sought to limit monopolistic restraint of trade.",
+      "It was initially used against unions, but that was not its intent.",
+      "It did not subsidize railroads."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The Morrill Act (1862)",
+    "options": [
+      "banned land grants",
+      "granted land for agricultural and mechanical colleges",
+      "ended public education",
+      "taxed exports"
+    ],
+    "answer": 1,
+    "explanation": "It funded land-grant universities.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It created land grants, not banned them.",
+      "It funded land-grant universities.",
+      "It expanded education.",
+      "It was unrelated to export taxes."
+    ]
+  },
+  {
+    "period": 6,
+    "stem": "The Interstate Commerce Act (1887) was designed to",
+    "options": [
+      "eliminate all railroads",
+      "regulate railroad rates and practices",
+      "ban labor unions",
+      "subsidize steamships"
+    ],
+    "answer": 1,
+    "explanation": "It aimed to curb railroad abuses through federal oversight.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It regulated railroads, it did not eliminate them.",
+      "It aimed to curb railroad abuses through federal oversight.",
+      "It was not about unions.",
+      "It was not a steamship subsidy."
+    ]
   },
   {
     "period": 7,
-    "stem": "The Espionage Act (1917) and Schenck v. United States (1919) are most associated with",
+    "stem": "The Progressive movement (c. 1890-1920) generally sought to",
     "options": [
-      "expanding civil liberties during wartime",
-      "restricting dissent during World War I",
-      "ending child labor",
-      "granting women the vote"
+      "expand corporate monopolies",
+      "use government to address social and economic problems",
+      "end public education",
+      "reduce the vote"
     ],
     "answer": 1,
-    "explanation": "Wartime laws curtailed free speech; Schenck upheld limits via the 'clear and present danger' test.",
-    "reviewStatus": "seed"
+    "explanation": "They used government reform to tackle industrial-era problems.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Progressives opposed unchecked corporate power.",
+      "They used government reform to tackle industrial-era problems.",
+      "They supported education.",
+      "Many expanded democratic participation."
+    ]
   },
   {
     "period": 7,
-    "stem": "The New Deal program that created old-age pensions and unemployment insurance was the",
+    "stem": "Muckrakers such as Jacob Riis, Ida Tarbell, and Upton Sinclair",
     "options": [
-      "Tennessee Valley Authority",
-      "Civilian Conservation Corps",
-      "Social Security Act",
-      "National Industrial Recovery Act"
+      "defended monopolies",
+      "exposed social, corporate, and political abuses",
+      "promoted laissez-faire",
+      "opposed all reform"
     ],
-    "answer": 2,
-    "explanation": "The Social Security Act (1935) established pensions, unemployment insurance, and welfare aid.",
-    "reviewStatus": "seed"
+    "answer": 1,
+    "explanation": "Their investigative journalism exposed abuses and spurred reform.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They attacked monopolies, not defended them.",
+      "Their investigative journalism exposed abuses and spurred reform.",
+      "They opposed laissez-faire failures.",
+      "They championed reform."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "Upton Sinclair's The Jungle (1906) led to",
+    "options": [
+      "the Pure Food and Drug Act and meat inspection",
+      "the Sherman Act",
+      "the Dawes Act",
+      "the Kansas-Nebraska Act"
+    ],
+    "answer": 0,
+    "explanation": "It prompted food and drug safety laws.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It prompted food and drug safety laws.",
+      "The Sherman Act was 1890.",
+      "The Dawes Act was 1887.",
+      "Kansas-Nebraska was 1854."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The Triangle Shirtwaist Fire (1911)",
+    "options": [
+      "resulted in weaker safety laws",
+      "spurred workplace safety and labor reform",
+      "ended the garment industry",
+      "had no policy impact"
+    ],
+    "answer": 1,
+    "explanation": "The factory fire galvanized safety and labor legislation.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It led to stronger, not weaker, safety rules.",
+      "The factory fire galvanized safety and labor legislation.",
+      "It did not end the industry.",
+      "It had significant impact."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The 16th, 17th, 18th, and 19th Amendments concerned, respectively,",
+    "options": [
+      "income tax, direct Senate election, Prohibition, women's suffrage",
+      "slavery, citizenship, voting, prohibition",
+      "free speech, arms, quartering, search",
+      "tariffs, banks, railroads, farms"
+    ],
+    "answer": 0,
+    "explanation": "Those are the Progressive-era amendments.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Those are the Progressive-era amendments.",
+      "Slavery/citizenship/voting were the Reconstruction amendments.",
+      "Those are the Bill of Rights.",
+      "Those are policy areas, not amendments."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The 19th Amendment (1920)",
+    "options": [
+      "abolished slavery",
+      "granted women the right to vote",
+      "banned alcohol",
+      "created the income tax"
+    ],
+    "answer": 1,
+    "explanation": "Women's suffrage was the 19th.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Slavery was the 13th.",
+      "Women's suffrage was the 19th.",
+      "Prohibition was the 18th.",
+      "Income tax was the 16th."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "Theodore Roosevelt's 'Square Deal' emphasized",
+    "options": [
+      "unregulated business",
+      "the three C's: control of corporations, consumer protection, conservation",
+      "expanding slavery",
+      "isolationism"
+    ],
+    "answer": 1,
+    "explanation": "His program centered on corporations, consumers, and conservation.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "He pushed regulation, not laissez-faire.",
+      "His program centered on corporations, consumers, and conservation.",
+      "Slavery was long abolished.",
+      "He was activist at home and abroad."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "Roosevelt's 'Big Stick' diplomacy relied on",
+    "options": [
+      "pure negotiation",
+      "naval power and the Roosevelt Corollary",
+      "total disarmament",
+      "withdrawal from Latin America"
+    ],
+    "answer": 1,
+    "explanation": "It emphasized naval strength and intervention in the hemisphere.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It used implied force, not pure talk.",
+      "It emphasized naval strength and intervention in the hemisphere.",
+      "It was the opposite of disarmament.",
+      "It increased intervention."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "Woodrow Wilson's foreign policy idealism is reflected in his",
+    "options": [
+      "Monroe Doctrine",
+      "Fourteen Points",
+      "Square Deal",
+      "New Deal"
+    ],
+    "answer": 1,
+    "explanation": "The Fourteen Points outlined a liberal postwar order.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Monroe Doctrine predated Wilson.",
+      "The Fourteen Points outlined a liberal postwar order.",
+      "The Square Deal was Roosevelt's.",
+      "The New Deal was FDR's."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The United States entered World War I in 1917 partly because of",
+    "options": [
+      "the bombing of Pearl Harbor",
+      "German unrestricted submarine warfare and the Zimmermann Telegram",
+      "the Soviet atomic bomb",
+      "the assassination of Lincoln"
+    ],
+    "answer": 1,
+    "explanation": "Submarine warfare and the Zimmermann note pushed the U.S. into WWI.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Pearl Harbor brought WWII entry.",
+      "Submarine warfare and the Zimmermann note pushed the U.S. into WWI.",
+      "The Soviet bomb was post-WWII.",
+      "Lincoln's assassination was 1865."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The Espionage and Sedition Acts (1917-1918)",
+    "options": [
+      "expanded wartime civil liberties",
+      "restricted dissent and speech during World War I",
+      "ended the draft",
+      "granted women the vote"
+    ],
+    "answer": 1,
+    "explanation": "They cracked down on antiwar speech and dissent.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They curtailed liberties, not expanded them.",
+      "They cracked down on antiwar speech and dissent.",
+      "The draft (Selective Service) continued.",
+      "Women's suffrage was the 19th Amendment."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "Schenck v. United States (1919) upheld",
+    "options": [
+      "unlimited free speech",
+      "limits on speech posing a 'clear and present danger'",
+      "school integration",
+      "the income tax"
+    ],
+    "answer": 1,
+    "explanation": "It upheld speech restrictions via the clear-and-present-danger test.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It allowed limits, not unlimited speech.",
+      "It upheld speech restrictions via the clear-and-present-danger test.",
+      "School integration was Brown (1954).",
+      "Income tax was the 16th Amendment."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The Senate's rejection of the Treaty of Versailles centered on U.S. opposition to",
+    "options": [
+      "German reparations alone",
+      "the League of Nations and entangling commitments",
+      "the Panama Canal",
+      "the Open Door Policy"
+    ],
+    "answer": 1,
+    "explanation": "Many senators feared the League would entangle the U.S. in wars.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Reparations were not the main U.S. sticking point.",
+      "Many senators feared the League would entangle the U.S. in wars.",
+      "The Panama Canal was separate.",
+      "The Open Door concerned China."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The First Red Scare (1919-1920) was fueled by fear of",
+    "options": [
+      "fascism",
+      "communism and anarchists after the Russian Revolution",
+      "the New Deal",
+      "slavery's expansion"
+    ],
+    "answer": 1,
+    "explanation": "Communism and anarchist violence sparked the scare.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Fascism rose later in Europe.",
+      "Communism and anarchist violence sparked the scare.",
+      "The New Deal came in the 1930s.",
+      "Slavery was abolished."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The Great Migration involved",
+    "options": [
+      "Native peoples moving west",
+      "African Americans moving from the South to northern cities",
+      "Puritans to New England",
+      "immigrants returning to Europe"
+    ],
+    "answer": 1,
+    "explanation": "Millions of African Americans moved north and west.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was a Black migration, not Native.",
+      "Millions of African Americans moved north and west.",
+      "Puritan migration was colonial.",
+      "It was internal U.S. migration."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The Harlem Renaissance was",
+    "options": [
+      "a political party",
+      "a flowering of African American art and literature",
+      "a labor union",
+      "a New Deal agency"
+    ],
+    "answer": 1,
+    "explanation": "It celebrated Black artistic and literary achievement.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was cultural, not a party.",
+      "It celebrated Black artistic and literary achievement.",
+      "It was not a union.",
+      "It was not a government agency."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The Scopes Trial (1925) highlighted tension between",
+    "options": [
+      "labor and management",
+      "religious fundamentalism and modern science",
+      "North and South",
+      "farmers and bankers"
+    ],
+    "answer": 1,
+    "explanation": "It pitted biblical literalism against teaching evolution.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was not a labor conflict.",
+      "It pitted biblical literalism against teaching evolution.",
+      "It was not a sectional conflict.",
+      "It was not about finance."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The stock market crash of 1929",
+    "options": [
+      "ended the Great Depression",
+      "helped trigger the Great Depression",
+      "had no economic effect",
+      "ended World War I"
+    ],
+    "answer": 1,
+    "explanation": "The crash deepened the economic collapse.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It helped cause, not end, the Depression.",
+      "The crash deepened the economic collapse.",
+      "Its effects were severe.",
+      "WWI ended in 1918."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "President Hoover's response to the Depression was widely criticized as",
+    "options": [
+      "excessively activist",
+      "too limited and reliant on voluntary measures",
+      "socialist",
+      "identical to FDR's"
+    ],
+    "answer": 1,
+    "explanation": "Critics found his response inadequate and indirect.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "He was seen as too passive, not activist.",
+      "Critics found his response inadequate and indirect.",
+      "He was not socialist.",
+      "FDR's approach was more expansive."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "Franklin D. Roosevelt's New Deal pursued the 'three R's' of",
+    "options": [
+      "relief, recovery, reform",
+      "roads, rails, and rivers",
+      "rights, rifles, and rationing",
+      "revenue, tariffs, and taxes"
+    ],
+    "answer": 0,
+    "explanation": "Those are the New Deal's goals.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Those are the New Deal's goals.",
+      "The others are not the New Deal framework.",
+      "Those are unrelated.",
+      "Those are fiscal instruments, not the 3 R's."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The Social Security Act (1935)",
+    "options": [
+      "ended the Depression",
+      "created old-age pensions and unemployment insurance",
+      "started WWII",
+      "repealed Prohibition"
+    ],
+    "answer": 1,
+    "explanation": "It established pensions and unemployment insurance.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It did not end the Depression.",
+      "It established pensions and unemployment insurance.",
+      "It was unrelated to WWII.",
+      "Prohibition repeal was 1933."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "Critics of the New Deal from the left, like Huey Long, argued it",
+    "options": [
+      "went too far",
+      "did not do enough to redistribute wealth",
+      "ended capitalism",
+      "caused the Depression"
+    ],
+    "answer": 1,
+    "explanation": "They demanded bolder wealth redistribution.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Left critics wanted more, not less.",
+      "They demanded bolder wealth redistribution.",
+      "They did not claim it ended capitalism.",
+      "They did not blame it for the Depression."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The Dust Bowl (1930s) led to",
+    "options": [
+      "urban factory growth",
+      "migration of 'Okies' from the Plains",
+      "the end of farming",
+      "the New Deal's end"
+    ],
+    "answer": 1,
+    "explanation": "Drought and erosion drove migration from the Plains.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was rural disaster, not urban growth.",
+      "Drought and erosion drove migration from the Plains.",
+      "Farming continued.",
+      "The New Deal continued."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The United States entered World War II after",
+    "options": [
+      "the sinking of the Lusitania",
+      "Japan's attack on Pearl Harbor (1941)",
+      "the Zimmermann Telegram",
+      "the Berlin Blockade"
+    ],
+    "answer": 1,
+    "explanation": "Pearl Harbor brought the U.S. into WWII.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Lusitania related to WWI.",
+      "Pearl Harbor brought the U.S. into WWII.",
+      "The Zimmermann note was WWI.",
+      "The Berlin Blockade was postwar."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "Executive Order 9066 (1942) authorized",
+    "options": [
+      "the Manhattan Project",
+      "internment of Japanese Americans",
+      "the D-Day invasion",
+      "women in combat roles"
+    ],
+    "answer": 1,
+    "explanation": "It led to Japanese American internment.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The Manhattan Project was the atomic program.",
+      "It led to Japanese American internment.",
+      "D-Day was a military operation.",
+      "It was not about combat roles."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "D-Day (June 6, 1944) was the Allied invasion of",
+    "options": [
+      "Japan",
+      "Normandy, France",
+      "Italy",
+      "North Africa"
+    ],
+    "answer": 1,
+    "explanation": "Allied forces landed at Normandy.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The invasion of Japan did not occur via D-Day.",
+      "Allied forces landed at Normandy.",
+      "Italy was invaded earlier.",
+      "North Africa was 1942-43."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The Manhattan Project developed",
+    "options": [
+      "radar",
+      "the atomic bomb",
+      "the television",
+      "penicillin"
+    ],
+    "answer": 1,
+    "explanation": "It produced the first atomic bombs.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Radar was developed separately.",
+      "It produced the first atomic bombs.",
+      "Television was unrelated.",
+      "Penicillin was a medical advance."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "President Truman justified using atomic bombs on Japan as a way to",
+    "options": [
+      "test new weapons",
+      "avoid a costly invasion of Japan",
+      "intimidate Germany",
+      "end the Holocaust directly"
+    ],
+    "answer": 1,
+    "explanation": "Avoiding invasion casualties was the stated rationale.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Testing was not the justification.",
+      "Avoiding invasion casualties was the stated rationale.",
+      "Germany had already surrendered.",
+      "The Holocaust ended with Germany's defeat."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "On the World War II home front, women's roles expanded through efforts like",
+    "options": [
+      "drafting women into combat",
+      "industrial work (e.g., 'Rosie the Riveter')",
+      "ending factory work",
+      "banning women's employment"
+    ],
+    "answer": 1,
+    "explanation": "Millions worked in wartime industry.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Women were not drafted into combat then.",
+      "Millions worked in wartime industry.",
+      "Factory work expanded, not ended.",
+      "Employment expanded."
+    ]
+  },
+  {
+    "period": 7,
+    "stem": "The Zoot Suit Riots (1943) reflected wartime tensions involving",
+    "options": [
+      "Black and white soldiers",
+      "Mexican American youths and servicemen",
+      "women shipbuilders",
+      "Japanese internees"
+    ],
+    "answer": 1,
+    "explanation": "Servicemen attacked Mexican American youths in Los Angeles.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They centered on Mexican Americans, not Black soldiers.",
+      "Servicemen attacked Mexican American youths in Los Angeles.",
+      "They did not involve women shipbuilders.",
+      "They were not about internees."
+    ]
   },
   {
     "period": 8,
-    "stem": "The policy of 'containment' is best defined as",
+    "stem": "The U.S. Cold War policy of 'containment' aimed to",
     "options": [
-      "using military force to overthrow communist governments",
-      "preventing the spread of communism abroad",
-      "negotiating arms-limitation treaties only",
-      "isolating the United States from foreign conflicts"
+      "overthrow the Soviet government directly",
+      "prevent the spread of communism",
+      "annex Eastern Europe",
+      "withdraw from world affairs"
     ],
     "answer": 1,
-    "explanation": "Containment, formalized in the Truman Doctrine, aimed to stop communism's expansion without direct war where possible.",
-    "reviewStatus": "seed"
+    "explanation": "It sought to block communism's expansion.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It did not seek direct overthrow by war.",
+      "It sought to block communism's expansion.",
+      "It did not aim to annex territory.",
+      "It was activist, not isolationist."
+    ]
   },
   {
     "period": 8,
-    "stem": "Brown v. Board of Education (1954) is significant because it",
+    "stem": "The Truman Doctrine (1947)",
     "options": [
-      "upheld segregation in public schools",
-      "overturned 'separate but equal' in public schools",
-      "legalized interracial marriage",
-      "ended the poll tax"
+      "promised aid to nations resisting communist takeover",
+      "ended the Cold War",
+      "created NATO",
+      "withdrew troops from Europe"
+    ],
+    "answer": 0,
+    "explanation": "It pledged support to anti-communist governments.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It pledged support to anti-communist governments.",
+      "It did not end the Cold War.",
+      "NATO was formed in 1949.",
+      "It did not withdraw troops."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The Marshall Plan (1948)",
+    "options": [
+      "armed anti-communist rebels",
+      "provided economic aid to rebuild Western Europe",
+      "ended the Korean War",
+      "built the Berlin Wall"
     ],
     "answer": 1,
-    "explanation": "Brown unanimously struck down school segregation, energizing the Civil Rights Movement.",
-    "reviewStatus": "seed"
+    "explanation": "It rebuilt Western Europe to resist communism.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was economic, not military arming.",
+      "It rebuilt Western Europe to resist communism.",
+      "It did not concern Korea.",
+      "The Berlin Wall went up in 1961."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "NATO, formed in 1949, was a",
+    "options": [
+      "trade agreement",
+      "collective-security alliance of Western nations",
+      "Soviet bloc pact",
+      "neutral organization"
+    ],
+    "answer": 1,
+    "explanation": "Members pledged mutual defense against attack.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was a military alliance, not a trade pact.",
+      "Members pledged mutual defense against attack.",
+      "The Soviet counterpart was the Warsaw Pact.",
+      "It was not neutral."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The Korean War (1950-1953)",
+    "options": [
+      "ended in a clear U.S. victory",
+      "ended in an armistice preserving a divided Korea",
+      "unified Korea under the South",
+      "was a Soviet invasion of Japan"
+    ],
+    "answer": 1,
+    "explanation": "Fighting ended in armistice, leaving Korea divided.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "There was no clear victory.",
+      "Fighting ended in armistice, leaving Korea divided.",
+      "Korea was not unified.",
+      "It was North vs. South, not a Soviet invasion of Japan."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The Second Red Scare / McCarthyism of the early 1950s involved",
+    "options": [
+      "expanding civil liberties",
+      "unfounded accusations of communist infiltration",
+      "ending the Cold War",
+      "legalizing the Communist Party"
+    ],
+    "answer": 1,
+    "explanation": "Senator McCarthy and others made sweeping accusations.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It narrowed liberties, not expanded them.",
+      "Senator McCarthy and others made sweeping accusations.",
+      "It intensified the Cold War at home.",
+      "It did not legalize the Party."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "Brown v. Board of Education (1954)",
+    "options": [
+      "upheld 'separate but equal'",
+      "declared racial segregation in public schools unconstitutional",
+      "ended the Cold War",
+      "guaranteed women's suffrage"
+    ],
+    "answer": 1,
+    "explanation": "It struck down school segregation.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It overturned separate but equal.",
+      "It struck down school segregation.",
+      "It was unrelated to the Cold War.",
+      "Women's suffrage was the 19th Amendment."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The Montgomery Bus Boycott (1955-56)",
+    "options": [
+      "achieved nothing",
+      "helped end bus segregation and elevated Martin Luther King Jr.",
+      "started the Korean War",
+      "was a labor strike"
+    ],
+    "answer": 1,
+    "explanation": "It brought MLK to prominence.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It succeeded in desegregating buses.",
+      "It brought MLK to prominence.",
+      "It was unrelated to Korea.",
+      "It was a civil rights boycott."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "Martin Luther King Jr.'s approach to civil rights emphasized",
+    "options": [
+      "armed rebellion",
+      "nonviolent civil disobedience",
+      "separatism",
+      "legal segregation"
+    ],
+    "answer": 1,
+    "explanation": "He championed nonviolent protest.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "He rejected armed rebellion.",
+      "He championed nonviolent protest.",
+      "He opposed separatism.",
+      "He fought segregation."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The Civil Rights Act of 1964",
+    "options": [
+      "guaranteed the vote regardless of race",
+      "banned discrimination based on race, color, religion, sex, or national origin",
+      "ended immigration",
+      "created Medicare"
+    ],
+    "answer": 1,
+    "explanation": "It outlawed segregation and employment discrimination.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Voting was the 1965 Act.",
+      "It outlawed segregation and employment discrimination.",
+      "It did not end immigration.",
+      "Medicare came in 1965."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The Voting Rights Act of 1965",
+    "options": [
+      "ended school segregation",
+      "protected Black voting by banning discriminatory barriers",
+      "gave women the vote",
+      "repealed the income tax"
+    ],
+    "answer": 1,
+    "explanation": "It targeted voting discrimination like literacy tests.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "School segregation was Brown (1954).",
+      "It targeted voting discrimination like literacy tests.",
+      "Women's suffrage was 1920.",
+      "It was unrelated to income tax."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The Gulf of Tonkin Resolution (1964)",
+    "options": [
+      "declared war formally",
+      "gave President Johnson broad military authority in Vietnam",
+      "ended the Vietnam War",
+      "withdrew all U.S. troops"
+    ],
+    "answer": 1,
+    "explanation": "It authorized expanded military action.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was not a formal declaration of war.",
+      "It authorized expanded military action.",
+      "It escalated the war.",
+      "Troops were not withdrawn then."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The Tet Offensive (1968)",
+    "options": [
+      "ended the Vietnam War immediately",
+      "turned U.S. public opinion further against the war",
+      "was a U.S. invasion of China",
+      "unified Vietnam peacefully"
+    ],
+    "answer": 1,
+    "explanation": "Though a military failure for the offensive, it eroded U.S. support.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The war continued for years.",
+      "Though a military failure for the offensive, it eroded U.S. support.",
+      "It was not an invasion of China.",
+      "It did not unify Vietnam peacefully."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "Lyndon Johnson's Great Society aimed to",
+    "options": [
+      "cut social spending",
+      "expand social welfare and end poverty",
+      "end public education",
+      "deregulate industry"
+    ],
+    "answer": 1,
+    "explanation": "It created Medicare, Medicaid, and anti-poverty programs.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It expanded, not cut, spending.",
+      "It created Medicare, Medicaid, and anti-poverty programs.",
+      "It supported education.",
+      "It increased regulation."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "Medicare and Medicaid (1965) provided",
+    "options": [
+      "health coverage for the elderly and the poor",
+      "free college for all",
+      "housing subsidies only",
+      "veterans' bonuses"
+    ],
+    "answer": 0,
+    "explanation": "They are health programs for elderly and poor.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They are health programs for elderly and poor.",
+      "They were not about college.",
+      "They were broader than housing.",
+      "They were not veterans' bonuses."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The counterculture of the 1960s is associated with",
+    "options": [
+      "corporate conformity",
+      "opposition to established norms and the Vietnam War",
+      "support for segregation",
+      "the New Deal"
+    ],
+    "answer": 1,
+    "explanation": "It challenged norms, war, and traditional authority.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It rejected conformity.",
+      "It challenged norms, war, and traditional authority.",
+      "It opposed segregation.",
+      "It was post-New Deal."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The New Left and student protests (e.g., SDS) focused on",
+    "options": [
+      "expanding nuclear arms",
+      "democratic participation, civil rights, and opposing the war",
+      "defending segregation",
+      "ending unions"
+    ],
+    "answer": 1,
+    "explanation": "They demanded participation, rights, and peace.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They opposed arms escalation.",
+      "They demanded participation, rights, and peace.",
+      "They supported civil rights.",
+      "They did not oppose unions."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The Stonewall uprising (1969) is a landmark in",
+    "options": [
+      "the labor movement",
+      "the gay rights movement",
+      "the women's suffrage movement",
+      "the temperance movement"
+    ],
+    "answer": 1,
+    "explanation": "It sparked modern LGBTQ activism.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was not a labor event.",
+      "It sparked modern LGBTQ activism.",
+      "Women's suffrage was earlier.",
+      "It was unrelated to temperance."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "Betty Friedan's The Feminine Mystique (1963) criticized",
+    "options": [
+      "working women",
+      "the limited, domestic ideal for women",
+      "the civil rights movement",
+      "the Vietnam War"
+    ],
+    "answer": 1,
+    "explanation": "It challenged the restrictive suburban housewife ideal.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It defended women's broader aspirations.",
+      "It challenged the restrictive suburban housewife ideal.",
+      "It was not about civil rights.",
+      "It was not about Vietnam."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "Title IX (1972) prohibited sex discrimination in",
+    "options": [
+      "voting",
+      "federally funded education programs",
+      "employment only",
+      "the military draft"
+    ],
+    "answer": 1,
+    "explanation": "It barred sex discrimination in education, expanding women's athletics.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Voting was the 19th Amendment.",
+      "It barred sex discrimination in education, expanding women's athletics.",
+      "Employment was covered by the 1964 Act.",
+      "It was not about the draft."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "Roe v. Wade (1973)",
+    "options": [
+      "banned abortion nationwide",
+      "established a constitutional right to abortion",
+      "ended segregation",
+      "created Medicare"
+    ],
+    "answer": 1,
+    "explanation": "It recognized abortion rights.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It protected, not banned, abortion (until overturned in 2022).",
+      "It recognized abortion rights.",
+      "Segregation was Brown.",
+      "Medicare was 1965."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "Détente under Nixon referred to",
+    "options": [
+      "all-out war with the Soviets",
+      "easing of Cold War tensions with the Soviet Union and China",
+      "ending NATO",
+      "withdrawing from Europe"
+    ],
+    "answer": 1,
+    "explanation": "It reduced tensions via arms talks and diplomacy.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was relaxation, not war.",
+      "It reduced tensions via arms talks and diplomacy.",
+      "It kept NATO.",
+      "It did not withdraw from Europe."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The Watergate scandal led to",
+    "options": [
+      "Nixon's reelection unopposed",
+      "the resignation of President Nixon",
+      "the end of the Cold War",
+      "the Vietnam War"
+    ],
+    "answer": 1,
+    "explanation": "Facing impeachment, Nixon resigned.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "He won 1972 but then resigned in 1974.",
+      "Facing impeachment, Nixon resigned.",
+      "The Cold War continued.",
+      "Watergate was unrelated to Vietnam's start."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The 1973 OPEC oil embargo caused",
+    "options": [
+      "a permanent end to energy shortages",
+      "an energy crisis and inflation in the United States",
+      "the Great Depression",
+      "the Vietnam ceasefire"
+    ],
+    "answer": 1,
+    "explanation": "Oil shocks produced inflation and recession.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It caused shortages, not ended them.",
+      "Oil shocks produced inflation and recession.",
+      "The Depression was the 1930s.",
+      "It was unrelated to Vietnam's ceasefire."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The Camp David Accords (1978), brokered by Carter, were between",
+    "options": [
+      "the U.S. and the Soviet Union",
+      "Egypt and Israel",
+      "China and Taiwan",
+      "North and South Korea"
+    ],
+    "answer": 1,
+    "explanation": "They produced an Egypt-Israel peace framework.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They concerned the Middle East, not the Soviets.",
+      "They produced an Egypt-Israel peace framework.",
+      "They did not concern China/Taiwan.",
+      "They were not about Korea."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The Iranian hostage crisis (1979-81)",
+    "options": [
+      "ended the Cold War",
+      "weakened Carter's presidency",
+      "started the Korean War",
+      "created NATO"
+    ],
+    "answer": 1,
+    "explanation": "The prolonged crisis hurt Carter politically.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It did not end the Cold War.",
+      "The prolonged crisis hurt Carter politically.",
+      "Korea was earlier.",
+      "NATO was 1949."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The 'Sun Belt' shift in the postwar era involved",
+    "options": [
+      "population movement to the South and West",
+      "decline of suburbs",
+      "return to farms",
+      "industrial decline everywhere"
+    ],
+    "answer": 0,
+    "explanation": "Population moved to the South and West.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Population moved to the South and West.",
+      "Suburbs grew, not declined.",
+      "It was urban/suburban, not back to farms.",
+      "Industry shifted, not declined everywhere."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The rise of conservatism in the late 1970s was fueled partly by",
+    "options": [
+      "expansion of the welfare state",
+      "evangelical activism and dissatisfaction with liberal policies",
+      "support for higher taxes",
+      "opposition to the military"
+    ],
+    "answer": 1,
+    "explanation": "Religious and political backlash fueled the New Right.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Conservatives opposed welfare-state expansion.",
+      "Religious and political backlash fueled the New Right.",
+      "They generally opposed higher taxes.",
+      "They often supported a strong military."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "Affirmative action policies of this era sought to",
+    "options": [
+      "end all immigration",
+      "remedy past discrimination in employment and education",
+      "ban unions",
+      "segregate schools"
+    ],
+    "answer": 1,
+    "explanation": "They aimed to increase minority and women's opportunities.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They were not about immigration.",
+      "They aimed to increase minority and women's opportunities.",
+      "They were not anti-union.",
+      "They sought integration, not segregation."
+    ]
+  },
+  {
+    "period": 8,
+    "stem": "The Berlin Blockade and Airlift (1948-49) was an early Cold War crisis over",
+    "options": [
+      "Korea",
+      "West Berlin",
+      "Cuba",
+      "Vietnam"
+    ],
+    "answer": 1,
+    "explanation": "The Soviets blockaded West Berlin; the Allies airlifted supplies.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Korea was a separate conflict.",
+      "The Soviets blockaded West Berlin; the Allies airlifted supplies.",
+      "Cuba came later.",
+      "Vietnam was later."
+    ]
   },
   {
     "period": 9,
-    "stem": "Supply-side economics, as practiced under Reagan, relied primarily on",
+    "stem": "Ronald Reagan's economic program relied chiefly on",
     "options": [
-      "increased government spending on social programs",
-      "tax cuts and deregulation to stimulate investment",
+      "expanded federal welfare",
+      "tax cuts, deregulation, and supply-side theory",
       "wage and price controls",
-      "expanding the federal welfare state"
+      "nationalizing industry"
     ],
     "answer": 1,
-    "explanation": "Reagan's supply-side approach cut taxes and regulation, expecting growth to 'trickle down.'",
-    "reviewStatus": "seed"
+    "explanation": "Supply-side policy used tax cuts and deregulation.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "He cut welfare-state growth, not expanded it.",
+      "Supply-side policy used tax cuts and deregulation.",
+      "He ended, not imposed, price controls.",
+      "He did not nationalize industry."
+    ]
   },
   {
     "period": 9,
-    "stem": "The immediate U.S. response to the September 11, 2001 attacks included",
+    "stem": " 'Supply-side' economics predicted that tax cuts would",
+    "options": [
+      "reduce government revenue permanently with no growth",
+      "stimulate investment and overall economic growth",
+      "end all inflation immediately",
+      "abolish the deficit at once"
+    ],
+    "answer": 1,
+    "explanation": "It held that cuts would spur investment and growth.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It predicted growth offsetting some revenue loss.",
+      "It held that cuts would spur investment and growth.",
+      "It did not claim to end inflation immediately.",
+      "Deficits actually rose in the 1980s."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The 'Reagan coalition' drew strong support from",
+    "options": [
+      "labor unions",
+      "social conservatives and free-market advocates",
+      "environmentalists",
+      "antiwar activists"
+    ],
+    "answer": 1,
+    "explanation": "Conservatives and free-marketers formed his coalition.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Unions were more Democratic.",
+      "Conservatives and free-marketers formed his coalition.",
+      "Environmentalists were not his base.",
+      "He built up the military."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The Religious (Christian) Right became politically active to oppose",
+    "options": [
+      "tax cuts",
+      "liberal social changes such as abortion and school prayer rulings",
+      "the military",
+      "free markets"
+    ],
+    "answer": 1,
+    "explanation": "They mobilized against perceived moral decline.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Tax cuts were not their target.",
+      "They mobilized against perceived moral decline.",
+      "They often supported a strong military.",
+      "They favored free markets."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The Iran-Contra affair involved",
+    "options": [
+      "U.S. arms sales to Iran to fund Nicaraguan Contras",
+      "the invasion of Iraq",
+      "the NAFTA vote",
+      "the 9/11 response"
+    ],
+    "answer": 0,
+    "explanation": "Secret arms sales funded the Contras, scandalizing the administration.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Secret arms sales funded the Contras, scandalizing the administration.",
+      "It was not the Iraq invasion.",
+      "It was unrelated to NAFTA.",
+      "It predated 9/11."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "Mikhail Gorbachev's policies of glasnost and perestroika in the Soviet Union contributed to",
+    "options": [
+      "a stronger Soviet bloc",
+      "the end of the Cold War and the USSR's collapse",
+      "the Korean War",
+      "the Vietnam War"
+    ],
+    "answer": 1,
+    "explanation": "Openness and restructuring hastened the Soviet collapse.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They weakened, not strengthened, the bloc.",
+      "Openness and restructuring hastened the Soviet collapse.",
+      "They were unrelated to Korea.",
+      "They were unrelated to Vietnam."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The fall of the Berlin Wall (1989) symbolized",
+    "options": [
+      "the start of the Cold War",
+      "the collapse of communist control in Eastern Europe",
+      "German reunification under communism",
+      "the founding of NATO"
+    ],
+    "answer": 1,
+    "explanation": "It represented communism's collapse in the East.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It marked the Cold War's end, not start.",
+      "It represented communism's collapse in the East.",
+      "Germany reunified as a democracy.",
+      "NATO was founded in 1949."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The Persian Gulf War (1991)",
+    "options": [
+      "toppled Saddam Hussein's regime",
+      "drove Iraqi forces from Kuwait",
+      "annexed Iraq",
+      "ended the Cold War"
+    ],
+    "answer": 1,
+    "explanation": "A U.S.-led coalition expelled Iraq from Kuwait.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Saddam stayed in power until 2003.",
+      "A U.S.-led coalition expelled Iraq from Kuwait.",
+      "Iraq was not annexed.",
+      "The Cold War had already ended."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "NAFTA (1994) was designed to",
+    "options": [
+      "raise tariffs among members",
+      "reduce trade barriers among the U.S., Canada, and Mexico",
+      "create a single currency",
+      "end all immigration"
+    ],
+    "answer": 1,
+    "explanation": "It created a free-trade zone in North America.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It lowered, not raised, barriers.",
+      "It created a free-trade zone in North America.",
+      "It did not create a currency.",
+      "It did not end immigration."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "Globalization in the late 20th century was marked by",
+    "options": [
+      "rising tariffs worldwide",
+      "expanded international trade, finance, and supply chains",
+      "decline of the internet",
+      "isolationism"
+    ],
+    "answer": 1,
+    "explanation": "Trade, finance, and production became globally integrated.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Tariffs generally fell.",
+      "Trade, finance, and production became globally integrated.",
+      "The internet expanded rapidly.",
+      "It was the opposite of isolationism."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The September 11, 2001 attacks were carried out by",
+    "options": [
+      "a foreign state's army",
+      "the al-Qaeda terrorist network",
+      "domestic labor unions",
+      "Soviet forces"
+    ],
+    "answer": 1,
+    "explanation": "Al-Qaeda carried out the attacks.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They were non-state terrorism, not an army.",
+      "Al-Qaeda carried out the attacks.",
+      "They were not labor-related.",
+      "The Soviet Union had dissolved."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The immediate U.S. response to 9/11 included",
     "options": [
       "entry into World War II",
-      "the wars in Afghanistan and the Patriot Act",
-      "ratification of NAFTA",
-      "the Affordable Care Act"
+      "the invasion of Afghanistan and the Patriot Act",
+      "ratifying NAFTA",
+      "creating Medicare"
     ],
     "answer": 1,
-    "explanation": "9/11 prompted the invasion of Afghanistan, the Patriot Act, and the broader War on Terror.",
-    "reviewStatus": "seed"
+    "explanation": "The U.S. invaded Afghanistan and passed the Patriot Act.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "WWII was 1941.",
+      "The U.S. invaded Afghanistan and passed the Patriot Act.",
+      "NAFTA was 1994.",
+      "Medicare was 1965."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The Patriot Act (2001)",
+    "options": [
+      "expanded civil liberties",
+      "expanded government surveillance powers to fight terrorism",
+      "ended the military",
+      "lowered taxes"
+    ],
+    "answer": 1,
+    "explanation": "It broadened surveillance and investigative tools.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It traded some liberties for security powers.",
+      "It broadened surveillance and investigative tools.",
+      "It did not end the military.",
+      "It was not a tax measure."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The U.S. wars in Afghanistan and Iraq were part of the broader",
+    "options": [
+      "New Deal",
+      "War on Terror",
+      "Marshall Plan",
+      "Square Deal"
+    ],
+    "answer": 1,
+    "explanation": "They were framed within the War on Terror.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The New Deal was the 1930s.",
+      "They were framed within the War on Terror.",
+      "The Marshall Plan was post-WWII Europe.",
+      "The Square Deal was Theodore Roosevelt's."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The 2008 financial crisis (Great Recession) was triggered largely by",
+    "options": [
+      "a stock crash alone",
+      "the collapse of a housing and subprime-mortgage bubble",
+      "a foreign war",
+      "a labor strike"
+    ],
+    "answer": 1,
+    "explanation": "Subprime mortgage failures cascaded through finance.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Housing finance, not just stocks, was central.",
+      "Subprime mortgage failures cascaded through finance.",
+      "It was not caused by war.",
+      "It was not a strike."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The Affordable Care Act ('Obamacare,' 2010)",
+    "options": [
+      "abolished Medicare",
+      "expanded health insurance coverage",
+      "ended Medicaid",
+      "outlawed private insurance"
+    ],
+    "answer": 1,
+    "explanation": "It broadened coverage via mandates and exchanges.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It worked alongside Medicare.",
+      "It broadened coverage via mandates and exchanges.",
+      "It expanded, not ended, Medicaid.",
+      "It regulated, not outlawed, private insurance."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The immigration debate of the 2000s-2010s centered partly on",
+    "options": [
+      "ending all immigration",
+      "undocumented immigrants, border security, and 'DREAMers'",
+      "abolishing the military",
+      "repealing the income tax"
+    ],
+    "answer": 1,
+    "explanation": "Undocumented migration and DACA were central issues.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was about policy, not ending immigration.",
+      "Undocumented migration and DACA were central issues.",
+      "It was unrelated to the military.",
+      "It was not about income tax."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The Tea Party movement (2009-) advocated",
+    "options": [
+      "higher taxes and bigger government",
+      "lower taxes and limited government",
+      "expanding welfare",
+      "nationalizing banks"
+    ],
+    "answer": 1,
+    "explanation": "It pushed fiscal conservatism and limited government.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It opposed higher taxes and big government.",
+      "It pushed fiscal conservatism and limited government.",
+      "It opposed welfare expansion.",
+      "It opposed nationalization."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "Obergefell v. Hodges (2015)",
+    "options": [
+      "banned same-sex marriage",
+      "legalized same-sex marriage nationwide",
+      "ended segregation",
+      "created Medicare"
+    ],
+    "answer": 1,
+    "explanation": "It established a nationwide right to same-sex marriage.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It recognized, not banned, same-sex marriage.",
+      "It established a nationwide right to same-sex marriage.",
+      "Segregation was Brown.",
+      "Medicare was 1965."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The Black Lives Matter movement drew national attention to",
+    "options": [
+      "tax policy",
+      "police violence and racial injustice",
+      "trade tariffs",
+      "school prayer"
+    ],
+    "answer": 1,
+    "explanation": "It protested policing and systemic racism.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was not about taxes.",
+      "It protested policing and systemic racism.",
+      "It was not about tariffs.",
+      "It was not about school prayer."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The COVID-19 pandemic (2020) caused",
+    "options": [
+      "immediate economic boom",
+      "global public-health crisis and economic disruption",
+      "the end of the internet",
+      "reunification of Korea"
+    ],
+    "answer": 1,
+    "explanation": "It triggered health and economic crises.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It caused recession, not boom.",
+      "It triggered health and economic crises.",
+      "It expanded internet use.",
+      "It was unrelated to Korea."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "Social media in the 21st century has contributed to",
+    "options": [
+      "decline of political polarization",
+      "new forms of communication, mobilization, and polarization",
+      "the end of news",
+      "the collapse of trade"
+    ],
+    "answer": 1,
+    "explanation": "It reshaped communication, activism, and division.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Polarization arguably increased.",
+      "It reshaped communication, activism, and division.",
+      "News persisted in new forms.",
+      "Trade continued."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "Climate change emerged as a major political issue involving debates over",
+    "options": [
+      "school curricula",
+      "energy policy and environmental regulation",
+      "the gold standard",
+      "military ranks"
+    ],
+    "answer": 1,
+    "explanation": "Energy use and emissions regulation were central.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It was not about curricula.",
+      "Energy use and emissions regulation were central.",
+      "It was not about the gold standard.",
+      "It was unrelated to military ranks."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The end of the Cold War led some to hope for a",
+    "options": [
+      " 'peace dividend' reducing military spending",
+      "permanent U.S.-Soviet conflict",
+      "return to isolationism",
+      "new world empire"
+    ],
+    "answer": 0,
+    "explanation": "A 'peace dividend' was widely anticipated.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "A 'peace dividend' was widely anticipated.",
+      "Conflict with the USSR ended.",
+      "The U.S. stayed globally engaged.",
+      "It was not an imperial project."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The rise of the personal computer and internet in the 1990s-2000s",
+    "options": [
+      "had little economic effect",
+      "drove an information-economy boom and social change",
+      "ended manufacturing",
+      "caused the Great Depression"
+    ],
+    "answer": 1,
+    "explanation": "They fueled the tech economy and transformed society.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Their economic impact was enormous.",
+      "They fueled the tech economy and transformed society.",
+      "Manufacturing persisted.",
+      "The Depression was the 1930s."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "Partisan polarization in recent decades refers to",
+    "options": [
+      "growing cooperation between parties",
+      "growing ideological divide between the major parties",
+      "the end of elections",
+      "a one-party state"
+    ],
+    "answer": 1,
+    "explanation": "The parties grew further apart ideologically.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It means less cooperation.",
+      "The parties grew further apart ideologically.",
+      "Elections continued.",
+      "Two parties remained competitive."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The 'gig economy' refers to",
+    "options": [
+      "stable lifelong factory jobs",
+      "short-term, freelance, and app-based work",
+      "government employment",
+      "agricultural labor only"
+    ],
+    "answer": 1,
+    "explanation": "It centers on freelance and platform-based work.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "It is the opposite of stable factory jobs.",
+      "It centers on freelance and platform-based work.",
+      "It is not government employment.",
+      "It is not only agricultural."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "Debates over the federal debt in recent decades concern",
+    "options": [
+      "the design of the flag",
+      "spending, taxes, and long-term fiscal sustainability",
+      "state birds",
+      "military uniforms"
+    ],
+    "answer": 1,
+    "explanation": "They involve spending, taxes, and debt sustainability.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "They are fiscal, not symbolic.",
+      "They involve spending, taxes, and debt sustainability.",
+      "They are not about symbols.",
+      "They are not about uniforms."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "Which best describes U.S. foreign policy since the Cold War?",
+    "options": [
+      "Complete isolation from world affairs",
+      "Continued global engagement with debates over its scope",
+      "Permanent control of Europe",
+      "Withdrawal from all trade"
+    ],
+    "answer": 1,
+    "explanation": "It stayed globally active amid debate over intervention.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "The U.S. remained engaged, not isolated.",
+      "It stayed globally active amid debate over intervention.",
+      "It did not control Europe.",
+      "It expanded trade."
+    ]
+  },
+  {
+    "period": 9,
+    "stem": "The Supreme Court's shifting composition in the 21st century has influenced debates over",
+    "options": [
+      "only economic tariffs",
+      "rights, abortion, guns, and federal regulatory power",
+      "the names of states",
+      "the capital's location"
+    ],
+    "answer": 1,
+    "explanation": "It shapes major rights and regulatory disputes.",
+    "reviewStatus": "seed",
+    "optionExplanations": [
+      "Its impact extends well beyond tariffs.",
+      "It shapes major rights and regulatory disputes.",
+      "It does not concern state names.",
+      "It does not concern the capital."
+    ]
   }
 ]

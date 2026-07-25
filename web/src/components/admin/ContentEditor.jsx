@@ -120,7 +120,7 @@ export default function ContentEditor({ type, label }) {
   return (
     <div className="grid gap-4 lg:grid-cols-2">
       {/* List */}
-      <section className="rounded-xl border border-ink-200 bg-white p-4 shadow-sm">
+      <section className="rounded-xl border border-ink-200 bg-surface p-4 shadow-sm">
         <div className="mb-3 flex items-center justify-between gap-2">
           <h2 className="font-serif text-lg font-bold text-ink-900">
             {label}{" "}
@@ -169,7 +169,7 @@ export default function ContentEditor({ type, label }) {
       </section>
 
       {/* Form */}
-      <section className="rounded-xl border border-ink-200 bg-white p-4 shadow-sm">
+      <section className="rounded-xl border border-ink-200 bg-surface p-4 shadow-sm">
         <h2 className="mb-3 font-serif text-lg font-bold text-ink-900">
           {selectedId ? "Edit record" : "New record"}
         </h2>

@@ -1,14 +1,17 @@
 # Deployment & Installation Guide — APUSH Interactive Atlas
 
-Step-by-step instructions to **install locally, verify, build, and deploy** the
-APUSH Interactive Atlas. The app is a static export (no server, no database),
-so it can be hosted almost anywhere.
+The Atlas is now a **server-backed Next.js app**: it uses a SQLite database,
+JWT session cookies, and live admin CRUD/analytics. That means it runs as a
+Node server (not a folder of static files), and you deploy it to a host that
+runs Node and has a persistent filesystem for the database.
 
-> Short version (if you just want to run it):
+> Short version (local dev):
 > ```bash
 > cd web
+> cp .env.example .env.local     # then edit .env.local
 > npm install
-> npm run dev          # http://localhost:3000
+> npm run seed                   # create the SQLite DB + bootstrap admin
+> npm run dev                    # http://localhost:3000
 > ```
 
 ---
@@ -17,252 +20,261 @@ so it can be hosted almost anywhere.
 
 | Tool | Version | Check |
 | --- | --- | --- |
-| **Node.js** | 18.17+ (20 LTS recommended) | `node -v` |
+| **Node.js** | 18.17+ (20 LTS or 22 LTS recommended) | `node -v` |
 | **npm** | 9+ (comes with Node) | `npm -v` |
-| Python 3 | only if you want to regenerate the JSON data | `python3 -V` |
+| Python 3 | only to regenerate/enrich the seed data | `python3 -V` |
 | Git | for cloning / deploying from a repo | `git -v` |
 
-You do **not** need Docker, a database, or any API keys.
+You do **not** need Docker or an external database — SQLite is bundled. (For
+serverless hosts like Vercel, see [Option D](#option-d--serverless-vercel--etc) —
+you'll swap to Postgres there because serverless has no persistent filesystem.)
+
+All commands below run from the **`web/`** directory.
 
 ---
 
 ## 1. Get the code
-
-If you received a folder, just `cd` into it. From a Git repository:
 
 ```bash
 git clone <your-repo-url> apush-atlas
 cd apush-atlas/web
 ```
 
-All commands below run from the **`web/`** directory.
+---
+
+## 2. Configure environment
+
+```bash
+cp .env.example .env.local
+```
+
+Edit **`.env.local`** (it is gitignored — never commit real secrets):
+
+| Var | Purpose |
+| --- | --- |
+| `AUTH_SECRET` | Secret used to sign session JWTs. **Generate a strong value:** `openssl rand -base64 48` |
+| `BOOTSTRAP_ADMIN_EMAIL` | Email that becomes the first admin on seed (default `teacher@apush.edu`). |
+| `BOOTSTRAP_ADMIN_PASSWORD` | **Dev only.** If set, the bootstrap admin gets this password immediately so you can sign in without the claim-invite flow. **Unset in production.** |
+| `DB_PATH` | SQLite file path. Default `<repo>/.data/apush.db`. In production, point this at a file on a **persistent volume**. |
 
 ---
 
-## 2. Install dependencies
+## 3. Install, seed, and run
 
 ```bash
 npm install
+npm run seed      # creates the DB, loads all content, creates the bootstrap admin
+npm run dev       # http://localhost:3000
 ```
-
-This installs Next.js, React, Tailwind, and Leaflet (~100 packages).
-
-> **If the npm registry is flaky** (`EIDLETIMEOUT` / `ECONNRESET`), retry, or
-> install from cache with `npm install --prefer-offline --no-audit --no-fund`.
-
-> **Security note:** the project pins `next@14.2.5`, which has an advisory. When
-> your network is healthy, upgrade with `npm install next@14.2.35` (or the
-> latest `14.2.x`) and re-run the checks in step 4.
-
----
-
-## 3. Run the dev server
-
-```bash
-npm run dev
-```
-
-Open **<http://localhost:3000>**. The site hot-reloads as you edit.
 
 ### Sign in (invite-only)
 
-Click **Sign in** (top right) and use one of the seeded invites:
+The site is **invite-only**: every visitor must sign in. Open **/login**:
 
-| Email | Role |
-| --- | --- |
-| `teacher@apush.edu` | admin (full access + admin panel) |
-| `contributor@apush.edu` | contributor |
-| `student@apush.edu` | reader |
-| `demo@apush.edu` | reader |
+- If you set `BOOTSTRAP_ADMIN_PASSWORD`, sign in with the bootstrap admin email + that password.
+- Otherwise choose **Claim invite**, enter the bootstrap admin email, and set a password.
 
-Learning content (atlas, periods, flashcards, FRQ, quizzes) is viewable
-without signing in by default; the admin panel is admin-only.
+The bootstrap user has role **admin** and can invite others from **/admin → Users**.
+New invites choose their own password via the same Claim-invite flow.
+
+> Demo accounts seeded by default: `teacher@apush.edu` (admin), `student@apush.edu`
+> and `demo@apush.edu` (guests). Change these in production.
 
 ---
 
 ## 4. Verify (run before every deploy)
 
-These four commands confirm the code and data are correct:
-
 ```bash
-npm run validate:data   # 1. check every data record's schema (0 errors expected)
-npm run test:filters    # 2. unit tests for the atlas filtering (10 passing)
-npm run build           # 3. production build -> generates ./out (see step 5)
-npm run lint            # 4. (optional) lint
+npm run validate:data   # data schema (0 errors expected)
+npm run test:filters    # atlas filtering unit tests (10 passing)
+npm run build           # production build (Node server mode)
 ```
 
-Expected output:
+Expected:
 
 - `validate:data` → `data validation passed ✅`
 - `test:filters` → `ℹ pass 10  ℹ fail 0`
-- `build` → `✓ Generating static pages (10/10)` and a route table
+- `build` → `✓ Compiled successfully` and a route table with `ƒ (Dynamic)` API routes and `ƒ Middleware`
 
-If any of these fails, fix it before deploying — do not deploy a red build.
+If any fail, fix it before deploying — never deploy a red build.
 
 ---
 
-## 5. Build the production site
+## 5. Build & run the production server
 
 ```bash
 npm run build
+npm run start                 # serves on http://localhost:3000 (or $PORT)
 ```
 
-This creates a fully static site in **`web/out/`** (configured via
-`output: "export"` in `next.config.mjs`). That folder is your deployable
-artifact — pure HTML/CSS/JS that any static host can serve.
-
-Preview the built site locally:
-
-```bash
-npx serve out          # then open the printed URL
-# or:
-python3 -m http.server --directory out 8000
-```
+`PORT=3137 npm run start` runs it on a custom port. The build is a Node app
+(no `out/` folder — that was the old static-export mode).
 
 ---
 
-## 6. Deploy (pick one)
+## 6. Deploy
 
-All options serve the same `out/` folder. Pick whichever you prefer.
+Pick a host that (a) runs Node and (b) gives a **persistent filesystem** so the
+SQLite database survives restarts.
 
-### Option A — Vercel (recommended, easiest)
-
-**Via dashboard:**
-1. Push the repo to GitHub/GitLab/Bitbucket.
-2. Go to <https://vercel.com/new> and import the repo.
-3. Set **Root Directory** to `web`.
-4. Framework preset: **Next.js**. Build command and output are auto-detected
-   (`npm run build`, output `out`). No environment variables needed.
-5. Click **Deploy**.
-
-**Via CLI:**
-```bash
-npm i -g vercel
-vercel            # follow the prompts (confirm it is the web/ project)
-vercel --prod     # promote to production
-```
-
-### Option B — Netlify
-
-1. Push the repo to a Git host.
-2. <https://app.netlify.com/start> → connect the repo.
-3. Settings:
-   - **Base directory:** `web`
-   - **Build command:** `npm run build`
-   - **Publish directory:** `out`
-4. Deploy.
-
-CLI alternative: `npm i -g netlify-cli && netlify deploy --build --prod`.
-
-### Option C — Cloudflare Pages
-
-1. <https://dash.cloudflare.com> → **Workers & Pages → Create → Pages → Connect to Git**.
-2. Settings:
-   - **Build output directory:** `out`
-   - **Build command:** `npm run build`
-   - **Root directory:** `web`
-3. Save and deploy.
-
-### Option D — GitHub Pages
-
-GitHub Pages serves project sites at `https://<user>.github.io/<repo>/`, so you
-must tell Next to build with that sub-path.
-
-**Step 1 — add a base path** (only for project pages; skip for a custom domain
-or `<user>.github.io` root repo). Edit `next.config.mjs`:
-
-```js
-const repo = "your-repo-name"; // <-- change this
-
-const nextConfig = {
-  output: "export",
-  trailingSlash: true,
-  basePath: process.env.NODE_ENV === "production" ? `/${repo}` : "",
-  assetPrefix: process.env.NODE_ENV === "production" ? `/${repo}/` : undefined,
-  images: { unoptimized: true },
-};
-```
-
-**Step 2 — build** (`npm run build`) and push the `out/` contents to the
-`gh-pages` branch (or use an action). The easiest way:
+### Option A — Local server / LAN (simplest)
 
 ```bash
 npm run build
-npx gh-pages -d out -t true   # publishes out/ to the gh-pages branch
+PORT=3000 npm run start
 ```
 
-Then enable **Settings → Pages → Source: branch `gh-pages` / root**.
+Run it under a process manager so it restarts on reboot/crash:
 
-> If your figures/portraits or map tiles are blocked, your network or the host
-> may be restricting external requests — they load from Wikipedia and CARTO/OSM.
+```bash
+# pm2
+npm i -g pm2
+PORT=3000 pm2 start "npm run start" --name apush-atlas
+pm2 save && pm2 startup      # follow the printed instruction
+
+# or systemd (Linux): create a unit that runs `npm run start` as the web user
+```
+
+Put it behind nginx/Caddy for HTTPS and a domain. Back up the SQLite file at
+`$DB_PATH` regularly (see [Backups](#backups)).
+
+### Option B — Render / Railway / Fly.io (with a persistent disk)
+
+These hosts run a Node service and let you attach a **persistent disk** for the
+SQLite file.
+
+1. Push the repo to GitHub.
+2. Create a **Web Service**:
+   - **Build command:** `npm install && npm run build`
+   - **Start command:** `npm run start` (set `PORT` — these hosts inject it)
+   - **Health check:** `/api/session`
+3. Attach a **persistent disk** and set `DB_PATH` to a path on that disk
+   (e.g. `/data/apush.db`).
+4. Set environment variables: `AUTH_SECRET` (generate), `BOOTSTRAP_ADMIN_EMAIL`,
+   `NODE_ENV=production`. Leave `BOOTSTRAP_ADMIN_PASSWORD` **unset**.
+5. After the first deploy, run the seed **once**. Either add a one-off
+   `npm run seed` to the build command temporarily, or use the host's shell/SSH
+   to run it. (Re-running seed only reloads content; it preserves existing
+   users/passwords.)
+
+### Option C — Docker (portable)
+
+```dockerfile
+FROM node:20-alpine
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci --omit=dev=false
+COPY . .
+RUN npm run build
+ENV DB_PATH=/data/apush.db
+EXPOSE 3000
+CMD ["npm", "start"]
+```
+
+Mount a volume at `/data` so the SQLite DB persists:
+
+```bash
+docker build -t apush-atlas .
+docker volume create apush-data
+docker run -p 3000:3000 -v apush-data:/data \
+  -e AUTH_SECRET=$(openssl rand -base64 48) \
+  -e BOOTSTRAP_ADMIN_EMAIL=teacher@apush.edu \
+  apush-atlas
+# then one-time: docker exec -it <container> npm run seed
+```
+
+### Option D — Serverless (Vercel, etc.) → swap to Postgres
+
+Serverless functions have **no persistent filesystem**, so SQLite-on-disk will
+not work. Use Postgres instead. The app isolates all database access behind
+`src/lib/db/index.js` (the repository), so the swap is one file:
+
+1. Provision Postgres (Vercel Postgres, Neon, Supabase).
+2. Replace `better-sqlite3` with a Postgres driver (`pg`) in
+   `src/lib/db/index.js` and translate the prepared statements.
+3. Set `DATABASE_URL` and point the repository at it.
+4. Run the seed against Postgres (adapt `scripts/seed.mjs` to the new driver).
+
+This is the only path that requires code changes; Options A–C work as-is.
 
 ---
 
-## 7. Post-deploy checklist
+## 7. Backups
+
+The database is a single file at `$DB_PATH` (default `web/.data/apush.db`, plus
+its `-wal`/`-shm` sidecars in WAL mode). Back it up by copying the file:
+
+```bash
+cp $DB_PATH /backups/apush-$(date +%F).db
+```
+
+For a consistent backup under load, use the SQLite backup API or briefly stop
+the server first. Content is also reproducible from the JSON in `src/data/`
+via `npm run seed`, so the JSON is your disaster-recovery source of truth for
+content (users/passwords/stats are DB-only — back those up separately).
+
+---
+
+## 8. Post-deploy checklist
 
 Open the deployed URL and confirm:
 
-- [ ] Home page loads with the hero and the map (markers visible)
-- [ ] Drag the timeline — the set of markers changes
-- [ ] Click a **Period** button and type in **Search** — results combine correctly
-- [ ] Click a marker — an event card opens with period, year, location, description, themes, significance, and source status
-- [ ] `/periods`, `/flashcards`, `/frq`, `/quiz` all load and work
-- [ ] `/login` → sign in as `teacher@apush.edu` → `/admin` opens with hotspot stats
-
-If the map is blank but the rest works, the tile server is being blocked by
-your network — the markers still render; switch networks or use a different
-tile URL in `src/components/AtlasMap.jsx`.
+- [ ] Unsigned visit redirects to `/login` (invite-only enforced)
+- [ ] Claim-invite flow sets a password and signs in
+- [ ] Home atlas loads with markers; searching shows the results list + opens an explanation
+- [ ] `/periods`, `/flashcards`, `/quiz`, `/frq` load with the enriched content (50+ cards/period, 30 MCQ/period)
+- [ ] Theme switcher (top-right) changes the palette and persists on reload
+- [ ] As admin: `/admin` opens (invite users, edit content) and `/stats` shows analytics
+- [ ] As guest: `/admin` and `/stats` are blocked; content/quizzes work
 
 ---
 
-## 8. Update content & redeploy
+## 9. Update content & redeploy
 
-All content is JSON in `src/data/`. Two ways to edit:
+Three ways to add or change content (see `CONTRIBUTING.md` for detail):
 
-**Edit JSON directly**, then re-validate and redeploy:
-```bash
-# edit src/data/events.json (etc.)
-npm run validate:data
-```
+1. **Admin UI** (`/admin → Content editor`) — edits the running DB; no redeploy.
+2. **Python source** — edit `scripts/build_data.py` (events/frq/quizzes) and/or
+   `scripts/mcq_bank.py` (MCQs), then regenerate and re-seed:
+   ```bash
+   python3 scripts/build_data.py
+   python3 scripts/extract_terms.py   # flashcards/terms/periods.keyTerms
+   npm run validate:data
+   npm run seed                        # reloads content (users preserved)
+   ```
+3. **Direct JSON** — edit `src/data/*.json`, then `npm run validate:data && npm run seed`.
 
-**Or regenerate everything** from the Python source-of-truth, then redeploy:
-```bash
-python3 scripts/build_data.py
-npm run validate:data
-```
-
-Then rebuild and deploy:
-```bash
-npm run build
-# redeploy (Vercel/Netlify/CF auto-redeploy on git push; for Pages re-run the gh-pages step)
-```
+Redeploy the server after a code change (`npm run build` + restart). Content
+edits made via the admin UI take effect immediately with no redeploy.
 
 ---
 
-## 9. Troubleshooting
+## 10. Troubleshooting
 
 | Symptom | Fix |
 | --- | --- |
 | `npm install` fails (network) | Retry, or `npm install --prefer-offline --no-audit --no-fund` |
-| Build error on `/admin` at prerender | ensure `src/components/AccessGate.jsx` returns a loading state until auth `ready` (it does) |
-| Blank map | tile CDN blocked on your network; markers still show. Use another network or swap the tile URL in `src/components/AtlasMap.jsx` |
-| 404 on GitHub Pages | you forgot the `basePath`/`assetPrefix` in step 6D |
-| Can't sign in | use a seeded email from `src/data/inviteList.json`; to add users, edit that file and redeploy |
-| Portraits/figures don't load | Wikipedia API is blocked on your network; cards fall back to a monogram automatically |
-| `next` security warning | upgrade: `npm install next@14.2.35`, then rebuild |
+| `SQLITE_BUSY` during `next build` | the DB is opened eagerly somewhere — it must be lazy (`getDb()` in `src/lib/db/index.js`). Don't import the DB from middleware (Edge) or client components. |
+| Build error: native `better-sqlite3` | ensure `experimental.serverComponentsExternalPackages: ["better-sqlite3"]` in `next.config.mjs` (it is). Node 18.17+ required. |
+| Database resets on redeploy | you're on a host without a persistent disk — attach one, or use Postgres (Option D). |
+| Can't sign in | claim the bootstrap admin invite at `/login`, or set `BOOTSTRAP_ADMIN_PASSWORD` locally. |
+| Lost admin access | set `BOOTSTRAP_ADMIN_EMAIL` to a known email and `npm run seed` — it guarantees that user the admin role. |
+| Blank map | the tile CDN is blocked on your network; markers still render. |
+| Portraits/period images missing | Wikipedia REST API is blocked on your network; UIs fall back gracefully. |
+| `next` security advisory | upgrade within `14.2.x`: `npm install next@14.2.35`, then rebuild. |
 
 ---
 
 ## Quick reference — commands
 
 ```bash
-npm install                # install deps
-npm run dev                # local dev server (localhost:3000)
-npm run validate:data      # validate data schema
-npm run test:filters       # unit tests
-npm run build              # production static build -> ./out
-npm run lint               # lint
-npm run start              # serve a (non-exported) production build — not used with output:export
+cp .env.example .env.local    # configure secrets (once)
+npm install                   # install deps
+npm run seed                  # create/migrate DB + load content + bootstrap admin
+npm run dev                   # local dev server (localhost:3000)
+npm run validate:data         # validate data schema
+npm run test:filters          # unit tests
+npm run build                 # production build (Node server)
+npm run start                 # run the production server ($PORT or 3000)
+npm run lint                  # lint
 ```
-
-That's it — once `npm run build` succeeds and `out/` exists, you're ready to deploy anywhere static.

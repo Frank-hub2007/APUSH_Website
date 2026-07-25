@@ -70,7 +70,7 @@ export default function FrqPage() {
 
   return (
     <div className="space-y-5">
-      <header className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+      <header className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
         <h1 className="font-serif text-2xl font-bold text-ink-900">
           LEQ · DBQ · SAQ Practice
         </h1>
@@ -86,7 +86,7 @@ export default function FrqPage() {
         {["LEQ", "DBQ", "SAQ"].map((k) => {
           const g = GUIDES[k];
           return (
-            <div key={k} className="rounded-xl border border-ink-200 bg-white p-4 shadow-sm">
+            <div key={k} className="rounded-xl border border-ink-200 bg-surface p-4 shadow-sm">
               <div className="flex items-baseline justify-between">
                 <h3 className="font-serif text-base font-bold text-ink-900">{g.name}</h3>
                 <span className="text-[11px] text-ink-400">{g.time}</span>
@@ -105,7 +105,7 @@ export default function FrqPage() {
       </div>
 
       {/* Filters */}
-      <div className="flex flex-wrap items-center gap-2 rounded-lg border border-ink-200 bg-white p-3">
+      <div className="flex flex-wrap items-center gap-2 rounded-lg border border-ink-200 bg-surface p-3">
         <span className="text-xs font-semibold uppercase text-ink-500">Type:</span>
         {TYPES.map((t) => (
           <button
@@ -124,7 +124,7 @@ export default function FrqPage() {
         <select
           value={period}
           onChange={(e) => setPeriod(e.target.value)}
-          className="rounded-md border border-ink-200 bg-white px-2 py-1 text-xs"
+          className="rounded-md border border-ink-200 bg-surface px-2 py-1 text-xs"
         >
           <option value="all">All periods</option>
           {periods.map((p) => (
@@ -141,7 +141,7 @@ export default function FrqPage() {
         {filtered.map((f) => (
           <details
             key={f.id}
-            className="group rounded-xl border border-ink-200 bg-white p-4 shadow-sm"
+            className="group rounded-xl border border-ink-200 bg-surface p-4 shadow-sm"
           >
             <summary className="flex cursor-pointer items-start gap-3">
               <span

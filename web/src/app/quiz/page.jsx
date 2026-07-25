@@ -35,7 +35,7 @@ export default function QuizPage() {
 
   return (
     <div className="space-y-5">
-      <header className="rounded-xl border border-ink-200 bg-white p-5 shadow-sm">
+      <header className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
         <h1 className="font-serif text-2xl font-bold text-ink-900">Quizzes</h1>
         <p className="text-sm text-ink-500">
           Multiple-choice practice in the AP style, organized by period. The full
@@ -57,7 +57,7 @@ export default function QuizPage() {
               <button
                 key={p.num}
                 onClick={() => start(p.num)}
-                className="rounded-xl border border-ink-200 bg-white p-4 text-left shadow-sm transition-colors hover:border-ink-400"
+                className="rounded-xl border border-ink-200 bg-surface p-4 text-left shadow-sm transition-colors hover:border-ink-400"
               >
                 <div className="flex items-center justify-between">
                   <span
@@ -106,7 +106,7 @@ export default function QuizPage() {
             return (
               <div
                 key={i}
-                className="rounded-xl border border-ink-200 bg-white p-4 shadow-sm"
+                className="rounded-xl border border-ink-200 bg-surface p-4 shadow-sm"
               >
                 <p className="mb-3 text-sm font-medium text-ink-900">
                   <span className="mr-2 text-ink-400">{i + 1}.</span>
@@ -117,13 +117,13 @@ export default function QuizPage() {
                     const isChosen = chosen === oi;
                     const isCorrect = q.answer === oi;
                     let cls =
-                      "border-ink-200 bg-white hover:border-ink-400 text-ink-700";
+                      "border-ink-200 bg-surface hover:border-ink-400 text-ink-700";
                     if (submitted) {
                       if (isCorrect)
                         cls = "border-emerald-500 bg-emerald-50 text-emerald-900";
                       else if (isChosen)
                         cls = "border-garnet bg-garnet/5 text-garnet";
-                      else cls = "border-ink-200 bg-white text-ink-400";
+                      else cls = "border-ink-200 bg-surface text-ink-400";
                     } else if (isChosen) {
                       cls = "border-navy bg-navy/5 text-ink-900";
                     }
