@@ -210,6 +210,76 @@
     "source": "APUSH supplement"
   },
   {
+    "id": "p1-cahokia",
+    "period": 1,
+    "term": "Cahokia",
+    "definition": "The largest Mississippian mound-building center (near modern St. Louis), which held perhaps 20,000-30,000 people around 1050-1200 and shows that pre-contact North America included large, complex, stratified societies.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p1-columbian-exchange",
+    "period": 1,
+    "term": "Columbian Exchange",
+    "definition": "The two-way transatlantic transfer (after 1492) of crops, livestock, pathogens, people, and ideas between the Americas, Europe, and Africa; it transformed societies and demographics on both sides of the Atlantic.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p1-conquistador",
+    "period": 1,
+    "term": "conquistador",
+    "definition": "A Spanish conqueror of the Americas (such as Cortes or Pizarro) who, aided by Native allies and epidemic disease, overthrew the Aztec and Inca empires in pursuit of gold, land, and Christian conversion.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p1-encomienda",
+    "period": 1,
+    "term": "encomienda",
+    "definition": "A Spanish colonial grant giving a colonist the labor and tribute of specified Native peoples in exchange for protecting and Christianizing them - a system of coerced Native labor.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p1-haudenosaunee-iroquois-confederacy",
+    "period": 1,
+    "term": "Haudenosaunee (Iroquois) Confederacy",
+    "definition": "A league of five (later six) Northeastern Native nations united by the Great Law of Peace; a durable, matrilineal, representative federation often cited as a model of intertribal governance.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p1-matrilineal-society",
+    "period": 1,
+    "term": "matrilineal society",
+    "definition": "A kinship system that traces descent and inheritance through the mother's line; many Native peoples, including the Haudenosaunee and Cherokee, organized families and political authority matrilineally.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p1-mission-system",
+    "period": 1,
+    "term": "mission system",
+    "definition": "Spain's network of religious frontier settlements (missions) run by Franciscan friars to convert, congregate, and control Native peoples as an agricultural labor force.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p1-pueblo-peoples",
+    "period": 1,
+    "term": "Pueblo peoples",
+    "definition": "Native farming societies of the Southwest (modern New Mexico and Arizona) known for multi-story adobe towns; they expelled the Spanish in the 1680 Pueblo Revolt.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p1-roanoke-lost-colony",
+    "period": 1,
+    "term": "Roanoke (Lost Colony)",
+    "definition": "England's first (1585-87) attempt to plant a colony in North America, on Roanoke Island; its settlers vanished by 1590, leaving only the word 'Croatoan.'",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p1-st-augustine",
+    "period": 1,
+    "term": "St. Augustine",
+    "definition": "The Spanish settlement founded in Florida in 1565 - the oldest continuously occupied European town in what is now the United States - built to guard Spain's Atlantic shipping route.",
+    "source": "APUSH key term (curated)"
+  },
+  {
     "id": "p1-apush-period-1-1491-1607",
     "period": 1,
     "term": "Apush Period 1  (1491–1607)",
@@ -516,6 +586,62 @@
     "term": "Seven Years’ War",
     "definition": "The last—and most important—of four colonial wars fought between England and France for control of North America east of the Mississippi River. French and Indian War The last—and most important—of four colonial wars fought between England and France for control of North America east of the Mississippi River. Neolin A Delaware Indian (Lenape) religious prophet who, by preaching Native American unity and rejection of European technology and commerce, helped",
     "source": "Give Me Liberty!, glossary"
+  },
+  {
+    "id": "p2-chattel-slavery",
+    "period": 2,
+    "term": "chattel slavery",
+    "definition": "A system treating enslaved people as personal, movable property that could be bought, sold, and inherited for life - making bondage permanent, hereditary, and central to plantation economies.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p2-enlightenment-benjamin-franklin",
+    "period": 2,
+    "term": "Enlightenment / Benjamin Franklin",
+    "definition": "An 18th-century intellectual movement emphasizing reason, science, and natural rights; Franklin exemplified its colonial embrace through science, printing, and civic improvement.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p2-half-way-covenant",
+    "period": 2,
+    "term": "Half-Way Covenant",
+    "definition": "A 1662 Puritan compromise allowing the baptized children of church members (even unconverted ones) partial church membership, so congregations could survive demographic decline.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p2-jamestown",
+    "period": 2,
+    "term": "Jamestown",
+    "definition": "The first enduring English settlement in North America (1607), established by the Virginia Company; it survived starvation and disease once tobacco became a profitable cash crop.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p2-jonathan-edwards-george-whitefield",
+    "period": 2,
+    "term": "Jonathan Edwards / George Whitefield",
+    "definition": "The leading preachers of the First Great Awakening; Edwards stressed divine majesty ('Sinners in the Hands of an Angry God') and Whitefield drew huge crowds with emotional revival.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p2-mayflower-compact",
+    "period": 2,
+    "term": "Mayflower Compact",
+    "definition": "The 1620 agreement by which Plymouth settlers pledged to form a 'civil body politic' and make laws - an early colonial model of self-government by consent.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p2-quakers-william-penn",
+    "period": 2,
+    "term": "Quakers / William Penn",
+    "definition": "Members of the Religious Society of Friends, who rejected formal creeds and a paid clergy; Penn founded Pennsylvania (1681) as a tolerant, pacifist colony with relatively fair Native relations.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p2-stono-rebellion",
+    "period": 2,
+    "term": "Stono Rebellion",
+    "definition": "A 1739 uprising by enslaved people in South Carolina - the largest slave rebellion in the mainland colonies - after which lawmakers imposed harsher slave codes.",
+    "source": "APUSH key term (curated)"
   },
   {
     "id": "p2-apush-period-2-1607-1754",
@@ -910,6 +1036,76 @@
     "source": "Give Me Liberty!, glossary"
   },
   {
+    "id": "p3-alien-and-sedition-acts-virginia-and-kentucky-reso",
+    "period": 3,
+    "term": "Alien and Sedition Acts / Virginia and Kentucky Resolutions",
+    "definition": "Federalist laws (1798) that raised residency requirements and restricted anti-government speech; Jefferson and Madison's Resolutions replied that states could nullify such federal laws.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p3-boston-massacre-boston-tea-party",
+    "period": 3,
+    "term": "Boston Massacre / Boston Tea Party",
+    "definition": "Two iconic pre-Revolution protests: the 1770 killing of five colonists by British soldiers, and the 1773 dumping of British tea into Boston Harbor to protest the Tea Act.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p3-common-sense-paine",
+    "period": 3,
+    "term": "Common Sense (Paine)",
+    "definition": "Thomas Paine's 1776 pamphlet that, in plain language, attacked monarchy and made the case for American independence to a mass popular audience.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p3-declaration-of-independence",
+    "period": 3,
+    "term": "Declaration of Independence",
+    "definition": "The 1776 document, chiefly drafted by Jefferson, that justified independence by appealing to natural rights and the consent of the governed, and listed grievances against King George III.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p3-french-and-indian-war-seven-years-war",
+    "period": 3,
+    "term": "French and Indian War / Seven Years' War",
+    "definition": "The 1754-63 imperial conflict (part of a global war) that expelled France from North America, left Britain with vast territory and debt, and reshaped its relationship with the colonies.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p3-hamilton-s-financial-plan",
+    "period": 3,
+    "term": "Hamilton's financial plan",
+    "definition": "Treasury Secretary Hamilton's program to fund federal debt, assume state debts, establish a national bank, and raise tariffs - strengthening federal financial power.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p3-intolerable-coercive-acts",
+    "period": 3,
+    "term": "Intolerable (Coercive) Acts",
+    "definition": "Britain's 1774 punitive laws closing Boston's port and revoking Massachusetts self-rule; meant to isolate Massachusetts, they instead united colonial resistance.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p3-pontiac-s-rebellion-proclamation-of-1763",
+    "period": 3,
+    "term": "Pontiac's Rebellion / Proclamation of 1763",
+    "definition": "A broad 1763 Native uprising against British rule west of the Appalachians, which prompted Britain to ban colonial settlement there - angering land-hungry colonists.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p3-the-federalist-papers",
+    "period": 3,
+    "term": "The Federalist Papers",
+    "definition": "Eighty-five essays (1787-88) by Hamilton, Madison, and Jay arguing for ratification of the Constitution and explaining its design.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p3-whiskey-rebellion",
+    "period": 3,
+    "term": "Whiskey Rebellion",
+    "definition": "A 1794 Pennsylvania uprising against the federal whiskey tax; Washington's suppression of it showed the new government could enforce federal law, unlike under the Articles.",
+    "source": "APUSH key term (curated)"
+  },
+  {
     "id": "p3-apush-period-3-1754-1800",
     "period": 3,
     "term": "Apush Period 3  (1754–1800)",
@@ -1260,6 +1456,97 @@
     "source": "Give Me Liberty!, glossary"
   },
   {
+    "id": "p4-embargo-act",
+    "period": 4,
+    "term": "Embargo Act",
+    "definition": "Jefferson's 1807 law halting American exports to pressure Britain and France; it devastated U.S. commerce and was deeply unpopular.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p4-era-of-good-feelings",
+    "period": 4,
+    "term": "Era of Good Feelings",
+    "definition": "A label for Monroe's presidency (1817-25), marked by collapsed partisan opposition and a surge of nationalism, though sectional tensions persisted beneath the surface.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p4-erie-canal",
+    "period": 4,
+    "term": "Erie Canal",
+    "definition": "The 363-mile canal (opened 1825) linking the Great Lakes to New York Harbor; it slashed shipping costs and made New York the nation's commercial capital.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p4-louisiana-purchase",
+    "period": 4,
+    "term": "Louisiana Purchase",
+    "definition": "The 1803 U.S. purchase of France's vast North American territory, which roughly doubled the nation's size and strained Jefferson's strict-constructionist principles.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p4-manifest-destiny",
+    "period": 4,
+    "term": "Manifest Destiny",
+    "definition": "The 1840s belief that American expansion across the continent was both inevitable and divinely sanctioned, used to justify westward conquest and the Mexican-American War.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p4-marbury-v-madison-judicial-review",
+    "period": 4,
+    "term": "Marbury v. Madison (judicial review)",
+    "definition": "The 1803 Supreme Court case that established judicial review - the Court's power to strike down laws it deems unconstitutional.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p4-monroe-doctrine",
+    "period": 4,
+    "term": "Monroe Doctrine",
+    "definition": "The 1823 policy statement warning European powers against recolonizing the Western Hemisphere, asserting U.S. influence over the Americas.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p4-nullification-crisis",
+    "period": 4,
+    "term": "Nullification Crisis",
+    "definition": "The 1832-33 confrontation when South Carolina tried to nullify federal tariff laws; Jackson threatened force and affirmed federal supremacy.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p4-second-great-awakening-charles-finney",
+    "period": 4,
+    "term": "Second Great Awakening / Charles Finney",
+    "definition": "An early-19th-century religious revival stressing personal conversion and moral reform; Finney was a leading evangelist who linked salvation to social activism.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p4-seneca-falls-declaration-of-sentiments",
+    "period": 4,
+    "term": "Seneca Falls / Declaration of Sentiments",
+    "definition": "The 1848 women's rights convention (Stanton, Mott) that issued a Declaration of Sentiments modeled on the Declaration of Independence, demanding women's legal and political equality.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p4-texas-annexation-mexican-american-war",
+    "period": 4,
+    "term": "Texas annexation / Mexican-American War",
+    "definition": "The U.S. annexation of Texas (1845) and the 1846-48 war with Mexico, which together added vast southwestern territory and intensified the slavery debate.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p4-transcendentalism-emerson-thoreau",
+    "period": 4,
+    "term": "transcendentalism / Emerson / Thoreau",
+    "definition": "A philosophical movement (Emerson, Thoreau) emphasizing individual intuition, nature, and self-reliance, which inspired dissent and reform.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p4-war-of-1812",
+    "period": 4,
+    "term": "War of 1812",
+    "definition": "The 1812-15 war with Britain, fought over maritime rights and impressment; it ended in a draw but produced a surge of American nationalism.",
+    "source": "APUSH key term (curated)"
+  },
+  {
     "id": "p4-apush-period-4-1800-1848",
     "period": 4,
     "term": "Apush Period 4  (1800–1848)",
@@ -1601,6 +1888,90 @@
     "term": "Enforcement Acts",
     "definition": "Three laws passed in 1870 and 1871 that tried to eliminate the Ku Klux Klan by outlawing it and other such terrorist societies; the laws allowed the president to deploy the army for that purpose. Civil Rights Act of 1875 The last piece of Reconstruction legislation, which outlawed racial discrimination in places of public accommodation such as hotels and theaters. Many parts of the act were ruled unconstitutional by the Supreme Court in 1883. Redeemers Post–Civil War Democratic leaders who supposedly saved the South from Yankee domination and preserved the primarily rural economy. Bargain of 1877 Deal made by a Republican and Democratic special congressional commission to resolve the disputed presidential election of 1876; Republican Rutherford B. Hayes, who had lost the popular vote, was declared the winner in exchange for the withdrawal of federal troops from involvement in politics in the South, marking the end of Reconstruction.",
     "source": "Give Me Liberty!, glossary"
+  },
+  {
+    "id": "p5-13th-14th-15th-amendments",
+    "period": 5,
+    "term": "13th, 14th, 15th Amendments",
+    "definition": "The Reconstruction amendments: the 13th (1865) abolished slavery; the 14th (1868) guaranteed birthright citizenship and equal protection; the 15th (1870) protected Black male voting rights.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p5-appomattox",
+    "period": 5,
+    "term": "Appomattox",
+    "definition": "The Virginia village where Lee surrendered to Grant in April 1865, effectively ending major Civil War combat.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p5-battle-of-the-little-bighorn",
+    "period": 5,
+    "term": "Battle of the Little Bighorn",
+    "definition": "The 1876 battle in Montana where Lakota and Cheyenne warriors killed Custer and his men - a Native victory that drew swift U.S. retaliation.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p5-compromise-of-1877",
+    "period": 5,
+    "term": "Compromise of 1877",
+    "definition": "The deal that made Republican Rutherford B. Hayes president in exchange for withdrawing federal troops from the South, ending Reconstruction.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p5-crittenden-compromise",
+    "period": 5,
+    "term": "Crittenden Compromise",
+    "definition": "A failed last-ditch 1860-61 proposal to extend the Missouri Compromise line to protect slavery in the territories, meant to avert the Civil War.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p5-dred-scott-v-sandford",
+    "period": 5,
+    "term": "Dred Scott v. Sandford",
+    "definition": "The 1857 Supreme Court ruling that Black Americans were not citizens and that Congress could not bar slavery in the territories, inflaming sectional conflict.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p5-fort-sumter",
+    "period": 5,
+    "term": "Fort Sumter",
+    "definition": "The South Carolina fort where Confederate fire in April 1861 began the Civil War.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p5-john-brown-s-raid-harpers-ferry",
+    "period": 5,
+    "term": "John Brown's raid / Harpers Ferry",
+    "definition": "Brown's 1859 attempt to seize the federal arsenal at Harpers Ferry to spark a slave revolt; his execution made him an abolitionist martyr in the North and a villain in the South.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p5-lincoln-douglas-debates",
+    "period": 5,
+    "term": "Lincoln-Douglas debates",
+    "definition": "The 1858 Illinois Senate debates in which Lincoln and Douglas clashed over slavery in the territories, raising Lincoln's national profile.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p5-radical-reconstruction-military-reconstruction-act",
+    "period": 5,
+    "term": "Radical Reconstruction / Military Reconstruction Act",
+    "definition": "Congress's 1867 plan dividing the South into military districts and requiring new biracial state constitutions before readmission to the Union.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p5-total-war-sherman",
+    "period": 5,
+    "term": "Total war (Sherman)",
+    "definition": "A Union strategy (Sherman's March, 1864) of destroying Confederate infrastructure and civilian morale to break the South's will and capacity to fight.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p5-uncle-tom-s-cabin",
+    "period": 5,
+    "term": "Uncle Tom's Cabin",
+    "definition": "Harriet Beecher Stowe's 1852 antislavery novel that humanized enslaved people and galvanized Northern opposition to slavery.",
+    "source": "APUSH key term (curated)"
   },
   {
     "id": "p5-apush-period-5-1844-1877",
@@ -1965,6 +2336,83 @@
     "term": "grandfather clause",
     "definition": "Loophole created by southern disenfranchising legislatures of the 1890s for illiterate white males whose grandfathers had been eligible to vote before the Civil War. disenfranchisement Depriving a person or persons of the right to vote; in the United States, exclusionary policies were used to deny groups, especially African Americans and women, their voting rights. lynching Practice, particularly widespread in the South between 1890 and 1940, in which persons (usually Blacks) accused of a crime were murdered by mobs before standing trial. Lynchings often took place before large crowds, with law enforcement authorities not intervening. Lost Cause A romanticized view of slavery, the Old South, and the Confederacy that arose in the decades following the Civil War. new immigrants Wave of newcomers from southern and eastern Europe, including many Jews, who became a majority among immigrants to America after 1890. Immigration Restriction League A political organization founded in 1894 that called for reducing immigration to the United States by requiring a literacy test for immigrants. Chinese Exclusion Act 1882 law that halted Chinese immigration to the United States. yellow press Sensationalism in newspaper publishing that reached a peak in the circulation war between Joseph Pulitzer’s New York World and William Randolph Hearst’s New York Journal in the 1890s; the papers’ accounts of events in Havana Harbor in 1898 led directly to the Spanish-American War. Platt Amendment 1901 amendment to the Cuban constitution that reserved the right of the United States to intervene in Cuban affairs and that forced newly independent Cuba to host American naval bases on the island. Open Door Policy",
     "source": "Give Me Liberty!, glossary"
+  },
+  {
+    "id": "p6-booker-t-washington-tuskegee",
+    "period": 6,
+    "term": "Booker T. Washington / Tuskegee",
+    "definition": "The Black educator who founded the Tuskegee Institute (1881) and promoted vocational training, economic self-help, and temporary accommodation to segregation.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p6-chinese-exclusion-act",
+    "period": 6,
+    "term": "Chinese Exclusion Act",
+    "definition": "The 1882 law barring Chinese laborers from immigrating and denying them citizenship - the first major federal restriction on immigration by nationality.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p6-dawes-act-assimilation",
+    "period": 6,
+    "term": "Dawes Act / assimilation",
+    "definition": "The 1887 law breaking up tribal lands into individual allotments to force Native assimilation into white farming society, resulting in massive Native land loss.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p6-haymarket-homestead-pullman-strikes",
+    "period": 6,
+    "term": "Haymarket, Homestead, Pullman strikes",
+    "definition": "Three major late-19th-century labor conflicts (1886, 1892, 1894) that exposed industrial violence; after a bombing at Haymarket, labor was tarred with anarchism.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p6-jim-crow-plessy-v-ferguson",
+    "period": 6,
+    "term": "Jim Crow / Plessy v. Ferguson",
+    "definition": "The system of state segregation laws ('Jim Crow') upheld by the 1896 Plessy ruling that established the 'separate but equal' doctrine.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p6-labor-unions-knights-of-labor-afl",
+    "period": 6,
+    "term": "Labor unions (Knights of Labor, AFL)",
+    "definition": "Two major labor groups: the Knights (broad, inclusive, reform-minded) and the American Federation of Labor (skilled workers pursuing 'bread-and-butter' wage and hour gains).",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p6-laissez-faire-social-darwinism",
+    "period": 6,
+    "term": "Laissez-faire / Social Darwinism",
+    "definition": "The doctrine of minimal government interference in business, reinforced by Social Darwinism's claim that wealth reflected natural competition and fitness.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p6-populist-people-s-party-free-silver",
+    "period": 6,
+    "term": "Populist (People's) Party / free silver",
+    "definition": "A party of farmers and laborers calling for free-silver coinage, a graduated income tax, and railroad regulation; 'free silver' would inflate the currency to ease debt.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p6-robber-barons-captains-of-industry-carnegie-rockef",
+    "period": 6,
+    "term": "Robber barons / captains of industry (Carnegie, Rockefeller)",
+    "definition": "A label for the Gilded Age industrial titans - celebrated as builders of industry (Carnegie's steel, Rockefeller's oil) and criticized as ruthless monopolists.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p6-transcontinental-railroad",
+    "period": 6,
+    "term": "Transcontinental Railroad",
+    "definition": "The 1869 rail link (Union Pacific and Central Pacific) at Promontory Summit, Utah, opening fast nationwide transport and accelerating western settlement.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p6-wounded-knee",
+    "period": 6,
+    "term": "Wounded Knee",
+    "definition": "The 1890 army massacre of some 200-300 Lakota at Wounded Knee Creek, marking the violent end of armed Native resistance on the Plains.",
+    "source": "APUSH key term (curated)"
   },
   {
     "id": "p6-apush-period-6-1865-1898",
@@ -2415,6 +2863,132 @@
     "source": "Give Me Liberty!, glossary"
   },
   {
+    "id": "p7-14-points-league-of-nations",
+    "period": 7,
+    "term": "14 Points / League of Nations",
+    "definition": "Wilson's 1918 war aims (the Fourteen Points) and his proposed international peacekeeping body; the League was created after WWI but the U.S. Senate refused to join.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-16th-17th-amendments",
+    "period": 7,
+    "term": "16th-17th Amendments",
+    "definition": "The Progressive-era amendments: the 16th (1913) authorized a federal income tax; the 17th (1913) provided for direct election of U.S. senators.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-19th-amendment",
+    "period": 7,
+    "term": "19th Amendment",
+    "definition": "The 1920 amendment guaranteeing women the right to vote, the capstone of the long women's suffrage movement.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-d-day",
+    "period": 7,
+    "term": "D-Day",
+    "definition": "The June 6, 1944 Allied invasion of Normandy, France, which opened the western front against Nazi Germany in Europe.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-dust-bowl",
+    "period": 7,
+    "term": "Dust Bowl",
+    "definition": "Severe 1930s drought and dust storms on the southern Plains, worsened by over-farming, that ruined farms and drove 'Okie' migration to California.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-espionage-sedition-acts-schenck",
+    "period": 7,
+    "term": "Espionage & Sedition Acts / Schenck",
+    "definition": "WWI laws restricting anti-war speech; Schenck v. United States (1919) upheld such limits under the 'clear and present danger' test.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-executive-order-9066-internment",
+    "period": 7,
+    "term": "Executive Order 9066 / internment",
+    "definition": "FDR's 1942 order authorizing the forced removal and internment of over 100,000 Japanese Americans during World War II.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-great-migration",
+    "period": 7,
+    "term": "Great Migration",
+    "definition": "The large-scale movement of African Americans from the rural South to northern and western cities (c. 1910-1970), reshaping politics, culture, and labor.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-harlem-renaissance",
+    "period": 7,
+    "term": "Harlem Renaissance",
+    "definition": "A 1920s flowering of African American art, literature, and music centered in Harlem (Hughes, Hurston) that asserted racial pride.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-imperialism-white-man-s-burden",
+    "period": 7,
+    "term": "Imperialism / 'White Man's Burden'",
+    "definition": "The late-19th-century pursuit of overseas colonies, justified by claims of racial and civilizational superiority - the 'burden' to uplift non-white peoples.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-manhattan-project-atomic-bomb",
+    "period": 7,
+    "term": "Manhattan Project / atomic bomb",
+    "definition": "The secret U.S. WWII program that developed the atomic bomb; Truman ordered bombs dropped on Hiroshima and Nagasaki in 1945.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-muckrakers-riis-tarbell-sinclair",
+    "period": 7,
+    "term": "Muckrakers (Riis, Tarbell, Sinclair)",
+    "definition": "Progressive investigative journalists who exposed urban poverty (Riis), corporate abuses (Tarbell), and the meatpacking industry (Sinclair), spurring reform.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-open-door-policy-roosevelt-corollary",
+    "period": 7,
+    "term": "Open Door Policy / Roosevelt Corollary",
+    "definition": "U.S. policies demanding equal trade access in China (Open Door) and asserting an American right to intervene in Latin America (Roosevelt Corollary to the Monroe Doctrine).",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-pearl-harbor",
+    "period": 7,
+    "term": "Pearl Harbor",
+    "definition": "The U.S. naval base in Hawaii attacked by Japan on December 7, 1941, bringing the United States into World War II.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-scopes-trial",
+    "period": 7,
+    "term": "Scopes Trial",
+    "definition": "The 1925 Tennessee trial over teaching evolution, dramatizing the clash between religious fundamentalism and modern science.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-social-security-act",
+    "period": 7,
+    "term": "Social Security Act",
+    "definition": "The 1935 New Deal law creating old-age pensions, unemployment insurance, and welfare assistance - a core of the modern social safety net.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-spanish-american-war-philippines",
+    "period": 7,
+    "term": "Spanish-American War / Philippines",
+    "definition": "The 1898 war that freed Cuba and gave the U.S. the Philippines, Puerto Rico, and Guam, marking America's emergence as an imperial power.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p7-triangle-shirtwaist-fire",
+    "period": 7,
+    "term": "Triangle Shirtwaist Fire",
+    "definition": "The 1911 New York factory fire that killed 146 garment workers and sparked workplace safety and labor reform.",
+    "source": "APUSH key term (curated)"
+  },
+  {
     "id": "p7-apush-period-7-1890-1945",
     "period": 7,
     "term": "Apush Period 7  (1890–1945)",
@@ -2814,6 +3388,97 @@
     "source": "Give Me Liberty!, glossary"
   },
   {
+    "id": "p8-brown-v-board",
+    "period": 8,
+    "term": "Brown v. Board",
+    "definition": "The 1954 Supreme Court decision declaring racial segregation in public schools unconstitutional, overturning 'separate but equal' and energizing the Civil Rights movement.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p8-containment-truman-doctrine",
+    "period": 8,
+    "term": "Containment / Truman Doctrine",
+    "definition": "The Cold War policy of preventing the spread of communism; the 1947 Truman Doctrine pledged U.S. aid to nations resisting communist takeover.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p8-d-tente-watergate",
+    "period": 8,
+    "term": "Détente / Watergate",
+    "definition": "Nixon-era relaxation of Cold War tensions with the Soviets (detente); Watergate was the scandal that forced his 1974 resignation.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p8-freedom-rides-sit-ins",
+    "period": 8,
+    "term": "Freedom Rides / Sit-ins",
+    "definition": "Civil rights tactics of the early 1960s: volunteers rode interstate buses into the segregated South (Freedom Rides) and occupied segregated lunch counters (sit-ins).",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p8-great-society",
+    "period": 8,
+    "term": "Great Society",
+    "definition": "President Johnson's 1960s domestic agenda of anti-poverty, civil rights, health (Medicare/Medicaid), and education programs.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p8-little-rock-nine",
+    "period": 8,
+    "term": "Little Rock Nine",
+    "definition": "The nine Black students who integrated Little Rock's Central High School in 1957 under federal troop protection.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p8-marshall-plan-nato",
+    "period": 8,
+    "term": "Marshall Plan / NATO",
+    "definition": "Post-WWII tools against communism: the Marshall Plan (1948) rebuilt Western Europe economically; NATO (1949) is the Western mutual-defense alliance.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p8-mccarthyism-second-red-scare",
+    "period": 8,
+    "term": "McCarthyism / Second Red Scare",
+    "definition": "Senator McCarthy's early-1950s campaign of sweeping, often baseless accusations of communist infiltration, feeding a national anti-communist scare.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p8-montgomery-bus-boycott-mlk",
+    "period": 8,
+    "term": "Montgomery Bus Boycott / MLK",
+    "definition": "The 1955-56 boycott of segregated Montgomery buses, led by Martin Luther King Jr., that launched the modern civil rights movement and ended bus segregation.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p8-opec-oil-crisis",
+    "period": 8,
+    "term": "OPEC oil crisis",
+    "definition": "The 1973 Arab oil embargo and OPEC price hikes that caused fuel shortages, inflation, and recession in the United States.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p8-stonewall",
+    "period": 8,
+    "term": "Stonewall",
+    "definition": "The 1969 uprising at the Stonewall Inn in New York that sparked the modern LGBTQ rights movement.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p8-sun-belt-rise-of-the-new-right",
+    "period": 8,
+    "term": "Sun Belt / rise of the New Right",
+    "definition": "Population and political shift to the South and West (the Sun Belt), fueling a conservative 'New Right' movement of the late 1970s.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p8-voting-rights-act-of-1965",
+    "period": 8,
+    "term": "Voting Rights Act of 1965",
+    "definition": "The federal law banning discriminatory voting barriers (such as literacy tests) and protecting Black voting, especially in the South.",
+    "source": "APUSH key term (curated)"
+  },
+  {
     "id": "p8-apush-period-8-1945-1980",
     "period": 8,
     "term": "Apush Period 8  (1945–1980)",
@@ -3155,6 +3820,55 @@
     "term": "Tea Party",
     "definition": "A grassroots Republican movement that emerged in 2009 named for the Boston Tea Party of the 1770s. The Tea Party opposed the Obama administration’s sweeping legislative enactments and advocated for a more stringent immigration policy. Paris Agreement 2016 agreement within the United Nations Framework Convention on Climate Change concerned with mitigating greenhouse gas emissions. Women’s March International protest on January 21, 2017, for women’s rights, LGBT rights, gender equality, and racial equality following the inauguration of President Donald Trump. It was the biggest single-day protest in U.S. history. Me Too movement Social movement founded in 2006 by Tarana Burke to help survivors of sexual violence and oppose sexual harassment and assault, particularly in the workplace. In October 2017 it went viral on social media with #MeToo. Covid-19 A highly contagious virus that emerged in early 2020, leading to a global pandemic. By 2022, the virus had led to the deaths of one million Americans. The United States had a higher recorded death rate than most other countries. George Floyd’s murder A Minneapolis Black man killed by police on May 25, 2020. A video captured a police officer kneeling on Floyd’s neck as he pleaded for air, leading to a wave of protest and calls for police reform. Capitol attack A pro-Trump group of protesters stormed the Capitol on January 6, 2021, to disrupt the certification of the 2020 presidential election results. The violent assault on the nation’s capital led to Trump’s impeachment by the House of Representatives one week later. After a brief trial, however, the Senate voted against conviction. March for Our Lives Student-led protest on March 24, 2018, against gun violence and for gun control legislation in the United States.",
     "source": "Give Me Liberty!, glossary"
+  },
+  {
+    "id": "p9-affordable-care-act-obamacare",
+    "period": 9,
+    "term": "Affordable Care Act (Obamacare)",
+    "definition": "The 2010 health-reform law that expanded insurance coverage through mandates, subsidies, and Medicaid expansion.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p9-end-of-the-cold-war-fall-of-the-berlin-wall",
+    "period": 9,
+    "term": "End of the Cold War / fall of the Berlin Wall",
+    "definition": "The 1989 fall of the Berlin Wall and the 1991 collapse of the Soviet Union, ending the Cold War.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p9-immigration-debate-dreamers",
+    "period": 9,
+    "term": "Immigration debate / DREAMers",
+    "definition": "Ongoing disputes over undocumented immigration, border security, and protections (DACA) for 'DREAMers' brought to the U.S. as children.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p9-iran-contra-affair",
+    "period": 9,
+    "term": "Iran-Contra affair",
+    "definition": "The Reagan-era scandal in which U.S. arms sales to Iran funded Nicaraguan Contra rebels, in violation of congressional bans.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p9-new-right-religious-right",
+    "period": 9,
+    "term": "New Right / Religious Right",
+    "definition": "The late-20th-century conservative coalition of free-marketers and evangelical 'Moral Majority' activists opposing liberal social policy.",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p9-reagan-revolution-supply-side-economics",
+    "period": 9,
+    "term": "Reagan Revolution / supply-side economics",
+    "definition": "Reagan's agenda of tax cuts, deregulation, and military buildup, grounded in supply-side economics (the theory that lower taxes spur investment and growth).",
+    "source": "APUSH key term (curated)"
+  },
+  {
+    "id": "p9-wars-in-afghanistan-and-iraq",
+    "period": 9,
+    "term": "Wars in Afghanistan and Iraq",
+    "definition": "Post-9/11 U.S. invasions (2001 in Afghanistan, 2003 in Iraq) central to the War on Terror.",
+    "source": "APUSH key term (curated)"
   },
   {
     "id": "p9-focus-questions",

@@ -1,12 +1,46 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import periodsData from "@/data/periods.json";
 import FigureCard from "@/components/FigureCard";
 import WikiImage from "@/components/WikiImage";
+import { apiGet } from "@/lib/api";
 
 const { periods, themes } = periodsData;
 const THEME_BY_CODE = Object.fromEntries(themes.map((t) => [t.code, t]));
+
+// Normalize a term for matching: lowercase, strip ALL punctuation (so
+// "Bacon's" == "Bacon's" and "13th, 14th, 15th" matches regardless of
+// apostrophe style or separators), collapse spaces.
+const norm = (s) =>
+  String(s || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+// Best-effort lookup of a key term's definition in a period's term pool.
+// Handles compound keyTerms like "Puritans / 'city upon a hill'" by trying the
+// full string, each slash-segment, then a contains match.
+function resolveTerm(keyTerm, pool) {
+  const full = norm(keyTerm);
+  const segs = String(keyTerm).split("/").map(norm).filter(Boolean);
+  let hit =
+    pool.find((t) => norm(t.term) === full) ||
+    pool.find((t) => segs.includes(norm(t.term)));
+  if (hit) return hit;
+  const first = segs[0] || full;
+  if (first.length < 3) return null;
+  const candidates = pool.filter((t) => {
+    const n = norm(t.term);
+    return n.includes(first) || first.includes(n);
+  });
+  if (candidates.length) {
+    candidates.sort((a, b) => norm(b.term).length - norm(a.term).length);
+    return candidates[0];
+  }
+  return null;
+}
 
 // A representative Wikipedia article whose lead image illustrates each period.
 const PERIOD_WIKI = {
@@ -71,7 +105,37 @@ const FIGURES = {
 
 export default function PeriodsPage() {
   const [active, setActive] = useState(1);
+  const [terms, setTerms] = useState([]);
+  const [selected, setSelected] = useState(null); // { keyTerm, definition, source }
   const p = periods.find((x) => x.num === active);
+
+  useEffect(() => {
+    apiGet("/api/content/terms")
+      .then((d) => setTerms(d.items || []))
+      .catch(() => setTerms([]));
+  }, []);
+
+  // Clear the detail panel when switching periods.
+  useEffect(() => {
+    setSelected(null);
+  }, [active]);
+
+  const pool = useMemo(() => terms.filter((t) => t.period === active), [terms, active]);
+  // Resolve each key term to its glossary definition once per period.
+  const resolved = useMemo(() => {
+    const map = new Map();
+    for (const k of p.keyTerms) map.set(k, resolveTerm(k, pool));
+    return map;
+  }, [p, pool]);
+
+  const pick = (keyTerm) => {
+    const hit = resolved.get(keyTerm);
+    setSelected({
+      keyTerm,
+      definition: hit?.definition || null,
+      source: hit?.source || null,
+    });
+  };
 
   return (
     <div className="space-y-5">
@@ -142,16 +206,32 @@ export default function PeriodsPage() {
           </section>
 
           <section className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
-            <h3 className="mb-2 font-serif text-lg font-bold text-ink-900">Key terms</h3>
+            <h3 className="mb-1 font-serif text-lg font-bold text-ink-900">Key terms</h3>
+            <p className="mb-3 text-xs text-ink-500">
+              Click a term to read its definition in the panel on the right.
+            </p>
             <div className="flex flex-wrap gap-2">
-              {p.keyTerms.map((t) => (
-                <span
-                  key={t}
-                  className="rounded-md border border-ink-200 bg-ink-50 px-2.5 py-1 text-xs font-medium text-ink-700"
-                >
-                  {t}
-                </span>
-              ))}
+              {p.keyTerms.map((t) => {
+                const hasDetail = !!resolved.get(t);
+                const on = selected?.keyTerm === t;
+                return (
+                  <button
+                    key={t}
+                    onClick={() => pick(t)}
+                    className={`rounded-md border px-2.5 py-1 text-xs font-medium transition-colors ${
+                      on
+                        ? "border-navy bg-navy/5 text-ink-900"
+                        : hasDetail
+                        ? "border-gold/40 bg-gold/5 text-ink-800 hover:border-gold hover:bg-gold/10"
+                        : "border-ink-200 bg-ink-50 text-ink-600 hover:border-ink-400"
+                    }`}
+                    title={hasDetail ? "Has a definition — click to view" : "No glossary entry"}
+                  >
+                    {t}
+                    {hasDetail && <span className="ml-1 text-gold">•</span>}
+                  </button>
+                );
+              })}
             </div>
           </section>
 
@@ -192,8 +272,46 @@ export default function PeriodsPage() {
           </section>
         </div>
 
-        {/* Featured figures */}
+        {/* Selected term detail + featured figures */}
         <aside className="space-y-3">
+          <div className="sticky top-16 rounded-xl border border-ink-200 bg-surface p-4 shadow-sm">
+            {selected ? (
+              <>
+                <div className="flex items-start justify-between gap-2">
+                  <h4 className="font-serif text-base font-bold leading-tight text-ink-900">
+                    {selected.keyTerm}
+                  </h4>
+                  <button
+                    onClick={() => setSelected(null)}
+                    aria-label="Close"
+                    className="shrink-0 rounded p-1 text-xs text-ink-400 hover:bg-ink-100 hover:text-ink-700"
+                  >
+                    ✕
+                  </button>
+                </div>
+                {selected.definition ? (
+                  <p className="mt-2 text-xs leading-relaxed text-ink-700">
+                    {selected.definition}
+                  </p>
+                ) : (
+                  <p className="mt-2 text-xs text-ink-500">
+                    No detailed glossary entry for this term. Try the Flashcards
+                    page for related terms and definitions.
+                  </p>
+                )}
+                {selected.source && (
+                  <p className="mt-3 text-[10px] uppercase tracking-wide text-ink-400">
+                    Source: {selected.source}
+                  </p>
+                )}
+              </>
+            ) : (
+              <p className="py-2 text-center text-xs text-ink-500">
+                Click a key term to see its definition here.
+              </p>
+            )}
+          </div>
+
           <h3 className="font-serif text-lg font-bold text-ink-900">Key figures</h3>
           {(FIGURES[p.num] || []).map((f) => (
             <FigureCard key={f.title} title={f.title} fallbackLabel={f.label} />

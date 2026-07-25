@@ -273,6 +273,23 @@ def main():
                 d[k] = (term, definition)
         extra_by_period[pnum] = d
 
+    # Headline key-term definitions (scripts/keyterm_defs.py) — these cover the
+    # curated build_data.py keyTerms that aren't in the GML glossary. They go
+    # into terms.json (so the periods page can show them) but NOT flashcards,
+    # since many are compound/grouped strings.
+    try:
+        from keyterm_defs import KEYTERM_DEFS
+    except Exception:
+        KEYTERM_DEFS = {}
+    headline_by_period = {}
+    for pnum, pairs in KEYTERM_DEFS.items():
+        d = {}
+        for term, definition in pairs:
+            k = term.lower()
+            if k not in d:
+                d[k] = (term, definition)
+        headline_by_period[pnum] = d
+
     study_terms = parse_study_guide(STUDY_GUIDE)
     # attach study-guide-only terms to a period
     study_by_period = {p: [] for p in PERIOD_FILES}
@@ -293,6 +310,9 @@ def main():
         for k, (term, definition) in extra_by_period.get(pnum, {}).items():
             terms_records.append(dict(id=f"p{pnum}-{slug(term)}", period=pnum, term=term,
                                       definition=definition, source="APUSH supplement"))
+        for k, (term, definition) in headline_by_period.get(pnum, {}).items():
+            terms_records.append(dict(id=f"p{pnum}-{slug(term)}", period=pnum, term=term,
+                                      definition=definition, source="APUSH key term (curated)"))
         for k, (term, definition) in section_by_period[pnum].items():
             terms_records.append(dict(id=f"p{pnum}-{slug(term)}", period=pnum, term=term,
                                       definition=definition, source="Give Me Liberty!, section"))
