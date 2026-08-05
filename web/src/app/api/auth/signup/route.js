@@ -36,15 +36,15 @@ export async function POST(req) {
     return NextResponse.json({ error: "If you provide an email, it must be valid." }, { status: 400 });
   }
 
-  if (repo.userByUsername(username)) {
+  if (await repo.userByUsername(username)) {
     return NextResponse.json({ error: "That username is already taken." }, { status: 409 });
   }
-  if (email && repo.userByEmail(email)) {
+  if (email && (await repo.userByEmail(email))) {
     return NextResponse.json({ error: "That email is already registered." }, { status: 409 });
   }
 
   const hash = bcrypt.hashSync(password, 10);
-  const user = repo.createUser({
+  const user = await repo.createUser({
     email,
     username,
     displayName,

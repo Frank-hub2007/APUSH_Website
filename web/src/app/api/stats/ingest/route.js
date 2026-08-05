@@ -12,7 +12,7 @@ export async function POST(req) {
     if (!["event_focus", "page_view", "session_start"].includes(type)) {
       return NextResponse.json({ error: "Invalid event type." }, { status: 400 });
     }
-    repo.recordStat({
+    await repo.recordStat({
       type,
       target: target ? String(target).slice(0, 120) : null,
       period: Number.isInteger(period) ? period : null,

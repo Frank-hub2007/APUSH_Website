@@ -9,7 +9,8 @@ export async function GET(req, { params }) {
   if (!type) return NextResponse.json({ error: "Unknown content type." }, { status: 404 });
   // Content is readable by any signed-in user (middleware guarantees a session).
   await getCurrentUser();
-  return NextResponse.json({ items: type.list() });
+  const items = await type.list();
+  return NextResponse.json({ items });
 }
 
 export async function POST(req, { params }) {
@@ -18,7 +19,7 @@ export async function POST(req, { params }) {
   try {
     await requireAdmin();
     const body = await req.json();
-    const saved = type.save(body);
+    const saved = await type.save(body);
     return NextResponse.json({ ok: true, item: saved });
   } catch (e) {
     return NextResponse.json({ error: e.message || "Save failed." }, { status: e.status || 400 });

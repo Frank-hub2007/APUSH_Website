@@ -22,10 +22,10 @@ export async function PATCH(req) {
     if (name.length > 40) {
       return NextResponse.json({ error: "Display name must be 40 characters or fewer." }, { status: 400 });
     }
-    repo.setUserDisplayName(user.id, name || null);
+    await repo.setUserDisplayName(user.id, name || null);
   }
 
-  const fresh = repo.userById(user.id);
+  const fresh = await repo.userById(user.id);
   return NextResponse.json({
     ok: true,
     user: {

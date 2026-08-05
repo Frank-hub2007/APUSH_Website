@@ -13,7 +13,7 @@ export async function getCurrentUser() {
   const token = cookies().get(SESSION_COOKIE)?.value;
   const payload = await verifySession(token);
   if (!payload) return null;
-  const row = repo.userById(payload.sub);
+  const row = await repo.userById(payload.sub);
   if (!row || row.status === "disabled") return null;
   return {
     id: row.id,

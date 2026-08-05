@@ -7,7 +7,7 @@ import { requireAdmin } from "@/lib/auth/session";
 export async function GET() {
   try {
     await requireAdmin();
-    return NextResponse.json({ items: repo.allUsers() });
+    return NextResponse.json({ items: await repo.allUsers() });
   } catch (e) {
     return NextResponse.json({ error: e.message }, { status: e.status || 403 });
   }
@@ -22,10 +22,10 @@ export async function POST(req) {
       return NextResponse.json({ error: "A valid email is required." }, { status: 400 });
     if (!["admin", "guest"].includes(role))
       return NextResponse.json({ error: "Role must be admin or guest." }, { status: 400 });
-    if (repo.userByEmail(cleanEmail))
+    if (await repo.userByEmail(cleanEmail))
       return NextResponse.json({ error: "That email is already on the list." }, { status: 409 });
 
-    const user = repo.createUser({ email: cleanEmail, role, status: "pending" });
+    const user = await repo.createUser({ email: cleanEmail, role, status: "pending" });
     return NextResponse.json({ ok: true, item: user });
   } catch (e) {
     return NextResponse.json({ error: e.message }, { status: e.status || 400 });

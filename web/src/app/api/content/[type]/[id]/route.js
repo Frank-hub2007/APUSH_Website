@@ -11,7 +11,7 @@ export async function PATCH(req, { params }) {
     await requireAdmin();
     const body = await req.json();
     // Preserve the id from the path (quizzes use numeric ids).
-    const saved = type.save({ ...body, id: params.id });
+    const saved = await type.save({ ...body, id: params.id });
     return NextResponse.json({ ok: true, item: saved });
   } catch (e) {
     return NextResponse.json({ error: e.message || "Update failed." }, { status: e.status || 400 });
@@ -23,7 +23,7 @@ export async function DELETE(_req, { params }) {
   if (!type) return NextResponse.json({ error: "Unknown content type." }, { status: 404 });
   try {
     await requireAdmin();
-    type.remove(params.id);
+    await type.remove(params.id);
     return NextResponse.json({ ok: true });
   } catch (e) {
     return NextResponse.json({ error: e.message || "Delete failed." }, { status: e.status || 400 });

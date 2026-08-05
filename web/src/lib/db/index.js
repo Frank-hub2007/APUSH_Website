@@ -1,73 +1,97 @@
 // src/lib/db/index.js
 // ----------------------------------------------------------------------------
-// SQLite repository for the APUSH Atlas. All server-side data access (content,
-// users/invites, stats) goes through here so the underlying engine can be
-// swapped (e.g. to Postgres for serverless) by replacing this one file.
+// PostgreSQL repository for the APUSH Atlas. All server-side data access
+// (content, users/invites, stats) goes through here so the underlying engine
+// can be swapped by replacing this one file.
 //
-// IMPORTANT: this module imports `better-sqlite3`, a native Node addon. Call
-// getDb()/repo ONLY from the Node runtime — API route handlers
-// (src/app/api/**), server components, and scripts (seed.mjs). NEVER from
-// middleware.js (Edge runtime) or client components ("use client").
+// Driver: `pg` (node-postgres), via a small connection Pool. On serverless
+// hosts (Vercel) point `DATABASE_URL` at a POOLED connection string (PgBouncer
+// / Supavisor / Neon pooler) and keep `max` small — each function instance gets
+// its own pool.
 //
-// The connection is opened LAZILY (on first getDb() call), not at import time.
-// This matters because Next.js imports route modules during `next build` to
-// collect page data; opening the DB at import would deadlock the build.
+// IMPORTANT: import this module only from the Node runtime — API route
+// handlers, server components, and scripts. NEVER from middleware.js (Edge) or
+// client components. The pool is created lazily on first query, so importing
+// the module (as `next build` does to collect page data) does NOT connect.
 // ----------------------------------------------------------------------------
-import Database from "better-sqlite3";
-import { mkdirSync } from "node:fs";
-import { dirname, join } from "node:path";
+import pg from "pg";
 
-const DB_PATH = process.env.DB_PATH || join(process.cwd(), ".data", "apush.db");
+const { Pool } = pg;
 
-let _db = null;
+let _pool = globalThis.__apushPg ?? null;
 
-function open() {
-  mkdirSync(dirname(DB_PATH), { recursive: true });
-  const conn = new Database(DB_PATH);
-  conn.pragma("journal_mode = WAL");
-  conn.pragma("foreign_keys = ON");
-  initSchema(conn);
-  migrateUsers(conn);
-  return conn;
-}
-
-// Lazily open (and cache) the connection. Idempotent across hot reloads in dev
-// via globalThis; in a single server process all requests share one connection.
-export function getDb() {
-  if (_db) return _db;
-  _db = globalThis.__apushDb ?? null;
-  if (!_db) {
-    _db = open();
-    if (process.env.NODE_ENV !== "production") globalThis.__apushDb = _db;
+function getPool() {
+  if (_pool) return _pool;
+  if (!process.env.DATABASE_URL) {
+    throw new Error(
+      "DATABASE_URL is not set. Set it to a Postgres connection string (see .env.example)."
+    );
   }
-  return _db;
+  _pool = new Pool({
+    connectionString: process.env.DATABASE_URL,
+    max: 5, // small pool — serverless-friendly; use the pooled DB URL
+  });
+  if (process.env.NODE_ENV !== "production") globalThis.__apushPg = _pool;
+  return _pool;
+}
+
+// `query` is the single entry point the repository uses.
+export function query(text, params) {
+  return getPool().query(text, params);
+}
+
+// For scripts that need transactional multi-statement control.
+export function getPoolClient() {
+  return getPool().connect();
+}
+
+export async function closePool() {
+  if (_pool) {
+    await _pool.end();
+    _pool = null;
+    globalThis.__apushPg = null;
+  }
 }
 
 // ---------------------------------------------------------------------------
-// Schema
+// Schema — created/updated by ensureSchema() (called from scripts/seed.mjs).
+// Idempotent (IF NOT EXISTS). JSON-shaped columns are TEXT holding a JSON
+// string so the existing J()/Jstr() mappers work unchanged.
 // ---------------------------------------------------------------------------
-function initSchema(conn) {
-  conn.exec(`
+export async function ensureSchema() {
+  const pool = getPool();
+  await pool.query(`
     CREATE TABLE IF NOT EXISTS users (
-      id            INTEGER PRIMARY KEY AUTOINCREMENT,
-      email         TEXT UNIQUE COLLATE NOCASE,
-      username      TEXT UNIQUE COLLATE NOCASE,
+      id            SERIAL PRIMARY KEY,
+      email         TEXT,
+      username      TEXT,
       display_name  TEXT,
       password_hash TEXT,
       role          TEXT NOT NULL DEFAULT 'visitor'
                     CHECK (role IN ('admin','visitor')),
       status        TEXT NOT NULL DEFAULT 'pending'
                     CHECK (status IN ('pending','active','disabled')),
-      created_at    INTEGER NOT NULL DEFAULT (unixepoch())
+      created_at    BIGINT NOT NULL DEFAULT (EXTRACT(EPOCH FROM NOW())::bigint)
     );
+  `);
+  // Functional (case-insensitive) unique indexes; allow multiple NULLs.
+  await pool.query(
+    `CREATE UNIQUE INDEX IF NOT EXISTS users_email_lower ON users (LOWER(email)) WHERE email IS NOT NULL;`
+  );
+  await pool.query(
+    `CREATE UNIQUE INDEX IF NOT EXISTS users_username_lower ON users (LOWER(username)) WHERE username IS NOT NULL;`
+  );
+  // Tidy any legacy role value (no-op on a fresh DB).
+  await pool.query("UPDATE users SET role = 'visitor' WHERE role = 'guest';");
 
+  await pool.query(`
     CREATE TABLE IF NOT EXISTS events (
       id            TEXT PRIMARY KEY,
       period        INTEGER NOT NULL,
       year          INTEGER NOT NULL,
       title         TEXT NOT NULL,
-      lat           REAL NOT NULL,
-      lng           REAL NOT NULL,
+      lat           DOUBLE PRECISION NOT NULL,
+      lng           DOUBLE PRECISION NOT NULL,
       city          TEXT,
       description   TEXT,
       ap_theme      TEXT,
@@ -78,7 +102,8 @@ function initSchema(conn) {
     );
     CREATE INDEX IF NOT EXISTS idx_events_period ON events(period);
     CREATE INDEX IF NOT EXISTS idx_events_year ON events(year);
-
+  `);
+  await pool.query(`
     CREATE TABLE IF NOT EXISTS flashcards (
       id     TEXT PRIMARY KEY,
       period INTEGER NOT NULL,
@@ -87,9 +112,10 @@ function initSchema(conn) {
       source TEXT
     );
     CREATE INDEX IF NOT EXISTS idx_flashcards_period ON flashcards(period);
-
+  `);
+  await pool.query(`
     CREATE TABLE IF NOT EXISTS quizzes (
-      id                   INTEGER PRIMARY KEY AUTOINCREMENT,
+      id                   SERIAL PRIMARY KEY,
       period               INTEGER NOT NULL,
       stem                 TEXT NOT NULL,
       options              TEXT NOT NULL,
@@ -99,7 +125,8 @@ function initSchema(conn) {
       review_status        TEXT NOT NULL DEFAULT 'seed'
     );
     CREATE INDEX IF NOT EXISTS idx_quizzes_period ON quizzes(period);
-
+  `);
+  await pool.query(`
     CREATE TABLE IF NOT EXISTS frq (
       id            TEXT PRIMARY KEY,
       period        INTEGER NOT NULL,
@@ -109,7 +136,8 @@ function initSchema(conn) {
       review_status TEXT NOT NULL DEFAULT 'seed'
     );
     CREATE INDEX IF NOT EXISTS idx_frq_period ON frq(period);
-
+  `);
+  await pool.query(`
     CREATE TABLE IF NOT EXISTS terms (
       id         TEXT PRIMARY KEY,
       period     INTEGER NOT NULL,
@@ -118,13 +146,14 @@ function initSchema(conn) {
       source     TEXT
     );
     CREATE INDEX IF NOT EXISTS idx_terms_period ON terms(period);
-
+  `);
+  await pool.query(`
     CREATE TABLE IF NOT EXISTS stats_events (
-      id     INTEGER PRIMARY KEY AUTOINCREMENT,
+      id     SERIAL PRIMARY KEY,
       type   TEXT NOT NULL CHECK (type IN ('event_focus','page_view','session_start')),
       target TEXT,
       period INTEGER,
-      ts     INTEGER NOT NULL DEFAULT (unixepoch())
+      ts     BIGINT NOT NULL DEFAULT (EXTRACT(EPOCH FROM NOW())::bigint)
     );
     CREATE INDEX IF NOT EXISTS idx_stats_ts ON stats_events(ts);
     CREATE INDEX IF NOT EXISTS idx_stats_type_target ON stats_events(type, target);
@@ -132,52 +161,7 @@ function initSchema(conn) {
 }
 
 // ---------------------------------------------------------------------------
-// users-table migration: older DBs had no `username` column and used
-// CHECK(role IN ('admin','guest')). Rebuild once (idempotent) to add username,
-// make email optional, switch the read-only role to 'visitor', and map any
-// legacy 'guest' rows to 'visitor'. Fresh DBs already match, so this is a no-op.
-// ---------------------------------------------------------------------------
-function migrateUsers(conn) {
-  const cols = conn.prepare("PRAGMA table_info(users)").all().map((c) => c.name);
-  if (cols.includes("username")) {
-    // Already past the username rebuild. Add display_name if it's missing
-    // (databases migrated before this field existed).
-    if (!cols.includes("display_name")) {
-      conn.exec("ALTER TABLE users ADD COLUMN display_name TEXT");
-    }
-    // Normalize any stray legacy role values.
-    conn.prepare("UPDATE users SET role = 'visitor' WHERE role = 'guest'").run();
-    return;
-  }
-  conn.exec(`
-    ALTER TABLE users RENAME TO users_old;
-  `);
-  conn.exec(`
-    CREATE TABLE users (
-      id            INTEGER PRIMARY KEY AUTOINCREMENT,
-      email         TEXT UNIQUE COLLATE NOCASE,
-      username      TEXT UNIQUE COLLATE NOCASE,
-      display_name  TEXT,
-      password_hash TEXT,
-      role          TEXT NOT NULL DEFAULT 'visitor'
-                    CHECK (role IN ('admin','visitor')),
-      status        TEXT NOT NULL DEFAULT 'pending'
-                    CHECK (status IN ('pending','active','disabled')),
-      created_at    INTEGER NOT NULL DEFAULT (unixepoch())
-    );
-  `);
-  conn.exec(`
-    INSERT INTO users (id, email, username, password_hash, role, status, created_at)
-    SELECT id, email, NULL, password_hash,
-           CASE WHEN role = 'guest' THEN 'visitor' ELSE role END,
-           status, created_at
-    FROM users_old;
-    DROP TABLE users_old;
-  `);
-}
-
-// ---------------------------------------------------------------------------
-// JSON column helpers
+// JSON column helpers (columns are TEXT holding a JSON string)
 // ---------------------------------------------------------------------------
 const J = (v, fallback = []) => {
   if (v === undefined || v === null || v === "") return fallback;
@@ -250,201 +234,203 @@ const userFromRow = (r) =>
   };
 
 // ---------------------------------------------------------------------------
-// Repository. Each method opens the connection lazily via getDb() so importing
-// this module never touches the database.
+// Repository. All methods are async; callers must `await`.
 // ---------------------------------------------------------------------------
 export const repo = {
   // events
-  allEvents: () => getDb().prepare("SELECT * FROM events ORDER BY year").all().map(eventFromRow),
-  eventById: (id) => eventFromRow(getDb().prepare("SELECT * FROM events WHERE id = ?").get(id)),
-  eventsByPeriod: (p) => getDb().prepare("SELECT * FROM events WHERE period = ? ORDER BY year").all(p).map(eventFromRow),
+  allEvents: async () =>
+    (await query("SELECT * FROM events ORDER BY year")).rows.map(eventFromRow),
+  eventById: async (id) =>
+    eventFromRow((await query("SELECT * FROM events WHERE id = $1", [id])).rows[0]),
+  eventsByPeriod: async (p) =>
+    (await query("SELECT * FROM events WHERE period = $1 ORDER BY year", [p])).rows.map(eventFromRow),
 
   // flashcards
-  allFlashcards: () => getDb().prepare("SELECT * FROM flashcards ORDER BY period, id").all().map(cardFromRow),
-  flashcardsByPeriod: (p) => getDb().prepare("SELECT * FROM flashcards WHERE period = ? ORDER BY id").all(p).map(cardFromRow),
+  allFlashcards: async () =>
+    (await query("SELECT * FROM flashcards ORDER BY period, id")).rows.map(cardFromRow),
+  flashcardsByPeriod: async (p) =>
+    (await query("SELECT * FROM flashcards WHERE period = $1 ORDER BY id", [p])).rows.map(cardFromRow),
 
   // quizzes
-  allQuizzes: () => getDb().prepare("SELECT * FROM quizzes ORDER BY period, id").all().map(quizFromRow),
-  quizzesByPeriod: (p) => getDb().prepare("SELECT * FROM quizzes WHERE period = ? ORDER BY id").all(p).map(quizFromRow),
+  allQuizzes: async () =>
+    (await query("SELECT * FROM quizzes ORDER BY period, id")).rows.map(quizFromRow),
+  quizzesByPeriod: async (p) =>
+    (await query("SELECT * FROM quizzes WHERE period = $1 ORDER BY id", [p])).rows.map(quizFromRow),
 
   // frq
-  allFrq: () => getDb().prepare("SELECT * FROM frq ORDER BY period, type, id").all().map(frqFromRow),
+  allFrq: async () =>
+    (await query("SELECT * FROM frq ORDER BY period, type, id")).rows.map(frqFromRow),
 
   // terms
-  allTerms: () => getDb().prepare("SELECT * FROM terms ORDER BY period, term").all().map(termFromRow),
-  termsByPeriod: (p) => getDb().prepare("SELECT * FROM terms WHERE period = ? ORDER BY term").all(p).map(termFromRow),
+  allTerms: async () =>
+    (await query("SELECT * FROM terms ORDER BY period, term")).rows.map(termFromRow),
+  termsByPeriod: async (p) =>
+    (await query("SELECT * FROM terms WHERE period = $1 ORDER BY term", [p])).rows.map(termFromRow),
 
   // ---- users / invites ----------------------------------------------------
-  allUsers: () =>
-    getDb()
-      .prepare("SELECT * FROM users ORDER BY created_at, COALESCE(username, email)")
-      .all()
-      .map(userFromRow),
-  userByEmail: (email) => getDb().prepare("SELECT * FROM users WHERE email = ?").get(email ?? ""),
-  userByUsername: (username) =>
-    getDb().prepare("SELECT * FROM users WHERE username = ?").get(username ?? ""),
+  allUsers: async () =>
+    (await query("SELECT * FROM users ORDER BY created_at, COALESCE(username, email)")).rows.map(
+      userFromRow
+    ),
+  userByEmail: async (email) =>
+    (await query("SELECT * FROM users WHERE LOWER(email) = LOWER($1)", [email ?? ""])).rows[0],
+  userByUsername: async (username) =>
+    (await query("SELECT * FROM users WHERE LOWER(username) = LOWER($1)", [username ?? ""])).rows[0],
   // Look up by username OR email (login accepts either). Returns the raw row.
-  userByIdentifier: (identifier) => {
+  userByIdentifier: async (identifier) => {
     const id = String(identifier || "").trim();
     if (!id) return undefined;
-    return (
-      getDb().prepare("SELECT * FROM users WHERE email = ? COLLATE NOCASE").get(id) ||
-      getDb().prepare("SELECT * FROM users WHERE username = ? COLLATE NOCASE").get(id)
+    const { rows } = await query(
+      "SELECT * FROM users WHERE LOWER(email) = LOWER($1) OR LOWER(username) = LOWER($1)",
+      [id]
     );
+    return rows[0];
   },
-  userById: (id) => getDb().prepare("SELECT * FROM users WHERE id = ?").get(id),
-  createUser: ({ email = null, username = null, displayName = null, role = "visitor", status = "pending", passwordHash = null }) => {
-    getDb()
-      .prepare("INSERT INTO users (email, username, display_name, role, status, password_hash) VALUES (?,?,?,?,?,?)")
-      .run(email, username, displayName, role, status, passwordHash);
-    return repo.userById(
-      getDb().prepare("SELECT last_insert_rowid() AS id").get().id
+  userById: async (id) => (await query("SELECT * FROM users WHERE id = $1", [id])).rows[0],
+  createUser: async ({
+    email = null,
+    username = null,
+    displayName = null,
+    role = "visitor",
+    status = "pending",
+    passwordHash = null,
+  }) => {
+    const { rows } = await query(
+      `INSERT INTO users (email, username, display_name, role, status, password_hash)
+       VALUES ($1,$2,$3,$4,$5,$6) RETURNING *`,
+      [email, username, displayName, role, status, passwordHash]
     );
+    return rows[0];
   },
-  setUserDisplayName: (id, displayName) =>
-    getDb().prepare("UPDATE users SET display_name = ? WHERE id = ?").run(displayName, id),
-  setUserRole: (id, role) => getDb().prepare("UPDATE users SET role = ? WHERE id = ?").run(role, id),
-  setUserStatus: (id, status) => getDb().prepare("UPDATE users SET status = ? WHERE id = ?").run(status, id),
-  setUserPassword: (id, hash) =>
-    getDb().prepare("UPDATE users SET password_hash = ?, status = 'active' WHERE id = ?").run(hash, id),
-  deleteUser: (id) => getDb().prepare("DELETE FROM users WHERE id = ?").run(id),
+  setUserDisplayName: async (id, displayName) =>
+    query("UPDATE users SET display_name = $1 WHERE id = $2", [displayName, id]),
+  setUserRole: async (id, role) => query("UPDATE users SET role = $1 WHERE id = $2", [role, id]),
+  setUserStatus: async (id, status) =>
+    query("UPDATE users SET status = $1 WHERE id = $2", [status, id]),
+  setUserPassword: async (id, hash) =>
+    query("UPDATE users SET password_hash = $1, status = 'active' WHERE id = $2", [hash, id]),
+  deleteUser: async (id) => query("DELETE FROM users WHERE id = $1", [id]),
 
   // ---- content writes (admin) --------------------------------------------
-  upsertEvent: (e) =>
-    getDb()
-      .prepare(
-        `INSERT INTO events (id,period,year,title,lat,lng,city,description,ap_theme,significance,keywords,sources,review_status)
-         VALUES (@id,@period,@year,@title,@lat,@lng,@city,@description,@ap_theme,@significance,@keywords,@sources,@review_status)
-         ON CONFLICT(id) DO UPDATE SET
-           period=excluded.period, year=excluded.year, title=excluded.title, lat=excluded.lat,
-           lng=excluded.lng, city=excluded.city, description=excluded.description,
-           ap_theme=excluded.ap_theme, significance=excluded.significance, keywords=excluded.keywords,
-           sources=excluded.sources, review_status=excluded.review_status`
-      )
-      .run({
-        id: e.id,
-        period: e.period,
-        year: e.year,
-        title: e.title,
-        lat: e.lat,
-        lng: e.lng,
-        city: e.city ?? "",
-        description: e.description ?? "",
-        ap_theme: Jstr(e.apTheme),
-        significance: e.significance ?? "",
-        keywords: Jstr(e.keywords),
-        sources: e.sources ?? "",
-        review_status: e.reviewStatus ?? "seed",
-      }),
-  deleteEvent: (id) => getDb().prepare("DELETE FROM events WHERE id = ?").run(id),
+  upsertEvent: async (e) =>
+    query(
+      `INSERT INTO events (id,period,year,title,lat,lng,city,description,ap_theme,significance,keywords,sources,review_status)
+       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13)
+       ON CONFLICT(id) DO UPDATE SET
+         period=EXCLUDED.period, year=EXCLUDED.year, title=EXCLUDED.title, lat=EXCLUDED.lat,
+         lng=EXCLUDED.lng, city=EXCLUDED.city, description=EXCLUDED.description,
+         ap_theme=EXCLUDED.ap_theme, significance=EXCLUDED.significance, keywords=EXCLUDED.keywords,
+         sources=EXCLUDED.sources, review_status=EXCLUDED.review_status`,
+      [
+        e.id,
+        e.period,
+        e.year,
+        e.title,
+        e.lat,
+        e.lng,
+        e.city ?? "",
+        e.description ?? "",
+        Jstr(e.apTheme),
+        e.significance ?? "",
+        Jstr(e.keywords),
+        e.sources ?? "",
+        e.reviewStatus ?? "seed",
+      ]
+    ),
+  deleteEvent: async (id) => query("DELETE FROM events WHERE id = $1", [id]),
 
-  upsertFlashcard: (c) =>
-    getDb()
-      .prepare(
-        `INSERT INTO flashcards (id,period,front,back,source)
-         VALUES (@id,@period,@front,@back,@source)
-         ON CONFLICT(id) DO UPDATE SET
-           period=excluded.period, front=excluded.front, back=excluded.back, source=excluded.source`
-      )
-      .run({ id: c.id, period: c.period, front: c.front, back: c.back, source: c.source ?? null }),
-  deleteFlashcard: (id) => getDb().prepare("DELETE FROM flashcards WHERE id = ?").run(id),
+  upsertFlashcard: async (c) =>
+    query(
+      `INSERT INTO flashcards (id,period,front,back,source)
+       VALUES ($1,$2,$3,$4,$5)
+       ON CONFLICT(id) DO UPDATE SET
+         period=EXCLUDED.period, front=EXCLUDED.front, back=EXCLUDED.back, source=EXCLUDED.source`,
+      [c.id, c.period, c.front, c.back, c.source ?? null]
+    ),
+  deleteFlashcard: async (id) => query("DELETE FROM flashcards WHERE id = $1", [id]),
 
-  upsertQuiz: (q) => {
+  upsertQuiz: async (q) => {
+    const optExp = q.optionExplanations ? Jstr(q.optionExplanations) : null;
     if (q.id) {
-      getDb()
-        .prepare(
-          `INSERT INTO quizzes (id,period,stem,options,answer,explanation,option_explanations,review_status)
-           VALUES (@id,@period,@stem,@options,@answer,@explanation,@option_explanations,@review_status)
-           ON CONFLICT(id) DO UPDATE SET
-             period=excluded.period, stem=excluded.stem, options=excluded.options, answer=excluded.answer,
-             explanation=excluded.explanation, option_explanations=excluded.option_explanations,
-             review_status=excluded.review_status`
-        )
-        .run({
-          id: q.id, period: q.period, stem: q.stem, options: Jstr(q.options), answer: q.answer,
-          explanation: q.explanation ?? "", option_explanations: q.optionExplanations ? Jstr(q.optionExplanations) : null,
-          review_status: q.reviewStatus ?? "seed",
-        });
+      await query(
+        `INSERT INTO quizzes (id,period,stem,options,answer,explanation,option_explanations,review_status)
+         VALUES ($1,$2,$3,$4,$5,$6,$7,$8)
+         ON CONFLICT(id) DO UPDATE SET
+           period=EXCLUDED.period, stem=EXCLUDED.stem, options=EXCLUDED.options, answer=EXCLUDED.answer,
+           explanation=EXCLUDED.explanation, option_explanations=EXCLUDED.option_explanations,
+           review_status=EXCLUDED.review_status`,
+        [q.id, q.period, q.stem, Jstr(q.options), q.answer, q.explanation ?? "", optExp, q.reviewStatus ?? "seed"]
+      );
       return q.id;
     }
-    const info = getDb()
-      .prepare(
-        `INSERT INTO quizzes (period,stem,options,answer,explanation,option_explanations,review_status)
-         VALUES (@period,@stem,@options,@answer,@explanation,@option_explanations,@review_status)`
-      )
-      .run({
-        period: q.period, stem: q.stem, options: Jstr(q.options), answer: q.answer,
-        explanation: q.explanation ?? "", option_explanations: q.optionExplanations ? Jstr(q.optionExplanations) : null,
-        review_status: q.reviewStatus ?? "seed",
-      });
-    return Number(info.lastInsertRowid);
+    const { rows } = await query(
+      `INSERT INTO quizzes (period,stem,options,answer,explanation,option_explanations,review_status)
+       VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING id`,
+      [q.period, q.stem, Jstr(q.options), q.answer, q.explanation ?? "", optExp, q.reviewStatus ?? "seed"]
+    );
+    return rows[0].id;
   },
-  deleteQuiz: (id) => getDb().prepare("DELETE FROM quizzes WHERE id = ?").run(id),
+  deleteQuiz: async (id) => query("DELETE FROM quizzes WHERE id = $1", [id]),
 
-  upsertFrq: (f) =>
-    getDb()
-      .prepare(
-        `INSERT INTO frq (id,period,type,prompt,notes,review_status)
-         VALUES (@id,@period,@type,@prompt,@notes,@review_status)
-         ON CONFLICT(id) DO UPDATE SET
-           period=excluded.period, type=excluded.type, prompt=excluded.prompt,
-           notes=excluded.notes, review_status=excluded.review_status`
-      )
-      .run({
-        id: f.id, period: f.period, type: f.type, prompt: f.prompt,
-        notes: f.notes ?? null, review_status: f.reviewStatus ?? "seed",
-      }),
-  deleteFrq: (id) => getDb().prepare("DELETE FROM frq WHERE id = ?").run(id),
+  upsertFrq: async (f) =>
+    query(
+      `INSERT INTO frq (id,period,type,prompt,notes,review_status)
+       VALUES ($1,$2,$3,$4,$5,$6)
+       ON CONFLICT(id) DO UPDATE SET
+         period=EXCLUDED.period, type=EXCLUDED.type, prompt=EXCLUDED.prompt,
+         notes=EXCLUDED.notes, review_status=EXCLUDED.review_status`,
+      [f.id, f.period, f.type, f.prompt, f.notes ?? null, f.reviewStatus ?? "seed"]
+    ),
+  deleteFrq: async (id) => query("DELETE FROM frq WHERE id = $1", [id]),
 
-  upsertTerm: (t) =>
-    getDb()
-      .prepare(
-        `INSERT INTO terms (id,period,term,definition,source)
-         VALUES (@id,@period,@term,@definition,@source)
-         ON CONFLICT(id) DO UPDATE SET
-           period=excluded.period, term=excluded.term, definition=excluded.definition, source=excluded.source`
-      )
-      .run({ id: t.id, period: t.period, term: t.term, definition: t.definition, source: t.source ?? null }),
-  deleteTerm: (id) => getDb().prepare("DELETE FROM terms WHERE id = ?").run(id),
+  upsertTerm: async (t) =>
+    query(
+      `INSERT INTO terms (id,period,term,definition,source)
+       VALUES ($1,$2,$3,$4,$5)
+       ON CONFLICT(id) DO UPDATE SET
+         period=EXCLUDED.period, term=EXCLUDED.term, definition=EXCLUDED.definition, source=EXCLUDED.source`,
+      [t.id, t.period, t.term, t.definition, t.source ?? null]
+    ),
+  deleteTerm: async (id) => query("DELETE FROM terms WHERE id = $1", [id]),
 
   // ---- stats --------------------------------------------------------------
-  recordStat: ({ type, target = null, period = null }) => {
+  recordStat: async ({ type, target = null, period = null }) => {
     if (!["event_focus", "page_view", "session_start"].includes(type)) return;
-    getDb()
-      .prepare("INSERT INTO stats_events (type, target, period) VALUES (?,?,?)")
-      .run(type, target, period);
+    await query("INSERT INTO stats_events (type, target, period) VALUES ($1,$2,$3)", [
+      type,
+      target,
+      period,
+    ]);
   },
-  statsSummary: () => {
-    const db = getDb();
-    const eventFocus = db
-      .prepare(
-        `SELECT target, period, COUNT(*) n FROM stats_events
-         WHERE type='event_focus' GROUP BY target ORDER BY n DESC LIMIT 20`
+  statsSummary: async () => {
+    const eventFocus = (
+      await query(
+        `SELECT target, period, COUNT(*)::int AS n FROM stats_events
+         WHERE type='event_focus' GROUP BY target, period ORDER BY n DESC LIMIT 20`
       )
-      .all();
-    const perPeriod = db
-      .prepare(
-        `SELECT period, COUNT(*) n FROM stats_events
+    ).rows;
+    const perPeriod = (
+      await query(
+        `SELECT period, COUNT(*)::int AS n FROM stats_events
          WHERE type='event_focus' GROUP BY period ORDER BY period`
       )
-      .all();
-    const pageViews = db
-      .prepare(
-        `SELECT target, COUNT(*) n FROM stats_events
+    ).rows;
+    const pageViews = (
+      await query(
+        `SELECT target, COUNT(*)::int AS n FROM stats_events
          WHERE type='page_view' GROUP BY target ORDER BY n DESC LIMIT 15`
       )
-      .all();
-    const totals = db
-      .prepare(`SELECT type, COUNT(*) n FROM stats_events GROUP BY type`)
-      .all()
-      .reduce((acc, r) => ((acc[r.type] = r.n), acc), {});
-    const daily = db
-      .prepare(
-        `SELECT (ts/86400) day, COUNT(*) n FROM stats_events
+    ).rows;
+    const totalsRows = (
+      await query(`SELECT type, COUNT(*)::int AS n FROM stats_events GROUP BY type`)
+    ).rows;
+    const totals = totalsRows.reduce((acc, r) => ((acc[r.type] = r.n), acc), {});
+    const daily = (
+      await query(
+        `SELECT (ts / 86400)::int AS day, COUNT(*)::int AS n FROM stats_events
          WHERE type='page_view' GROUP BY day ORDER BY day DESC LIMIT 14`
       )
-      .all()
-      .reverse(); // chronological for charting
+    ).rows.reverse(); // chronological for charting
     return { eventFocus, perPeriod, pageViews, totals, daily };
   },
 };

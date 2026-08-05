@@ -29,23 +29,36 @@ JSON and is enriched from Eric Foner's *Give Me Liberty!* glossaries.
 
 ## 🚀 Quick start
 
-Requirements: **Node.js 18.17+** (20/22 LTS recommended) and npm.
+Requirements: **Node.js 18.17+** (20/22 LTS recommended), npm, and a **Postgres**
+database. For local dev, the easiest is a one-shot Docker container:
+
+```bash
+docker run -d --name apush-pg -p 5432:5432 \
+  -e POSTGRES_DB=apush -e POSTGRES_PASSWORD=postgres postgres:16
+```
+
+(No Docker? Create a free DB on [Neon](https://neon.tech) or
+[Supabase](https://supabase.com) and use its connection string.)
+
+Then:
 
 ```bash
 cd web
-cp .env.example .env.local     # set AUTH_SECRET + admin password (see file)
+cp .env.example .env.local     # set DATABASE_URL, AUTH_SECRET, admin password
 npm install
-npm run seed                   # create the SQLite DB + default admin
+npm run seed                   # create Postgres schema + load content + admin
 npm run dev                    # http://localhost:3000
 ```
+
+`DATABASE_URL` example (local Docker): `postgresql://postgres:postgres@localhost:5432/apush`.
 
 Then open the site — first-time visitors are sent to **/signup** to create a
 visitor account, or sign in with the seeded admin:
 
 > **Username:** `admin`  ·  **Password:** `ChangeMeBeforeDeploy`  *(demo only — change before deploy)*
 
-See **[DEPLOYMENT.md](./DEPLOYMENT.md)** for the full, from-scratch walkthrough
-(local server, Render/Railway/Fly, Docker, and the Postgres path for serverless).
+See **[DEPLOYMENT.md](./DEPLOYMENT.md)** for the full, from-scratch walkthrough,
+including **Vercel** (Vercel Postgres / Neon).
 
 ---
 

@@ -106,61 +106,62 @@ function normalizeTerm(t) {
 export const CONTENT = {
   events: {
     label: "Events (atlas)",
-    list: () => repo.allEvents(),
-    save: (e) => {
+    list: async () => repo.allEvents(),
+    save: async (e) => {
       const clean = normalizeEvent(e);
-      repo.upsertEvent(clean);
+      await repo.upsertEvent(clean);
       return repo.eventById(clean.id);
     },
-    remove: (id) => repo.deleteEvent(id),
+    remove: async (id) => repo.deleteEvent(id),
     idOf: (r) => r.id,
     fields: FIELDS.events,
   },
   flashcards: {
     label: "Flashcards",
-    list: () => repo.allFlashcards(),
-    save: (c) => {
+    list: async () => repo.allFlashcards(),
+    save: async (c) => {
       const clean = normalizeFlashcard(c);
-      repo.upsertFlashcard(clean);
+      await repo.upsertFlashcard(clean);
       return clean;
     },
-    remove: (id) => repo.deleteFlashcard(id),
+    remove: async (id) => repo.deleteFlashcard(id),
     idOf: (r) => r.id,
     fields: FIELDS.flashcards,
   },
   quizzes: {
     label: "MCQ quizzes",
-    list: () => repo.allQuizzes(),
-    save: (q) => {
+    list: async () => repo.allQuizzes(),
+    save: async (q) => {
       const clean = normalizeQuiz(q);
-      const id = repo.upsertQuiz(clean);
-      return repo.allQuizzes().find((x) => x.id === id);
+      const id = await repo.upsertQuiz(clean);
+      const all = await repo.allQuizzes();
+      return all.find((x) => x.id === id);
     },
-    remove: (id) => repo.deleteQuiz(id),
+    remove: async (id) => repo.deleteQuiz(id),
     idOf: (r) => r.id,
     fields: FIELDS.quizzes,
   },
   frq: {
     label: "LEQ / DBQ / SAQ",
-    list: () => repo.allFrq(),
-    save: (f) => {
+    list: async () => repo.allFrq(),
+    save: async (f) => {
       const clean = normalizeFrq(f);
-      repo.upsertFrq(clean);
+      await repo.upsertFrq(clean);
       return clean;
     },
-    remove: (id) => repo.deleteFrq(id),
+    remove: async (id) => repo.deleteFrq(id),
     idOf: (r) => r.id,
     fields: FIELDS.frq,
   },
   terms: {
     label: "Key terms",
-    list: () => repo.allTerms(),
-    save: (t) => {
+    list: async () => repo.allTerms(),
+    save: async (t) => {
       const clean = normalizeTerm(t);
-      repo.upsertTerm(clean);
+      await repo.upsertTerm(clean);
       return clean;
     },
-    remove: (id) => repo.deleteTerm(id),
+    remove: async (id) => repo.deleteTerm(id),
     idOf: (r) => r.id,
     fields: FIELDS.terms,
   },

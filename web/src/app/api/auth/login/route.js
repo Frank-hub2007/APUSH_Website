@@ -15,7 +15,7 @@ export async function POST(req) {
   // Accept either { identifier } or the legacy { email } field.
   const lookup = String(identifier ?? email ?? "").trim();
 
-  const user = repo.userByIdentifier(lookup);
+  const user = await repo.userByIdentifier(lookup);
   if (!user || !user.password_hash) {
     return NextResponse.json(
       { error: "No account matches. Sign up first, or check your username/email." },
