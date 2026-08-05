@@ -19,10 +19,16 @@ export async function POST(req) {
   try {
     user = await repo.userByIdentifier(lookup);
   } catch (e) {
-    // DB unreachable (e.g. DATABASE_URL not set on the host) — surface a
-    // readable error instead of an opaque 500.
+    // DB unreachable (e.g. DATABASE_URL not set on the host, or connection
+    // refused). Surface a specific message + log the real error for Vercel.
+    console.error("[auth/login] DB error:", e);
+    const notConfigured = /DATABASE_URL/i.test(e?.message || "");
     return NextResponse.json(
-      { error: "Login is unavailable right now (database not reachable)." },
+      {
+        error: notConfigured
+          ? "Database is not configured on the server (DATABASE_URL is not set)."
+          : "Could not connect to the database from the server.",
+      },
       { status: 503 }
     );
   }

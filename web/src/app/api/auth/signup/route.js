@@ -36,22 +36,35 @@ export async function POST(req) {
     return NextResponse.json({ error: "If you provide an email, it must be valid." }, { status: 400 });
   }
 
-  if (await repo.userByUsername(username)) {
-    return NextResponse.json({ error: "That username is already taken." }, { status: 409 });
+  let user;
+  try {
+    if (await repo.userByUsername(username)) {
+      return NextResponse.json({ error: "That username is already taken." }, { status: 409 });
+    }
+    if (email && (await repo.userByEmail(email))) {
+      return NextResponse.json({ error: "That email is already registered." }, { status: 409 });
+    }
+    const hash = bcrypt.hashSync(password, 10);
+    user = await repo.createUser({
+      email,
+      username,
+      displayName,
+      role: "visitor",
+      status: "active",
+      passwordHash: hash,
+    });
+  } catch (e) {
+    console.error("[auth/signup] DB error:", e);
+    const notConfigured = /DATABASE_URL/i.test(e?.message || "");
+    return NextResponse.json(
+      {
+        error: notConfigured
+          ? "Database is not configured on the server (DATABASE_URL is not set)."
+          : "Could not connect to the database from the server.",
+      },
+      { status: 503 }
+    );
   }
-  if (email && (await repo.userByEmail(email))) {
-    return NextResponse.json({ error: "That email is already registered." }, { status: 409 });
-  }
-
-  const hash = bcrypt.hashSync(password, 10);
-  const user = await repo.createUser({
-    email,
-    username,
-    displayName,
-    role: "visitor",
-    status: "active",
-    passwordHash: hash,
-  });
 
   const token = await signSession({
     id: user.id,
