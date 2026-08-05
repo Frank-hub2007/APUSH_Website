@@ -28,21 +28,6 @@ function LoginForm() {
     if (user) router.replace(params.get("next") || (user.role === "admin" ? "/admin" : "/"));
   }, [user, router, params]);
 
-  // First-time visitors (no account ever created on this browser) land on the
-  // sign-up page instead, unless they explicitly asked for login via ?next=.
-  useEffect(() => {
-    try {
-      const seen = window.localStorage.getItem("apush_account_created");
-      const hasNext = !!params.get("next");
-      if (!seen && !hasNext) {
-        router.replace("/signup");
-      }
-    } catch {
-      /* ignore */
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
   const submit = async (e) => {
     e.preventDefault();
     setBusy(true);
