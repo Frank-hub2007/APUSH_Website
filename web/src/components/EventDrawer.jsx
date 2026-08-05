@@ -40,7 +40,7 @@ export default function EventDrawer({ event, onClose }) {
             >
               Period {event.period} · {p?.years}
             </span>
-            <span className="font-serif text-sm font-semibold text-gold">{event.year}</span>
+            <span className="font-serif text-sm font-semibold text-goldstrong">{event.year}</span>
             <span
               className={`rounded px-1.5 py-0.5 text-[10px] font-semibold uppercase ${
                 STATUS_STYLES[event.reviewStatus] || STATUS_STYLES.seed

@@ -94,7 +94,7 @@ export default function FrqPage() {
               <ul className="mt-2 space-y-1 text-xs text-ink-700">
                 {g.points.map((pt, i) => (
                   <li key={i} className="flex gap-1.5">
-                    <span className="text-gold">•</span>
+                    <span className="text-goldstrong">•</span>
                     <span>{pt}</span>
                   </li>
                 ))}

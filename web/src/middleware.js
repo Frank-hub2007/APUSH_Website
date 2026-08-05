@@ -13,7 +13,7 @@ import { verifySession, SESSION_COOKIE } from "@/lib/auth/jwt";
 const ADMIN_PAGES = ["/admin", "/stats"];
 // Routes where EVERY method is admin-only.
 const ADMIN_API = ["/api/invites"];
-const PUBLIC = ["/login", "/api/auth", "/api/session"];
+const PUBLIC = ["/login", "/signup", "/api/auth", "/api/session"];
 
 const isUnder = (pathname, base) => pathname === base || pathname.startsWith(base + "/");
 
@@ -28,10 +28,10 @@ export async function middleware(req) {
   const token = req.cookies.get(SESSION_COOKIE)?.value;
   const session = token ? await verifySession(token) : null;
 
-  // Public paths: login page, auth + session endpoints.
+  // Public paths: login/signup pages, auth + session endpoints.
   if (PUBLIC.some((p) => isUnder(pathname, p))) {
-    // If already signed in and hitting /login, bounce to home.
-    if (session && pathname === "/login") {
+    // If already signed in and hitting /login or /signup, bounce to home.
+    if (session && (pathname === "/login" || pathname === "/signup")) {
       const url = req.nextUrl.clone();
       url.pathname = "/";
       return NextResponse.redirect(url);

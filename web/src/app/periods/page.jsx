@@ -228,7 +228,7 @@ export default function PeriodsPage() {
                     title={hasDetail ? "Has a definition — click to view" : "No glossary entry"}
                   >
                     {t}
-                    {hasDetail && <span className="ml-1 text-gold">•</span>}
+                    {hasDetail && <span className="ml-1 text-goldstrong">•</span>}
                   </button>
                 );
               })}
@@ -262,7 +262,7 @@ export default function PeriodsPage() {
                       <span className="font-serif text-sm font-semibold text-ink-900">
                         {t.name}
                       </span>
-                      {focus && <span className="text-[10px] text-gold">★ focus</span>}
+                      {focus && <span className="text-[10px] text-goldstrong">★ focus</span>}
                     </div>
                     <p className="mt-1 text-xs text-ink-600">{t.blurb}</p>
                   </div>

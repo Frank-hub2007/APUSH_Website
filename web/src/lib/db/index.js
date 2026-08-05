@@ -27,6 +27,7 @@ function open() {
   conn.pragma("journal_mode = WAL");
   conn.pragma("foreign_keys = ON");
   initSchema(conn);
+  migrateUsers(conn);
   return conn;
 }
 
@@ -49,10 +50,12 @@ function initSchema(conn) {
   conn.exec(`
     CREATE TABLE IF NOT EXISTS users (
       id            INTEGER PRIMARY KEY AUTOINCREMENT,
-      email         TEXT NOT NULL UNIQUE COLLATE NOCASE,
+      email         TEXT UNIQUE COLLATE NOCASE,
+      username      TEXT UNIQUE COLLATE NOCASE,
+      display_name  TEXT,
       password_hash TEXT,
-      role          TEXT NOT NULL DEFAULT 'guest'
-                    CHECK (role IN ('admin','guest')),
+      role          TEXT NOT NULL DEFAULT 'visitor'
+                    CHECK (role IN ('admin','visitor')),
       status        TEXT NOT NULL DEFAULT 'pending'
                     CHECK (status IN ('pending','active','disabled')),
       created_at    INTEGER NOT NULL DEFAULT (unixepoch())
@@ -129,6 +132,51 @@ function initSchema(conn) {
 }
 
 // ---------------------------------------------------------------------------
+// users-table migration: older DBs had no `username` column and used
+// CHECK(role IN ('admin','guest')). Rebuild once (idempotent) to add username,
+// make email optional, switch the read-only role to 'visitor', and map any
+// legacy 'guest' rows to 'visitor'. Fresh DBs already match, so this is a no-op.
+// ---------------------------------------------------------------------------
+function migrateUsers(conn) {
+  const cols = conn.prepare("PRAGMA table_info(users)").all().map((c) => c.name);
+  if (cols.includes("username")) {
+    // Already past the username rebuild. Add display_name if it's missing
+    // (databases migrated before this field existed).
+    if (!cols.includes("display_name")) {
+      conn.exec("ALTER TABLE users ADD COLUMN display_name TEXT");
+    }
+    // Normalize any stray legacy role values.
+    conn.prepare("UPDATE users SET role = 'visitor' WHERE role = 'guest'").run();
+    return;
+  }
+  conn.exec(`
+    ALTER TABLE users RENAME TO users_old;
+  `);
+  conn.exec(`
+    CREATE TABLE users (
+      id            INTEGER PRIMARY KEY AUTOINCREMENT,
+      email         TEXT UNIQUE COLLATE NOCASE,
+      username      TEXT UNIQUE COLLATE NOCASE,
+      display_name  TEXT,
+      password_hash TEXT,
+      role          TEXT NOT NULL DEFAULT 'visitor'
+                    CHECK (role IN ('admin','visitor')),
+      status        TEXT NOT NULL DEFAULT 'pending'
+                    CHECK (status IN ('pending','active','disabled')),
+      created_at    INTEGER NOT NULL DEFAULT (unixepoch())
+    );
+  `);
+  conn.exec(`
+    INSERT INTO users (id, email, username, password_hash, role, status, created_at)
+    SELECT id, email, NULL, password_hash,
+           CASE WHEN role = 'guest' THEN 'visitor' ELSE role END,
+           status, created_at
+    FROM users_old;
+    DROP TABLE users_old;
+  `);
+}
+
+// ---------------------------------------------------------------------------
 // JSON column helpers
 // ---------------------------------------------------------------------------
 const J = (v, fallback = []) => {
@@ -193,6 +241,8 @@ const userFromRow = (r) =>
   r && {
     id: r.id,
     email: r.email,
+    username: r.username,
+    displayName: r.display_name ?? null,
     role: r.role,
     status: r.status,
     hasPassword: !!r.password_hash,
@@ -225,15 +275,34 @@ export const repo = {
   termsByPeriod: (p) => getDb().prepare("SELECT * FROM terms WHERE period = ? ORDER BY term").all(p).map(termFromRow),
 
   // ---- users / invites ----------------------------------------------------
-  allUsers: () => getDb().prepare("SELECT * FROM users ORDER BY created_at, email").all().map(userFromRow),
-  userByEmail: (email) => getDb().prepare("SELECT * FROM users WHERE email = ?").get(email ?? ""),
-  userById: (id) => getDb().prepare("SELECT * FROM users WHERE id = ?").get(id),
-  createUser: ({ email, role = "guest", status = "pending", passwordHash = null }) => {
+  allUsers: () =>
     getDb()
-      .prepare("INSERT INTO users (email, role, status, password_hash) VALUES (?,?,?,?)")
-      .run(email, role, status, passwordHash);
-    return repo.userByEmail(email);
+      .prepare("SELECT * FROM users ORDER BY created_at, COALESCE(username, email)")
+      .all()
+      .map(userFromRow),
+  userByEmail: (email) => getDb().prepare("SELECT * FROM users WHERE email = ?").get(email ?? ""),
+  userByUsername: (username) =>
+    getDb().prepare("SELECT * FROM users WHERE username = ?").get(username ?? ""),
+  // Look up by username OR email (login accepts either). Returns the raw row.
+  userByIdentifier: (identifier) => {
+    const id = String(identifier || "").trim();
+    if (!id) return undefined;
+    return (
+      getDb().prepare("SELECT * FROM users WHERE email = ? COLLATE NOCASE").get(id) ||
+      getDb().prepare("SELECT * FROM users WHERE username = ? COLLATE NOCASE").get(id)
+    );
   },
+  userById: (id) => getDb().prepare("SELECT * FROM users WHERE id = ?").get(id),
+  createUser: ({ email = null, username = null, displayName = null, role = "visitor", status = "pending", passwordHash = null }) => {
+    getDb()
+      .prepare("INSERT INTO users (email, username, display_name, role, status, password_hash) VALUES (?,?,?,?,?,?)")
+      .run(email, username, displayName, role, status, passwordHash);
+    return repo.userById(
+      getDb().prepare("SELECT last_insert_rowid() AS id").get().id
+    );
+  },
+  setUserDisplayName: (id, displayName) =>
+    getDb().prepare("UPDATE users SET display_name = ? WHERE id = ?").run(displayName, id),
   setUserRole: (id, role) => getDb().prepare("UPDATE users SET role = ? WHERE id = ?").run(role, id),
   setUserStatus: (id, status) => getDb().prepare("UPDATE users SET status = ? WHERE id = ?").run(status, id),
   setUserPassword: (id, hash) =>

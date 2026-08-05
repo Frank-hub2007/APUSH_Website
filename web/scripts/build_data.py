@@ -1577,9 +1577,9 @@ w("quizzes.json", QUIZ)
 # inviteList.json — first-version invite list (client-side gate)
 # ---------------------------------------------------------------------------
 INVITES = [
-    {"email": "teacher@apush.edu", "role": "admin", "active": True},
-    {"email": "student@apush.edu", "role": "guest", "active": True},
-    {"email": "demo@apush.edu", "role": "guest", "active": True},
+    {"email": "teacher@apush.edu", "username": "teacher", "role": "admin", "active": True},
+    {"email": "student@apush.edu", "username": "student", "role": "visitor", "active": True},
+    {"email": "demo@apush.edu", "username": "demo", "role": "visitor", "active": True},
 ]
 w("inviteList.json", INVITES)
 

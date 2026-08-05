@@ -30,8 +30,9 @@ try {
   terms = []; // terms.json is optional until Phase 5 enrichment
 }
 
-const bootstrapEmail = (process.env.BOOTSTRAP_ADMIN_EMAIL || "teacher@apush.edu").toLowerCase().trim();
-const bootstrapPassword = process.env.BOOTSTRAP_ADMIN_PASSWORD || "";
+const bootstrapUsername = (process.env.BOOTSTRAP_ADMIN_USERNAME || "admin").trim();
+// Default demo password per the auth spec. MUST be changed before real deploy.
+const bootstrapPassword = process.env.BOOTSTRAP_ADMIN_PASSWORD || "ChangeMeBeforeDeploy";
 
 // ---- content: wipe + reload ----------------------------------------------
 const wipe = (t) => getDb().prepare(`DELETE FROM ${t}`).run();
@@ -61,37 +62,59 @@ tx(() => {
 });
 
 // ---- users / invites: upsert, preserve passwords -------------------------
-// Legacy roles collapse to the two-role model: admin stays admin; contributor
-// and reader both map to guest.
-const ROLE_MAP = { admin: "admin", contributor: "guest", reader: "guest", guest: "guest" };
+// Roles collapse to the two-role model: admin stays admin; guest/reader/
+// contributor all map to the read-only 'visitor' role.
+const ROLE_MAP = {
+  admin: "admin",
+  contributor: "visitor",
+  reader: "visitor",
+  guest: "visitor",
+  visitor: "visitor",
+};
 
 tx(() => {
   for (const u of inviteList) {
-    const email = u.email.toLowerCase().trim();
-    const role = ROLE_MAP[u.role] || "guest";
-    const existing = repo.userByEmail(email);
+    const email = u.email ? String(u.email).toLowerCase().trim() : null;
+    const username = u.username ? String(u.username).trim() : null;
+    const role = ROLE_MAP[u.role] || "visitor";
+    const existing = (email && repo.userByEmail(email)) || (username && repo.userByUsername(username));
     if (!existing) {
-      repo.createUser({ email, role, status: u.active === false ? "disabled" : "pending" });
+      repo.createUser({ email, username, role, status: u.active === false ? "disabled" : "pending" });
     } else {
-      // don't clobber an already-registered user's role unless they're the bootstrap admin
-      if (email === bootstrapEmail) repo.setUserRole(existing.id, "admin");
-      else if (!["admin", "guest"].includes(existing.role)) repo.setUserRole(existing.id, role);
+      // Don't clobber an already-registered user; just align the role if it's a
+      // legacy value (and never silently demote an admin).
+      if (!["admin", "visitor"].includes(existing.role)) repo.setUserRole(existing.id, role);
     }
   }
 });
 
-// ---- bootstrap admin ------------------------------------------------------
-const admin = repo.userByEmail(bootstrapEmail);
-if (!admin) {
-  repo.createUser({ email: bootstrapEmail, role: "admin", status: "pending" });
-} else if (admin.role !== "admin") {
-  repo.setUserRole(admin.id, "admin");
-}
-if (bootstrapPassword && admin) {
+// ---- bootstrap (default) admin -------------------------------------------
+// The spec's default admin: username 'admin' / password 'ChangeMeBeforeDeploy'
+// (overridable via env). Always seeded and active so the site is usable on a
+// fresh install.
+tx(() => {
   const hash = bcrypt.hashSync(bootstrapPassword, 10);
-  repo.setUserPassword(admin.id, hash);
-  console.log(`  ↳ bootstrap admin ${bootstrapEmail} password set (dev only).`);
-}
+  let admin = repo.userByUsername(bootstrapUsername);
+  if (!admin) {
+    admin = repo.createUser({
+      email: null,
+      username: bootstrapUsername,
+      role: "admin",
+      status: "active",
+      passwordHash: hash,
+    });
+  } else {
+    if (admin.role !== "admin") repo.setUserRole(admin.id, "admin");
+    repo.setUserPassword(admin.id, hash); // also flips status -> active
+  }
+
+  // Dev convenience: also set the bootstrap password on the legacy email-based
+  // admin (teacher@apush.edu) if it exists, so either credential works locally.
+  const teacher = repo.userByEmail("teacher@apush.edu");
+  if (teacher && teacher.role === "admin") {
+    repo.setUserPassword(teacher.id, hash);
+  }
+});
 
 // ---- summary --------------------------------------------------------------
 const count = (t) => getDb().prepare(`SELECT COUNT(*) n FROM ${t}`).get().n;
@@ -99,9 +122,10 @@ console.log(
   `\nseed complete ✅\n` +
     `  events=${count("events")} flashcards=${count("flashcards")} quizzes=${count("quizzes")} ` +
     `frq=${count("frq")} terms=${count("terms")} users=${count("users")}\n` +
-    `  admin invite: ${bootstrapEmail} (claim at /login)` +
-    (bootstrapPassword ? "" : " — set BOOTSTRAP_ADMIN_PASSWORD in .env.local for instant dev sign-in")
+    `  default admin: username "${bootstrapUsername}" / password "${bootstrapPassword}"\n` +
+    `  (demo only — change BOOTSTRAP_ADMIN_PASSWORD before deploy)`
 );
+
 
 function slug(s) {
   return String(s || "")

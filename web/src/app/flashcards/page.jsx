@@ -123,7 +123,7 @@ export default function FlashcardsPage() {
             >
               {/* Front */}
               <div className="flip-face flex h-full w-full flex-col items-center justify-center rounded-2xl border border-ink-200 bg-surface p-8 text-center shadow-md">
-                <span className="mb-2 text-[10px] font-bold uppercase tracking-widest text-gold">
+                <span className="mb-2 text-[10px] font-bold uppercase tracking-widest text-goldstrong">
                   Term
                 </span>
                 <span className="font-serif text-3xl font-bold text-ink-900">

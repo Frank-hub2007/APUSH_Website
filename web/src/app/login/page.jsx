@@ -1,6 +1,7 @@
 "use client";
 
 import { Suspense, useEffect, useState } from "react";
+import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useAuth } from "@/lib/auth";
 import inviteList from "@/data/inviteList.json";
@@ -17,8 +18,7 @@ function LoginForm() {
   const { refresh, user } = useAuth();
   const router = useRouter();
   const params = useSearchParams();
-  const [mode, setMode] = useState("login"); // "login" | "register"
-  const [email, setEmail] = useState("");
+  const [identifier, setIdentifier] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
@@ -28,21 +28,40 @@ function LoginForm() {
     if (user) router.replace(params.get("next") || (user.role === "admin" ? "/admin" : "/"));
   }, [user, router, params]);
 
+  // First-time visitors (no account ever created on this browser) land on the
+  // sign-up page instead, unless they explicitly asked for login via ?next=.
+  useEffect(() => {
+    try {
+      const seen = window.localStorage.getItem("apush_account_created");
+      const hasNext = !!params.get("next");
+      if (!seen && !hasNext) {
+        router.replace("/signup");
+      }
+    } catch {
+      /* ignore */
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   const submit = async (e) => {
     e.preventDefault();
     setBusy(true);
     setError("");
     try {
-      const endpoint = mode === "login" ? "/api/auth/login" : "/api/auth/register";
-      const res = await fetch(endpoint, {
+      const res = await fetch("/api/auth/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, password }),
+        body: JSON.stringify({ identifier, password }),
       });
       const data = await res.json();
       if (!res.ok) {
         setError(data.error || "Something went wrong. Try again.");
         return;
+      }
+      try {
+        window.localStorage.setItem("apush_account_created", "1");
+      } catch {
+        /* ignore */
       }
       await refresh();
       const next = params.get("next");
@@ -54,54 +73,35 @@ function LoginForm() {
     }
   };
 
-  const quickFill = (e) => {
-    setEmail(e);
+  const quickFill = (value) => {
+    setIdentifier(value);
     setError("");
   };
+
+  // Build a quick-fill list of seeded identifiers (username or email).
+  const seeded = inviteList
+    .map((u) => u.username || u.email)
+    .filter(Boolean);
 
   return (
     <div className="mx-auto max-w-md">
       <div className="rounded-xl border border-ink-200 bg-surface p-6 shadow-sm">
-        <h1 className="font-serif text-2xl font-bold text-ink-900">
-          {mode === "login" ? "Sign in" : "Claim your invite"}
-        </h1>
+        <h1 className="font-serif text-2xl font-bold text-ink-900">Sign in</h1>
         <p className="mt-1 text-sm text-ink-500">
-          {mode === "login"
-            ? "Welcome back. Sign in with the password you set when you claimed your invite."
-            : "Enter your invited email and choose a password to activate your account."}
+          Welcome back. Sign in with your username (or email) and password.
         </p>
-
-        {/* Mode toggle */}
-        <div className="mt-4 inline-flex rounded-md border border-ink-200 p-0.5 text-xs">
-          {[
-            ["login", "Sign in"],
-            ["register", "Claim invite"],
-          ].map(([k, label]) => (
-            <button
-              key={k}
-              type="button"
-              onClick={() => {
-                setMode(k);
-                setError("");
-              }}
-              className={`rounded px-3 py-1.5 font-medium transition-colors ${
-                mode === k ? "bg-navy text-parchment" : "text-ink-600 hover:text-ink-900"
-              }`}
-            >
-              {label}
-            </button>
-          ))}
-        </div>
 
         <form onSubmit={submit} className="mt-4 space-y-3">
           <label className="block">
-            <span className="mb-1 block text-xs font-semibold uppercase text-ink-600">Email</span>
+            <span className="mb-1 block text-xs font-semibold uppercase text-ink-600">
+              Username or email
+            </span>
             <input
-              type="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
+              type="text"
+              value={identifier}
+              onChange={(e) => setIdentifier(e.target.value)}
               required
-              placeholder="you@school.edu"
+              placeholder="username or you@school.edu"
               className="w-full rounded-md border border-ink-200 px-3 py-2 text-sm outline-none focus:border-navy focus:ring-2 focus:ring-navy/20"
             />
           </label>
@@ -112,8 +112,7 @@ function LoginForm() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               required
-              minLength={mode === "register" ? 8 : undefined}
-              placeholder={mode === "register" ? "At least 8 characters" : "Your password"}
+              placeholder="Your password"
               className="w-full rounded-md border border-ink-200 px-3 py-2 text-sm outline-none focus:border-navy focus:ring-2 focus:ring-navy/20"
             />
           </label>
@@ -125,27 +124,40 @@ function LoginForm() {
             disabled={busy}
             className="w-full rounded-md bg-navy px-4 py-2 text-sm font-semibold text-parchment hover:bg-ink-800 disabled:opacity-50"
           >
-            {busy ? "Please wait…" : mode === "login" ? "Sign in" : "Activate account"}
+            {busy ? "Please wait…" : "Sign in"}
           </button>
         </form>
 
-        <div className="mt-5 rounded-md border border-dashed border-ink-200 bg-ink-50 p-3">
-          <p className="text-xs font-semibold text-ink-700">Seeded accounts (dev)</p>
-          <p className="mb-2 text-[11px] text-ink-500">
-            Click to autofill an email. Set passwords via <code className="rounded bg-surface px-1">BOOTSTRAP_ADMIN_PASSWORD</code> or the claim-invite flow.
-          </p>
-          <div className="flex flex-wrap gap-1.5">
-            {inviteList.map((u) => (
-              <button
-                key={u.email}
-                onClick={() => quickFill(u.email)}
-                className="rounded-md border border-ink-200 bg-surface px-2 py-1 text-[11px] text-ink-700 hover:border-ink-400"
-              >
-                {u.email}
-              </button>
-            ))}
+        <p className="mt-4 text-center text-xs text-ink-500">
+          Don&apos;t have an account?{" "}
+          <Link
+            href={params.get("next") ? `/signup?next=${encodeURIComponent(params.get("next"))}` : "/signup"}
+            className="font-semibold text-navy hover:underline"
+          >
+            Sign up
+          </Link>
+        </p>
+
+        {seeded.length > 0 && (
+          <div className="mt-5 rounded-md border border-dashed border-ink-200 bg-ink-50 p-3">
+            <p className="text-xs font-semibold text-ink-700">Seeded accounts (dev)</p>
+            <p className="mb-2 text-[11px] text-ink-500">
+              Click to autofill an identifier. Set the admin password via{" "}
+              <code className="rounded bg-surface px-1">BOOTSTRAP_ADMIN_PASSWORD</code>.
+            </p>
+            <div className="flex flex-wrap gap-1.5">
+              {seeded.map((idv) => (
+                <button
+                  key={idv}
+                  onClick={() => quickFill(idv)}
+                  className="rounded-md border border-ink-200 bg-surface px-2 py-1 text-[11px] text-ink-700 hover:border-ink-400"
+                >
+                  {idv}
+                </button>
+              ))}
+            </div>
           </div>
-        </div>
+        )}
       </div>
     </div>
   );

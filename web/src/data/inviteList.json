@@ -1,17 +1,20 @@
 [
   {
     "email": "teacher@apush.edu",
+    "username": "teacher",
     "role": "admin",
     "active": true
   },
   {
     "email": "student@apush.edu",
-    "role": "guest",
+    "username": "student",
+    "role": "visitor",
     "active": true
   },
   {
     "email": "demo@apush.edu",
-    "role": "guest",
+    "username": "demo",
+    "role": "visitor",
     "active": true
   }
 ]

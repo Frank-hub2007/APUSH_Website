@@ -19,15 +19,15 @@ const CONTENT_TABS = [
   ["terms", "Key terms"],
 ];
 
-// Two-role permission matrix (admin + guest).
+// Two-role permission matrix (admin + visitor). Mirrors src/lib/permissions.js.
 const PERMISSION_MATRIX = [
-  { capability: "Browse the atlas & study content", roles: { guest: true, admin: true } },
-  { capability: "Take quizzes & use flashcards", roles: { guest: true, admin: true } },
-  { capability: "Read LEQ / DBQ / SAQ prompts", roles: { guest: true, admin: true } },
-  { capability: "Create / edit / delete content", roles: { guest: false, admin: true } },
-  { capability: "Invite users & change roles", roles: { guest: false, admin: true } },
-  { capability: "Open the admin panel", roles: { guest: false, admin: true } },
-  { capability: "View the statistics page", roles: { guest: false, admin: true } },
+  { capability: "Browse the atlas & study content", roles: { visitor: true, admin: true } },
+  { capability: "Take quizzes & use flashcards", roles: { visitor: true, admin: true } },
+  { capability: "Read LEQ / DBQ / SAQ prompts", roles: { visitor: true, admin: true } },
+  { capability: "Create / edit / delete content", roles: { visitor: false, admin: true } },
+  { capability: "Invite users & change roles", roles: { visitor: false, admin: true } },
+  { capability: "Open the admin panel", roles: { visitor: false, admin: true } },
+  { capability: "View the statistics page", roles: { visitor: false, admin: true } },
 ];
 
 function Bar({ label, value, max, color = "#10233a" }) {
@@ -108,7 +108,7 @@ function AdminContent() {
       <header className="rounded-xl border border-ink-200 bg-surface p-5 shadow-sm">
         <h1 className="font-serif text-2xl font-bold text-ink-900">Admin panel</h1>
         <p className="text-sm text-ink-500">
-          Signed in as <span className="font-semibold">{user.email}</span> · role{" "}
+          Signed in as <span className="font-semibold">{user.displayName || user.username || user.email}</span> · role{" "}
           <span className="font-semibold">{user.role}</span>. Manage users, edit content, and review
           data quality. Live hotspot analytics live on the{" "}
           <a href="/stats" className="underline">Statistics</a> page.
@@ -203,7 +203,7 @@ function AdminContent() {
             <thead>
               <tr className="border-b border-ink-200 text-left text-xs uppercase text-ink-500">
                 <th className="py-2">Capability</th>
-                <th className="text-center">Guest</th>
+                <th className="text-center">Visitor</th>
                 <th className="text-center">Admin</th>
               </tr>
             </thead>
@@ -211,7 +211,7 @@ function AdminContent() {
               {PERMISSION_MATRIX.map((row) => (
                 <tr key={row.capability} className="border-b border-ink-100">
                   <td className="py-2">{row.capability}</td>
-                  <td className="text-center">{row.roles.guest ? "✓" : "—"}</td>
+                  <td className="text-center">{row.roles.visitor ? "✓" : "—"}</td>
                   <td className="text-center">{row.roles.admin ? "✓" : "—"}</td>
                 </tr>
               ))}

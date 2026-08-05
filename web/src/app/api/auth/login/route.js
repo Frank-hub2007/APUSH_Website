@@ -1,4 +1,4 @@
-// POST /api/auth/login — verify email + password, issue a session cookie.
+// POST /api/auth/login — verify username-or-email + password, issue a session cookie.
 import { NextResponse } from "next/server";
 import bcrypt from "bcryptjs";
 import { cookies } from "next/headers";
@@ -6,18 +6,19 @@ import { repo } from "@/lib/db";
 import { signSession, cookieOptions, SESSION_COOKIE } from "@/lib/auth/jwt";
 
 export async function POST(req) {
-  let email, password;
+  let identifier, email, password;
   try {
-    ({ email, password } = await req.json());
+    ({ identifier, email, password } = await req.json());
   } catch {
     return NextResponse.json({ error: "Invalid request body." }, { status: 400 });
   }
-  email = String(email || "").toLowerCase().trim();
+  // Accept either { identifier } or the legacy { email } field.
+  const lookup = String(identifier ?? email ?? "").trim();
 
-  const user = repo.userByEmail(email);
+  const user = repo.userByIdentifier(lookup);
   if (!user || !user.password_hash) {
     return NextResponse.json(
-      { error: "That email is not registered. Ask an admin to invite you, then claim your invite." },
+      { error: "No account matches. Sign up first, or check your username/email." },
       { status: 401 }
     );
   }
@@ -26,10 +27,18 @@ export async function POST(req) {
   }
   const ok = bcrypt.compareSync(String(password || ""), user.password_hash);
   if (!ok) {
-    return NextResponse.json({ error: "Incorrect email or password." }, { status: 401 });
+    return NextResponse.json({ error: "Incorrect username/email or password." }, { status: 401 });
   }
 
-  const token = await signSession({ id: user.id, email: user.email, role: user.role });
+  const token = await signSession({
+    id: user.id,
+    email: user.email,
+    username: user.username,
+    role: user.role,
+  });
   cookies().set(SESSION_COOKIE, token, cookieOptions);
-  return NextResponse.json({ ok: true, user: { email: user.email, role: user.role } });
+  return NextResponse.json({
+    ok: true,
+    user: { email: user.email, username: user.username, role: user.role },
+  });
 }

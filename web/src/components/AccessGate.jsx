@@ -1,6 +1,7 @@
 "use client";
 
 import { useAuth } from "@/lib/auth";
+import { can } from "@/lib/permissions";
 
 /**
  * Lightweight client-side role guard for progressive enhancement. The real,
@@ -13,7 +14,7 @@ import { useAuth } from "@/lib/auth";
  * mode="optional" — any signed-in user (default; the learning pages)
  */
 export default function AccessGate({ children, mode = "optional", title, blurb }) {
-  const { ready, user, isAdmin } = useAuth();
+  const { ready, user, role } = useAuth();
 
   if (!ready) {
     return (
@@ -29,7 +30,7 @@ export default function AccessGate({ children, mode = "optional", title, blurb }
       <div className="mx-auto max-w-md rounded-xl border border-ink-200 bg-surface p-8 text-center shadow-sm">
         <h2 className="font-serif text-2xl font-bold text-ink-900">Sign in required</h2>
         <p className="mt-2 text-sm text-ink-600">
-          This site is invite-only. Sign in with your invited email to continue.
+          Please sign in to continue. First time? You can create a free visitor account.
         </p>
         <a
           href="/login"
@@ -41,7 +42,7 @@ export default function AccessGate({ children, mode = "optional", title, blurb }
     );
   }
 
-  if (mode === "admin" && !isAdmin) {
+  if (mode === "admin" && !can(role, "canAccessAdmin")) {
     return <Deny title="Admin access required" blurb="Only admins can open this page." />;
   }
 

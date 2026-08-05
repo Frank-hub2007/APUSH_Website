@@ -6,15 +6,22 @@ import { cookies } from "next/headers";
 import { verifySession, SESSION_COOKIE } from "./jwt";
 import { repo } from "@/lib/db";
 
-// Returns {id, email, role} or null. Verifies the JWT, then re-reads the role
-// from the DB so a demoted admin loses privileges before their token expires.
+// Returns {id, email, username, displayName, role} or null. Verifies the JWT,
+// then re-reads the role from the DB so a demoted admin loses privileges before
+// their token expires.
 export async function getCurrentUser() {
   const token = cookies().get(SESSION_COOKIE)?.value;
   const payload = await verifySession(token);
   if (!payload) return null;
   const row = repo.userById(payload.sub);
   if (!row || row.status === "disabled") return null;
-  return { id: row.id, email: row.email, role: row.role };
+  return {
+    id: row.id,
+    email: row.email,
+    username: row.username,
+    displayName: row.display_name ?? null,
+    role: row.role,
+  };
 }
 
 export async function requireUser() {

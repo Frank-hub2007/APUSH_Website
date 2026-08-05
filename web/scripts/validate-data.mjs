@@ -24,10 +24,10 @@ const invites = load("inviteList.json");
 
 const VALID_THEMES = periods.themes.map((t) => t.code);
 const VALID_STATUSES = ["seed", "checked", "reviewed", "final"];
-// Two-role model. Legacy contributor/reader still validate (seed maps them to
-// guest) but warn so the JSON source eventually converges on admin/guest.
-const VALID_ROLES = ["admin", "guest", "contributor", "reader"];
-const LEGACY_ROLES = new Set(["contributor", "reader"]);
+// Two-role model. Legacy contributor/reader/guest still validate (seed maps
+// them to visitor) but warn so the JSON source converges on admin/visitor.
+const VALID_ROLES = ["admin", "visitor", "guest", "contributor", "reader"];
+const LEGACY_ROLES = new Set(["contributor", "reader", "guest"]);
 const PERIOD_YEARS = {
   1: [1491, 1607], 2: [1607, 1754], 3: [1754, 1800], 4: [1800, 1848],
   5: [1844, 1877], 6: [1865, 1898], 7: [1890, 1945], 8: [1945, 1980], 9: [1980, 2030],

@@ -106,7 +106,7 @@ export default function AtlasApp() {
                       style={{ backgroundColor: PERIOD_COLOR[e.period] }}
                     />
                     <span className="truncate text-xs font-semibold text-ink-900">{e.title}</span>
-                    <span className="ml-auto shrink-0 font-serif text-[11px] text-gold">{e.year}</span>
+                    <span className="ml-auto shrink-0 font-serif text-[11px] text-goldstrong">{e.year}</span>
                   </div>
                   <p className="mt-0.5 line-clamp-2 pl-4 text-[11px] leading-snug text-ink-500">
                     {snippet(e.description)}

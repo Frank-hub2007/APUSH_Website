@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useAuth } from "@/lib/auth";
 import { useTheme } from "@/lib/theme";
+import { can, roleLabel } from "@/lib/permissions";
 
 const links = [
   { href: "/", label: "Atlas" },
@@ -17,7 +18,7 @@ const links = [
 
 export default function Navbar() {
   const pathname = usePathname();
-  const { user, role, isAdmin, signOut } = useAuth();
+  const { user, role, signOut } = useAuth();
   const { theme, setTheme, themes } = useTheme();
 
   return (
@@ -34,7 +35,7 @@ export default function Navbar() {
 
         <nav className="no-scrollbar flex flex-1 items-center gap-1 overflow-x-auto">
           {links.map((l) => {
-            if (l.adminOnly && !isAdmin) return null;
+            if (l.adminOnly && !can(role, "canAccessAdmin")) return null;
             const active = pathname === l.href;
             return (
               <Link
@@ -71,12 +72,18 @@ export default function Navbar() {
           </label>
           {user ? (
             <>
-              <span className="hidden text-xs text-parchment/70 sm:block">
-                {user.email}
-                <span className="ml-1 rounded bg-parchment/15 px-1.5 py-0.5 uppercase tracking-wide">
-                  {role}
+              <Link
+                href="/account"
+                title="Account settings"
+                className="hidden items-center rounded-md px-1.5 py-0.5 text-xs text-parchment/85 hover:bg-parchment/10 hover:text-parchment sm:flex"
+              >
+                <span className="max-w-[12rem] truncate">
+                  {user.displayName || user.username || user.email}
                 </span>
-              </span>
+                <span className="ml-1 rounded bg-parchment/15 px-1.5 py-0.5 uppercase tracking-wide">
+                  {roleLabel(role)}
+                </span>
+              </Link>
               <button
                 onClick={signOut}
                 className="rounded-md border border-parchment/30 px-2.5 py-1 text-xs hover:bg-parchment/10"

@@ -21,7 +21,7 @@ JSON and is enriched from Eric Foner's *Give Me Liberty!* glossaries.
 | **LEQ · DBQ · SAQ** | Free-response prompts in the style of past College Board exams, with rubric guidance for each type. |
 | **Quizzes** | **30 MCQs per period (270+ total)**, each with **per-option rationale** explaining why the right answer is right and why every distractor is wrong. |
 | **Themes** | Four site-wide palettes (Parchment, Midnight, Academic, Sepia) via a one-click switcher that persists. |
-| **Roles & admin** | Invite-only with two roles — **admin** and **guest**. Admins get a panel to **invite users, manage roles, and do full CRUD on every content type** (events, flashcards, MCQs, FRQ, terms). |
+| **Roles & admin** | Self sign-up with two roles — **admin** and **visitor**. Anyone can create a read-only visitor account; admins get a panel to **invite users, manage roles, and do full CRUD on every content type** (events, flashcards, MCQs, FRQ, terms). |
 | **Statistics** | An admin dashboard (`/stats`) of per-event and per-period focus hotspots plus site usage (sessions, page views, trends). |
 | **Real images** | Period banners and figure portraits pulled live from Wikipedia (public domain / freely licensed), with graceful fallbacks. |
 
@@ -33,17 +33,19 @@ Requirements: **Node.js 18.17+** (20/22 LTS recommended) and npm.
 
 ```bash
 cd web
-cp .env.example .env.local     # set AUTH_SECRET, BOOTSTRAP_ADMIN_EMAIL (see file)
+cp .env.example .env.local     # set AUTH_SECRET + admin password (see file)
 npm install
-npm run seed                   # create the SQLite DB + bootstrap admin
+npm run seed                   # create the SQLite DB + default admin
 npm run dev                    # http://localhost:3000
 ```
 
-Open `/login` and either sign in (if you set `BOOTSTRAP_ADMIN_PASSWORD` in
-`.env.local`) or use **Claim invite** with the bootstrap admin email to set a
-password. See **[DEPLOYMENT.md](./DEPLOYMENT.md)** for the full, from-scratch
-walkthrough (local server, Render/Railway/Fly, Docker, and the Postgres path for
-serverless).
+Then open the site — first-time visitors are sent to **/signup** to create a
+visitor account, or sign in with the seeded admin:
+
+> **Username:** `admin`  ·  **Password:** `ChangeMeBeforeDeploy`  *(demo only — change before deploy)*
+
+See **[DEPLOYMENT.md](./DEPLOYMENT.md)** for the full, from-scratch walkthrough
+(local server, Render/Railway/Fly, Docker, and the Postgres path for serverless).
 
 ---
 
@@ -86,7 +88,7 @@ web/
 │  │  ├─ filterEvents.js   # pure filtering logic (unit-tested)
 │  │  ├─ stats.js          # client analytics ingest
 │  │  └─ api.js            # client fetch helpers
-│  ├─ middleware.js        # edge RBAC gate (invite-only; admin areas)
+│  ├─ middleware.js        # edge RBAC gate (sign-in required; admin areas)
 │  └─ data/                # content JSON — single source of truth (seeded into the DB)
 ├─ scripts/                # build_data.py, mcq_bank.py, extract_terms.py,
 │                          # validate-data.mjs, seed.mjs  (see CONTRIBUTING.md)
@@ -111,19 +113,41 @@ immediately. See **[CONTRIBUTING.md](./CONTRIBUTING.md)**.
 
 ## 🔐 Access & roles
 
-- **Sign-in** is by email + password against the database; the session is a
-  signed JWT in an httpOnly cookie. Invite-only: everyone must sign in.
-- Two roles: **guest** (read + interact with all content and quizzes) and
-  **admin** (additionally: invite users, change roles, edit/delete content,
-  open `/admin` and `/stats`). The first admin is created by
-  `BOOTSTRAP_ADMIN_EMAIL` during seed.
-- Access is enforced by `src/middleware.js` (Edge) for every protected route and
-  API call, with the role re-checked server-side on writes.
+- **Sign up / log in.** Anyone can create an account at **/signup** with a
+  **username + password** (email and an optional **display name**). Login at
+  **/login** accepts either a **username or email** plus password. The session
+  is a signed JWT in an httpOnly cookie; passwords are hashed with bcrypt.
+- **Display name.** Each account has an optional display name shown across the
+  site (navbar, comments on data, admin lists). Users edit their own at
+  **/account** anytime — no admin needed (username, email, and role remain
+  admin-managed).
+- **Two roles:**
+  - **visitor** (default for self sign-up) — read-only. Can view and fully
+    interact with the atlas (map, timeline, Period 1–9 filter, search, event
+    cards), flashcards, FRQ, and quizzes. **Cannot** edit/import/delete content,
+    manage users, change site config, or open `/admin` or `/stats`.
+  - **admin** — full access: content CRUD, user/role management, `/admin`,
+    `/stats`. The first admin is seeded (below); additional admins are created
+    via the admin panel or `npm run create:admin -- <username> <password>`.
+- **Default admin (demo):** username `admin`, password `ChangeMeBeforeDeploy`,
+  seeded on `npm run seed` (override via `BOOTSTRAP_ADMIN_USERNAME` /
+  `BOOTSTRAP_ADMIN_PASSWORD` in `.env.local`).
+- **First-time flow:** an unauthenticated visitor hitting the site is routed to
+  `/login`, which forwards to `/signup` on first visit. After signing up they're
+  logged in and land on the atlas. Returning users sign in at `/login`.
+- **Permissions** are defined as a plain data table in
+  [`src/lib/permissions.js`](./src/lib/permissions.js) (`can(role, permission)`)
+  — `canManageEvents`, `canImportData`, `canEditSiteConfig`, etc. — so it can be
+  swapped for NextAuth / Supabase / a custom backend later without touching call
+  sites. Access is enforced by `src/middleware.js` (Edge) for every protected
+  route/API, with the role re-checked server-side on writes.
 
-> **Security note:** auth is real (hashed passwords, signed cookies) but runs
-> on a single shared secret (`AUTH_SECRET`) — keep it strong and secret. For
-> hardened production use, rotate secrets, serve over HTTPS, and back up the
-> SQLite file (it holds users, passwords, and stats).
+> ⚠️ **Demo/course-project auth — not production-hardened.** This uses real
+> password hashing (bcrypt) + signed JWT cookies + server-side authorization,
+> but before real use you must: change the default admin password, set a strong
+> `AUTH_SECRET`, serve over HTTPS, and back up the SQLite file (it holds users,
+> and stats). Do not expose the default `admin / ChangeMeBeforeDeploy`
+> credentials on the public internet.
 
 ---
 

@@ -19,8 +19,8 @@ function secret() {
   return new TextEncoder().encode(raw);
 }
 
-export async function signSession({ id, email, role }) {
-  return new SignJWT({ email, role })
+export async function signSession({ id, email, username, role }) {
+  return new SignJWT({ email: email ?? null, username: username ?? null, role })
     .setProtectedHeader({ alg: ALG })
     .setSubject(String(id))
     .setIssuedAt()
