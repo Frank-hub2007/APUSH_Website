@@ -45,9 +45,16 @@ function SignupForm() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ username, password, email: email || undefined, displayName: displayName || undefined }),
       });
-      const data = await res.json();
+      // Lenient parse: a 2xx means the account was created and the session
+      // cookie is set — a truncated body on a flaky network is still success.
+      let data = {};
+      try {
+        data = await res.json();
+      } catch {
+        data = {};
+      }
       if (!res.ok) {
-        setError(data.error || "Could not create your account.");
+        setError(data.error || `Could not create your account (${res.status}).`);
         return;
       }
       try {

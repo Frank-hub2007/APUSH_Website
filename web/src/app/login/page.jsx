@@ -43,9 +43,18 @@ function LoginForm() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ identifier, password }),
       });
-      const data = await res.json();
+      // A 2xx means the server verified credentials and set the session
+      // cookie — parse the body leniently. On a flaky connection the body
+      // can arrive truncated even though the request succeeded; that must
+      // not be reported as a failed login.
+      let data = {};
+      try {
+        data = await res.json();
+      } catch {
+        data = {};
+      }
       if (!res.ok) {
-        setError(data.error || "Something went wrong. Try again.");
+        setError(data.error || `Sign-in failed (${res.status}). Try again.`);
         return;
       }
       try {
@@ -58,9 +67,12 @@ function LoginForm() {
       // redirect-to-login entries from pre-login prefetches; a hard nav
       // bypasses and discards them (see the effect above).
       const next = params.get("next");
-      window.location.assign(next || (data.user?.role === "admin" ? "/admin" : "/"));
+      const role = data.user?.role || user?.role;
+      window.location.assign(next || (role === "admin" ? "/admin" : "/"));
     } catch {
-      setError("Network error. Please try again.");
+      setError(
+        "Network error — the request didn't complete. Check your connection (or retry); vercel.app can be intermittent on some networks."
+      );
     } finally {
       setBusy(false);
     }
