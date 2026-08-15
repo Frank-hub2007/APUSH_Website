@@ -2,7 +2,7 @@
 
 import { Suspense, useEffect, useState } from "react";
 import Link from "next/link";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { useAuth } from "@/lib/auth";
 import inviteList from "@/data/inviteList.json";
 
@@ -15,8 +15,7 @@ export default function LoginPage() {
 }
 
 function LoginForm() {
-  const { refresh, user } = useAuth();
-  const router = useRouter();
+  const { user } = useAuth();
   const params = useSearchParams();
   const [identifier, setIdentifier] = useState("");
   const [password, setPassword] = useState("");
@@ -24,9 +23,15 @@ function LoginForm() {
   const [busy, setBusy] = useState(false);
 
   // Already signed in? Head to the next page (or home).
+  // NOTE: full page navigation on purpose. Soft navigation (router.replace)
+  // replays the Next.js Router Cache, which — while logged out — was seeded
+  // with redirect-to-/login responses for every prefetched nav link. Only a
+  // hard navigation clears that cache, otherwise the user lands right back
+  // on /login despite a valid session cookie.
   useEffect(() => {
-    if (user) router.replace(params.get("next") || (user.role === "admin" ? "/admin" : "/"));
-  }, [user, router, params]);
+    if (user)
+      window.location.assign(params.get("next") || (user.role === "admin" ? "/admin" : "/"));
+  }, [user, params]);
 
   const submit = async (e) => {
     e.preventDefault();
@@ -49,8 +54,11 @@ function LoginForm() {
         /* ignore */
       }
       await refresh();
+      // Full page load (not router.replace): the Router Cache holds
+      // redirect-to-login entries from pre-login prefetches; a hard nav
+      // bypasses and discards them (see the effect above).
       const next = params.get("next");
-      router.replace(next || (data.user?.role === "admin" ? "/admin" : "/"));
+      window.location.assign(next || (data.user?.role === "admin" ? "/admin" : "/"));
     } catch {
       setError("Network error. Please try again.");
     } finally {

@@ -36,7 +36,8 @@ export function AuthProvider({ children }) {
     await fetch("/api/auth/logout", { method: "POST" });
     setUser(null);
     // middleware will bounce to /login on the next protected navigation,
-    // but send the browser there explicitly.
+    // but send the browser there explicitly (full load — also drops any
+    // stale Router Cache entries from the authenticated session).
     if (typeof window !== "undefined") window.location.assign("/login");
   }, []);
 

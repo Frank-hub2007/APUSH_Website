@@ -2,7 +2,7 @@
 
 import { Suspense, useEffect, useState } from "react";
 import Link from "next/link";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { useAuth } from "@/lib/auth";
 
 export default function SignupPage() {
@@ -15,7 +15,6 @@ export default function SignupPage() {
 
 function SignupForm() {
   const { refresh, user } = useAuth();
-  const router = useRouter();
   const params = useSearchParams();
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
@@ -25,10 +24,12 @@ function SignupForm() {
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
 
-  // Already signed in? Go to the atlas.
+  // Already signed in? Go to the atlas. Full page navigation on purpose —
+  // soft nav would replay Router Cache redirect-to-/login entries seeded by
+  // pre-login link prefetches (see login/page.jsx for details).
   useEffect(() => {
-    if (user) router.replace(params.get("next") || "/");
-  }, [user, router, params]);
+    if (user) window.location.assign(params.get("next") || "/");
+  }, [user, params]);
 
   const submit = async (e) => {
     e.preventDefault();
@@ -55,7 +56,8 @@ function SignupForm() {
         /* ignore */
       }
       await refresh();
-      router.replace(params.get("next") || "/");
+      // Full page load to discard the Router Cache (see comment above).
+      window.location.assign(params.get("next") || "/");
     } catch {
       setError("Network error. Please try again.");
     } finally {
