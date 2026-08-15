@@ -15,7 +15,7 @@ export default function LoginPage() {
 }
 
 function LoginForm() {
-  const { user } = useAuth();
+  const { refresh, user } = useAuth();
   const params = useSearchParams();
   const [identifier, setIdentifier] = useState("");
   const [password, setPassword] = useState("");
