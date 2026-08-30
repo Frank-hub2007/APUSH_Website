@@ -10,6 +10,7 @@
     "lint": "next lint",
     "validate:data": "node scripts/validate-data.mjs",
     "seed": "node scripts/seed.mjs",
+    "push:vercel-env": "node scripts/push-vercel-env.mjs",
     "create:admin": "node scripts/create_admin.mjs",
     "test:filters": "node --test __tests__/filterEvents.test.mjs"
   },
