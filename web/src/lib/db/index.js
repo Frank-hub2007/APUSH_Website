@@ -20,15 +20,25 @@ const { Pool } = pg;
 
 let _pool = globalThis.__apushPg ?? null;
 
+// Vercel Postgres / Neon integrations may inject POSTGRES_* instead of DATABASE_URL.
+function getDatabaseUrl() {
+  return (
+    process.env.DATABASE_URL ||
+    process.env.POSTGRES_URL ||
+    process.env.POSTGRES_PRISMA_URL
+  );
+}
+
 function getPool() {
   if (_pool) return _pool;
-  if (!process.env.DATABASE_URL) {
+  const connectionString = getDatabaseUrl();
+  if (!connectionString) {
     throw new Error(
       "DATABASE_URL is not set. Set it to a Postgres connection string (see .env.example)."
     );
   }
   _pool = new Pool({
-    connectionString: process.env.DATABASE_URL,
+    connectionString,
     max: 5, // small pool — serverless-friendly; use the pooled DB URL
   });
   if (process.env.NODE_ENV !== "production") globalThis.__apushPg = _pool;
